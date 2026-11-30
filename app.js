@@ -26,6 +26,7 @@ let statusFilter = "all";
 let searchTerm = "";
 let visibleWords = [];
 let currentId = null;
+let currentAudio = null;
 
 function allWords() {
   return baseWords.concat(customWords);
@@ -102,6 +103,11 @@ function renderCard() {
   setText("exampleJapanese", word.example || "暂无例句");
   setText("exampleReading", word.exampleReading || "");
   setText("exampleChinese", word.exampleZh || "");
+  $("speakWord").textContent = word.audioUrl ? "🔊 听真人发音" : "🔊 听单词发音";
+  $("speakExample").textContent = "🔊 听例句（设备语音）";
+  setText("voiceStatus", word.audioUrl
+    ? "真人录音 MP3：Tofugu / WaniKani。声音为开放授权录音，可能包含不同录音者。"
+    : "这个词暂时没有匹配的开放授权真人录音；点击发音按钮将使用设备日语语音。");
   $("favoriteButton").classList.toggle("is-active", isFavorite(word.id));
   $("favoriteButton").textContent = isFavorite(word.id) ? "★ 已收藏" : "☆ 收藏";
   $("knownButton").classList.toggle("is-active", isKnown(word.id));
@@ -162,6 +168,11 @@ function flipCard() {
 }
 function playJapanese(text) {
   if (!text) return;
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+    currentAudio = null;
+  }
   if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
     setText("voiceStatus", "当前浏览器不支持语音朗读。请使用最新版 Chrome 或 Edge。");
     return;
@@ -180,6 +191,34 @@ function playJapanese(text) {
     setText("voiceStatus", "没有检测到日语语音。浏览器仍会尝试朗读；如发音不正确，请在 Windows 安装日语语音包。");
   }
   window.speechSynthesis.speak(utterance);
+}
+function playWordAudio(word) {
+  if (!word) return;
+  if (!word.audioUrl) {
+    playJapanese(word.reading);
+    return;
+  }
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+  }
+  const audio = new Audio(word.audioUrl);
+  currentAudio = audio;
+  let fallbackUsed = false;
+  const fallback = () => {
+    if (fallbackUsed) return;
+    fallbackUsed = true;
+    if (currentAudio === audio) currentAudio = null;
+    setText("voiceStatus", "真人 MP3 暂时无法播放，已切换到设备日语语音。");
+    playJapanese(word.reading);
+  };
+  audio.addEventListener("error", fallback, { once: true });
+  audio.addEventListener("ended", () => {
+    if (currentAudio === audio) currentAudio = null;
+  }, { once: true });
+  setText("voiceStatus", "正在播放真人录音 MP3（Tofugu / WaniKani）。");
+  audio.play().catch(fallback);
 }
 function toggleItem(listName, id) {
   const list = progress[listName];
@@ -217,7 +256,7 @@ function bindEvents() {
   });
   $("speakWord").addEventListener("click", () => {
     const word = visibleWords.find((item) => item.id === currentId);
-    if (word) playJapanese(word.reading);
+    if (word) playWordAudio(word);
   });
   $("speakExample").addEventListener("click", () => {
     const word = visibleWords.find((item) => item.id === currentId);
