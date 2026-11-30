@@ -115,6 +115,21 @@ kbd { display: inline-block; min-width: 23px; padding: 3px 5px; border: 1px soli
 .storage-note { margin: 10px 2px 0; color: #8b9291; font-size: 10px; line-height: 1.7; }
 .site-footer { max-width: 1180px; margin: 0 auto; padding: 20px 24px 28px; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--line); color: #89918f; font-size: 10px; }
 .site-footer a { color: var(--red-dark); text-decoration: none; white-space: nowrap; }
+
+.phrase-library { margin-top: 34px; }
+.phrase-intro { margin: 7px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.phrase-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.phrase-card { min-width: 0; display: flex; flex-direction: column; gap: 9px; padding: 19px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 8px 24px rgba(41,48,48,.035); }
+.phrase-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.phrase-category { display: inline-flex; padding: 5px 8px; border-radius: 999px; background: #f4e9e2; color: var(--red-dark); font-size: 10px; font-weight: 700; }
+.phrase-credit { color: var(--muted); font-size: 9px; text-align: right; }
+.phrase-japanese { margin: 7px 0 0; font-size: 23px; line-height: 1.5; letter-spacing: .02em; }
+.phrase-reading { margin: -4px 0 0; color: var(--red-dark); font-size: 12px; letter-spacing: .04em; }
+.phrase-meaning { margin: 3px 0 0; font-size: 14px; font-weight: 700; }
+.phrase-usage { min-height: 43px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
+.phrase-audio-button { align-self: flex-start; margin-top: 5px; padding: 9px 12px; border: 1px solid #dfc9be; border-radius: 9px; background: #fff8f3; color: var(--red-dark); font-size: 11px; font-weight: 700; }
+.phrase-audio-button:hover { background: #f8eee7; }
+
 @media (max-width: 760px) {
   .site-header { height: 66px; padding: 0 18px; }
   .header-note { display: none; }
@@ -135,6 +150,8 @@ kbd { display: inline-block; min-width: 23px; padding: 3px 5px; border: 1px soli
   .card-actions { flex-wrap: wrap; }
   .action-button { flex: 1 1 38%; }
   .word-list { grid-template-columns: 1fr; }
+  .phrase-list { grid-template-columns: 1fr; }
+  .phrase-japanese { font-size: 21px; }
   .add-form { grid-template-columns: repeat(2, 1fr); padding: 13px; }
   .site-footer { padding: 18px 16px 24px; flex-direction: column; gap: 7px; }
 }
