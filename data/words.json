@@ -2623,9 +2623,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「体」という言葉を覚えます。",
-    "exampleReading": "「からだ」ということばをおぼえます。",
-    "exampleZh": "我记住“体”这个词。"
+    "example": "今日は体の調子がいいです。",
+    "exampleReading": "きょうはからだのちょうしがいいです。",
+    "exampleZh": "今天身体状态很好。"
   },
   {
     "id": "n5-core-180",
@@ -2635,9 +2635,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「頭」という言葉を覚えます。",
-    "exampleReading": "「あたま」ということばをおぼえます。",
-    "exampleZh": "我记住“頭”这个词。"
+    "example": "朝から頭が少し痛いです。",
+    "exampleReading": "あさからあたまがすこしいたいです。",
+    "exampleZh": "从早上开始头就有点疼。"
   },
   {
     "id": "n5-core-181",
@@ -2647,9 +2647,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「顔」という言葉を覚えます。",
-    "exampleReading": "「かお」ということばをおぼえます。",
-    "exampleZh": "我记住“顔”这个词。"
+    "example": "朝、顔を洗ってから出かけます。",
+    "exampleReading": "あさ、かおをあらってからでかけます。",
+    "exampleZh": "早上洗完脸再出门。"
   },
   {
     "id": "n5-core-182",
@@ -2659,9 +2659,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「目」という言葉を覚えます。",
-    "exampleReading": "「め」ということばをおぼえます。",
-    "exampleZh": "我记住“目”这个词。"
+    "example": "パソコンを長く使うと目が疲れます。",
+    "exampleReading": "ぱそこんをながくつかうとめがつかれます。",
+    "exampleZh": "长时间使用电脑眼睛会疲劳。"
   },
   {
     "id": "n5-core-183",
@@ -2671,9 +2671,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「耳」という言葉を覚えます。",
-    "exampleReading": "「みみ」ということばをおぼえます。",
-    "exampleZh": "我记住“耳”这个词。"
+    "example": "大きな音で耳が痛くなりました。",
+    "exampleReading": "おおきなおとでみみがいたくなりました。",
+    "exampleZh": "声音太大，耳朵都疼了。"
   },
   {
     "id": "n5-core-184",
@@ -2683,9 +2683,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「口」という言葉を覚えます。",
-    "exampleReading": "「くち」ということばをおぼえます。",
-    "exampleZh": "我记住“口”这个词。"
+    "example": "食べるときは口を大きく開けてください。",
+    "exampleReading": "たべるときはくちをおおきくあけてください。",
+    "exampleZh": "吃东西时请把嘴张大。"
   },
   {
     "id": "n5-core-185",
@@ -2695,9 +2695,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「鼻」という言葉を覚えます。",
-    "exampleReading": "「はな」ということばをおぼえます。",
-    "exampleZh": "我记住“鼻”这个词。"
+    "example": "風邪をひいて、鼻がつまっています。",
+    "exampleReading": "かぜをひいて、はながつまっています。",
+    "exampleZh": "我感冒了，鼻子堵住了。"
   },
   {
     "id": "n5-core-186",
@@ -2707,9 +2707,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「手」という言葉を覚えます。",
-    "exampleReading": "「て」ということばをおぼえます。",
-    "exampleZh": "我记住“手”这个词。"
+    "example": "食事の前に手を洗いましょう。",
+    "exampleReading": "しょくじのまえにてをあらいましょう。",
+    "exampleZh": "吃饭前洗洗手吧。"
   },
   {
     "id": "n5-core-187",
@@ -2719,9 +2719,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「足」という言葉を覚えます。",
-    "exampleReading": "「あし」ということばをおぼえます。",
-    "exampleZh": "我记住“足”这个词。"
+    "example": "たくさん歩いたので、足が疲れました。",
+    "exampleReading": "たくさんあるいたので、あしがつかれました。",
+    "exampleZh": "因为走了很多路，所以腿累了。"
   },
   {
     "id": "n5-core-188",
@@ -2731,9 +2731,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「指」という言葉を覚えます。",
-    "exampleReading": "「ゆび」ということばをおぼえます。",
-    "exampleZh": "我记住“指”这个词。"
+    "example": "指で画面を押してください。",
+    "exampleReading": "ゆびでがめんをおしてください。",
+    "exampleZh": "请用手指按屏幕。"
   },
   {
     "id": "n5-core-189",
@@ -2743,9 +2743,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「歯」という言葉を覚えます。",
-    "exampleReading": "「は」ということばをおぼえます。",
-    "exampleZh": "我记住“歯”这个词。"
+    "example": "毎朝、歯を磨いてから朝ご飯を食べます。",
+    "exampleReading": "まいあさ、はをみがいてからあさごはんをたべます。",
+    "exampleZh": "每天早上刷完牙再吃早饭。"
   },
   {
     "id": "n5-core-190",
@@ -2755,9 +2755,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「髪」という言葉を覚えます。",
-    "exampleReading": "「かみ」ということばをおぼえます。",
-    "exampleZh": "我记住“髪”这个词。"
+    "example": "昨日、美容院で髪を切りました。",
+    "exampleReading": "きのう、びよういんでかみをきりました。",
+    "exampleZh": "昨天我在美容院剪了头发。"
   },
   {
     "id": "n5-core-191",
@@ -2767,9 +2767,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "身体",
-    "example": "「お腹」という言葉を覚えます。",
-    "exampleReading": "「おなか」ということばをおぼえます。",
-    "exampleZh": "我记住“お腹”这个词。"
+    "example": "お腹がすいたので、何か食べたいです。",
+    "exampleReading": "おなかがすいたので、なにかたべたいです。",
+    "exampleZh": "我肚子饿了，想吃点东西。"
   },
   {
     "id": "n5-core-192",
@@ -2779,9 +2779,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "天气",
-    "example": "「雨」という言葉を覚えます。",
-    "exampleReading": "「あめ」ということばをおぼえます。",
-    "exampleZh": "我记住“雨”这个词。"
+    "example": "朝から雨が降っています。",
+    "exampleReading": "あさからあめがふっています。",
+    "exampleZh": "从早上开始一直在下雨。"
   },
   {
     "id": "n5-core-193",
@@ -2791,9 +2791,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "天气",
-    "example": "「雪」という言葉を覚えます。",
-    "exampleReading": "「ゆき」ということばをおぼえます。",
-    "exampleZh": "我记住“雪”这个词。"
+    "example": "冬になると、この町にも雪が降ります。",
+    "exampleReading": "ふゆになると、このまちにもゆきがふります。",
+    "exampleZh": "一到冬天，这个城镇也会下雪。"
   },
   {
     "id": "n5-core-194",
@@ -2803,9 +2803,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "天气",
-    "example": "「風」という言葉を覚えます。",
-    "exampleReading": "「かぜ」ということばをおぼえます。",
-    "exampleZh": "我记住“風”这个词。"
+    "example": "今日は風が強いので、帽子が飛びそうです。",
+    "exampleReading": "きょうはかぜがつよいので、ぼうしがとびそうです。",
+    "exampleZh": "今天风很大，帽子好像都要被吹走了。"
   },
   {
     "id": "n5-core-195",
@@ -2815,9 +2815,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "天气",
-    "example": "「雲」という言葉を覚えます。",
-    "exampleReading": "「くも」ということばをおぼえます。",
-    "exampleZh": "我记住“雲”这个词。"
+    "example": "空に白い雲が浮かんでいます。",
+    "exampleReading": "そらにしろいくもがうかんでいます。",
+    "exampleZh": "天空中飘着白云。"
   },
   {
     "id": "n5-core-196",
@@ -2827,9 +2827,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "天气",
-    "example": "「晴れ」という言葉を覚えます。",
-    "exampleReading": "「はれ」ということばをおぼえます。",
-    "exampleZh": "我记住“晴れ”这个词。"
+    "example": "明日は晴れの予報です。",
+    "exampleReading": "あしたははれのよほうです。",
+    "exampleZh": "天气预报说明天晴天。"
   },
   {
     "id": "n5-core-197",
@@ -2839,9 +2839,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "季节",
-    "example": "「春」という言葉を覚えます。",
-    "exampleReading": "「はる」ということばをおぼえます。",
-    "exampleZh": "我记住“春”这个词。"
+    "example": "春になると、桜が咲きます。",
+    "exampleReading": "はるになると、さくらがさきます。",
+    "exampleZh": "一到春天，樱花就会开放。"
   },
   {
     "id": "n5-core-198",
@@ -2851,9 +2851,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "季节",
-    "example": "「夏」という言葉を覚えます。",
-    "exampleReading": "「なつ」ということばをおぼえます。",
-    "exampleZh": "我记住“夏”这个词。"
+    "example": "夏は海で泳ぐのが好きです。",
+    "exampleReading": "なつはうみでおよぐのがすきです。",
+    "exampleZh": "我喜欢夏天在海里游泳。"
   },
   {
     "id": "n5-core-199",
@@ -2863,9 +2863,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "季节",
-    "example": "「秋」という言葉を覚えます。",
-    "exampleReading": "「あき」ということばをおぼえます。",
-    "exampleZh": "我记住“秋”这个词。"
+    "example": "秋は涼しくて、散歩にちょうどいいです。",
+    "exampleReading": "あきはすずしくて、さんぽにちょうどいいです。",
+    "exampleZh": "秋天天气凉爽，正适合散步。"
   },
   {
     "id": "n5-core-200",
@@ -2875,9 +2875,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "季节",
-    "example": "「冬」という言葉を覚えます。",
-    "exampleReading": "「ふゆ」ということばをおぼえます。",
-    "exampleZh": "我记住“冬”这个词。"
+    "example": "冬は暖かいコートが必要です。",
+    "exampleReading": "ふゆはあたたかいこーとがひつようです。",
+    "exampleZh": "冬天需要暖和的大衣。"
   },
   {
     "id": "n5-core-201",
@@ -2887,9 +2887,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「月」という言葉を覚えます。",
-    "exampleReading": "「つき」ということばをおぼえます。",
-    "exampleZh": "我记住“月”这个词。"
+    "example": "今夜は月がとてもきれいです。",
+    "exampleReading": "こんやはつきがとてもきれいです。",
+    "exampleZh": "今晚的月亮非常漂亮。"
   },
   {
     "id": "n5-core-202",
@@ -2899,9 +2899,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「星」という言葉を覚えます。",
-    "exampleReading": "「ほし」ということばをおぼえます。",
-    "exampleZh": "我记住“星”这个词。"
+    "example": "山の上から星がよく見えます。",
+    "exampleReading": "やまのうえからほしがよくみえます。",
+    "exampleZh": "从山上可以清楚地看到星星。"
   },
   {
     "id": "n5-core-203",
@@ -2911,9 +2911,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "动物",
-    "example": "「犬」という言葉を覚えます。",
-    "exampleReading": "「いぬ」ということばをおぼえます。",
-    "exampleZh": "我记住“犬”这个词。"
+    "example": "近所の犬は毎朝元気に走っています。",
+    "exampleReading": "きんじょのいぬはまいあさげんきにはしっています。",
+    "exampleZh": "附近的狗每天早上都精神十足地奔跑。"
   },
   {
     "id": "n5-core-204",
