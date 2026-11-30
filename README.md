@@ -72,6 +72,20 @@ Start with [COURSE-INDEX.md](COURSE-INDEX.md)（課程索引），再閱讀 [STU
 - Pronunciation uses the Japanese voice supplied by the browser or operating system through Web Speech API. It is not a set of pre-recorded native-speaker MP3 files; available voice quality depends on the device.
 - Search by kanji, hiragana, or Chinese; filter by N5/N4/拓展; mark words as mastered; save favorites; add personal words; export personal words as JSON.
 - Learning progress and custom words are stored locally in the current browser.
-- GitHub Actions deploys the static site to GitHub Pages after pushes to `main`.
+- GitHub Pages publishes the static site from the source configured under Settings → Pages. After a commit, allow a few minutes for deployment and check the Pages status if the page has not updated.
 
 JLPT level labels are study guidance, not an official exhaustive vocabulary list. The site starts with a compact N5/N4 starter deck and can be expanded gradually.
+
+
+## Japanese Daily-life Scenario Training（日语生活场景训练）
+
+- Training page: https://ym782.github.io/japanese-learning/scenarios.html
+- The first release includes 12 practical dialogues across five themes: family, work, going out, dining, and social life.
+- Each dialogue line provides Japanese text, hiragana reading, and Chinese translation. Ruby furigana is shown above many kanji, with a full hiragana reading underneath.
+- Listen to individual lines or the full dialogue, hide/reveal translations, and complete a short listening quiz for each scene.
+- Lines with a verified open-license recording play the credited human MP3. Other lines use the Japanese voice available from the browser or operating system; these are clearly labeled as device speech, not human recordings.
+- The shadowing button uses browser Japanese speech recognition when supported. Microphone access is requested by the browser; recognition accuracy depends on the device, environment, and pronunciation.
+- Scene completion is stored in the current browser using local storage. It is not automatically synchronized across devices.
+- Audio attribution and license details are documented in [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
+
+The initial 12 scenes are a foundation. Future additions can cover shopping, hotels, travel, workplace communication, rental contracts, municipal procedures, and other situations encountered while living in Japan.
