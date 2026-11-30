@@ -1,0 +1,49 @@
+{
+  "updatedAt": "2026-11-30",
+  "totalWords": 1367,
+  "byLevel": {
+    "N5": 735,
+    "N4": 632
+  },
+  "sourceVocabulary": {
+    "openjlpt": {
+      "repository": "evanclan/OpenJLPT",
+      "commit": "0d1d3410bec90bd4098a7c72de820543cb4f707c",
+      "N5": 674,
+      "N4": 630,
+      "license": "CC BY-SA 4.0",
+      "levelNote": "Unofficial community approximations based on Jonathan Waller's lists; JLPT has not published official vocabulary lists since 2010."
+    },
+    "existingCuratedAdditions": 63
+  },
+  "chineseGlosses": {
+    "repository": "lxl66566/Japanese-Chinese-thesaurus",
+    "commit": "efa75deba396a5cd43d532d8a71dfca961b944af",
+    "license": "Unlicense",
+    "dictionaryGlosses": 891,
+    "englishGlossTranslations": 164,
+    "manualReadingOrMeaningCorrections": 5
+  },
+  "examples": {
+    "source": "Tatoeba via OpenJLPT",
+    "license": "CC BY 2.0 FR",
+    "withJapaneseText": 1352,
+    "withFurigana": 1285,
+    "withChineseTranslation": 307,
+    "withEnglishReference": 1046
+  },
+  "audio": {
+    "humanAudioLinks": 945,
+    "tofuguExactVocabularyMatches": 877,
+    "newTofuguLinks": 652,
+    "tofuguRepository": "tofugu/japanese-vocabulary-pronunciation-audio",
+    "commit": "9725e0e7d628ab616e8b14e126d3daa33eba8d36",
+    "license": "CC BY-SA 4.0"
+  },
+  "notes": [
+    "Existing vocabulary IDs and Chinese examples are preserved for exact word+reading matches.",
+    "New entries without Chinese example translations show the original English reference when available.",
+    "The JLPT level assignments are unofficial community guidance, not an official word list.",
+    "The entry せっけん is flagged for manual review because its English gloss appears inconsistent with the common meaning soap."
+  ]
+}

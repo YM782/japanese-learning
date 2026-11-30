@@ -109,6 +109,12 @@ function renderCard() {
   setText("exampleJapanese", word.example || "暂无例句");
   setText("exampleReading", word.exampleReading || "");
   setText("exampleChinese", word.exampleZh || "");
+  $("exampleChinese").hidden = !word.exampleZh;
+  const exampleEnglish = $("exampleEnglish");
+  if (exampleEnglish) {
+    setText("exampleEnglish", word.exampleEn ? "英文参考：" + word.exampleEn : "");
+    exampleEnglish.hidden = !word.exampleEn || !!word.exampleZh;
+  }
   $("speakWord").textContent = word.audioUrl ? "🔊 听真人发音" : "🔊 听单词发音";
   const wordAudioSource = word.audioSourceLabel || "Tofugu / WaniKani";
   $("speakExample").textContent = word.exampleAudioUrl ? "🔊 听真人例句 MP3" : "🔊 听例句（设备语音）";
@@ -197,7 +203,23 @@ function renderWordList() {
     container.appendChild(button);
   });
 }
+function populateCategoryOptions() {
+  const select = $("categorySelect");
+  if (!select) return;
+  const existing = new Set(Array.from(select.options).map((option) => option.value));
+  const categories = [...new Set(allWords().map((word) => word.category).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, "zh-CN"));
+  categories.forEach((category) => {
+    if (existing.has(category)) return;
+    const option = document.createElement("option");
+    option.value = category;
+    option.textContent = category;
+    select.appendChild(option);
+    existing.add(category);
+  });
+}
 function render() {
+  populateCategoryOptions();
   visibleWords = filteredWords();
   if (!visibleWords.some((word) => word.id === currentId)) {
     currentId = visibleWords.length ? visibleWords[0].id : null;
