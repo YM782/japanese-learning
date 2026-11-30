@@ -1,0 +1,847 @@
+{
+  "categories": [
+    {
+      "id": "family",
+      "label": "家庭生活",
+      "icon": "🏠",
+      "description": "起床、做饭、打扫与家人交流"
+    },
+    {
+      "id": "work",
+      "label": "工作生活",
+      "icon": "💼",
+      "description": "上班、入职、开会与同事沟通"
+    },
+    {
+      "id": "outside",
+      "label": "外出生活",
+      "icon": "🚉",
+      "description": "问路、乘车与日常出行"
+    },
+    {
+      "id": "dining",
+      "label": "餐饮生活",
+      "icon": "🍱",
+      "description": "便利店、居酒屋与点餐"
+    },
+    {
+      "id": "social",
+      "label": "社会生活",
+      "icon": "🏥",
+      "description": "银行、医院、租房与政府手续"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "family-morning",
+      "category": "family",
+      "categoryLabel": "家庭生活",
+      "title": "早晨起床与吃早饭",
+      "level": "N5",
+      "goal": "学会早上和家人打招呼、询问早餐、表达自己的安排。",
+      "tip": "「〜てくる」可以表示先去做某事，然后再回来；「〜もある？」用于询问是否也有某物。",
+      "lines": [
+        {
+          "role": "家人",
+          "japanese": "おはようございます。",
+          "reading": "おはようございます。",
+          "meaning": "早上好。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "你",
+          "japanese": "おはよう。朝ご飯は何？",
+          "reading": "おはよう。あさごはんはなに？",
+          "meaning": "早上好。早饭吃什么？",
+          "rubyHtml": "おはよう。<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>？"
+        },
+        {
+          "role": "家人",
+          "japanese": "パンと卵だよ。",
+          "reading": "ぱんとたまごだよ。",
+          "meaning": "面包和鸡蛋。",
+          "rubyHtml": "パンと<ruby>卵<rt>たまご</rt></ruby>だよ。"
+        },
+        {
+          "role": "你",
+          "japanese": "ありがとう。コーヒーもある？",
+          "reading": "ありがとう。こーひーもある？",
+          "meaning": "谢谢。也有咖啡吗？"
+        },
+        {
+          "role": "家人",
+          "japanese": "うん、テーブルの上にあるよ。",
+          "reading": "うん、てーぶるのうえにあるよ。",
+          "meaning": "有，在桌子上。",
+          "rubyHtml": "うん、テーブルの<ruby>上<rt>うえ</rt></ruby>にあるよ。"
+        },
+        {
+          "role": "你",
+          "japanese": "じゃあ、先に顔を洗ってくるね。",
+          "reading": "じゃあ、さきにかおをあらってくるね。",
+          "meaning": "那我先去洗脸。",
+          "rubyHtml": "じゃあ、<ruby>先<rt>さき</rt></ruby>に<ruby>顔<rt>かお</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ってくるね。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "听到的句子是什么意思？",
+        "options": [
+          "早饭吃什么？",
+          "今天几点出门？",
+          "咖啡在哪里？",
+          "你要去洗澡吗？"
+        ],
+        "answerIndex": 0,
+        "explanation": "「朝ご飯」是早饭，「何？」是“什么”。"
+      }
+    },
+    {
+      "id": "family-chores",
+      "category": "family",
+      "categoryLabel": "家庭生活",
+      "title": "一起做家务",
+      "level": "N5–N4",
+      "goal": "学会请求帮忙、分配家务和询问物品位置。",
+      "tip": "「〜てくれる？」是比较自然的请求表达；「〜たら」可以表示做完某事之后。",
+      "lines": [
+        {
+          "role": "家人",
+          "japanese": "洗濯物を干してくれる？",
+          "reading": "せんたくものをほしてくれる？",
+          "meaning": "你能帮忙晾衣服吗？",
+          "rubyHtml": "<ruby>洗濯物<rt>せんたくもの</rt></ruby>を<ruby>干<rt>ほ</rt></ruby>してくれる？"
+        },
+        {
+          "role": "你",
+          "japanese": "うん、今やるよ。",
+          "reading": "うん、いまやるよ。",
+          "meaning": "好，我现在就做。",
+          "rubyHtml": "うん、<ruby>今<rt>いま</rt></ruby>やるよ。"
+        },
+        {
+          "role": "家人",
+          "japanese": "ありがとう。私は部屋を掃除するね。",
+          "reading": "ありがとう。わたしはへやをそうじするね。",
+          "meaning": "谢谢。我来打扫房间。",
+          "rubyHtml": "ありがとう。<ruby>私<rt>わたし</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>を<ruby>掃除<rt>そうじ</rt></ruby>するね。"
+        },
+        {
+          "role": "你",
+          "japanese": "掃除機はどこ？",
+          "reading": "そうじきはどこ？",
+          "meaning": "吸尘器在哪里？",
+          "rubyHtml": "<ruby>掃除機<rt>そうじき</rt></ruby>はどこ？"
+        },
+        {
+          "role": "家人",
+          "japanese": "玄関の横にあるよ。",
+          "reading": "げんかんのよこにあるよ。",
+          "meaning": "在玄关旁边。",
+          "rubyHtml": "<ruby>玄関<rt>げんかん</rt></ruby>の<ruby>横<rt>よこ</rt></ruby>にあるよ。"
+        },
+        {
+          "role": "你",
+          "japanese": "分かった。終わったら窓も開けるね。",
+          "reading": "わかった。おわったらまどもあけるね。",
+          "meaning": "知道了。做完后我也把窗户打开。",
+          "rubyHtml": "<ruby>分<rt>わ</rt></ruby>かった。<ruby>終<rt>お</rt></ruby>わったら<ruby>窓<rt>まど</rt></ruby>も<ruby>開<rt>あ</rt></ruby>けるね。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 0,
+        "question": "对方请你做什么？",
+        "options": [
+          "洗碗",
+          "晾衣服",
+          "买菜",
+          "倒垃圾"
+        ],
+        "answerIndex": 1,
+        "explanation": "「洗濯物を干す」就是晾晒洗好的衣物。"
+      }
+    },
+    {
+      "id": "work-first-day",
+      "category": "work",
+      "categoryLabel": "工作生活",
+      "title": "第一天到公司上班",
+      "level": "N5–N4",
+      "goal": "练习初次见面、接受工作指示和向同事提问。",
+      "tip": "「お世話になります」是职场常用寒暄；「〜てもいいですか」用于礼貌地征求许可。",
+      "lines": [
+        {
+          "role": "你",
+          "japanese": "おはようございます。今日からお世話になります。",
+          "reading": "おはようございます。きょうからおせわになります。",
+          "meaning": "早上好，今天起请多关照。",
+          "rubyHtml": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>からお<ruby>世話<rt>せわ</rt></ruby>になります。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "同事",
+          "japanese": "おはようございます。こちらこそよろしくお願いします。",
+          "reading": "おはようございます。こちらこそよろしくおねがいします。",
+          "meaning": "早上好，我才要请你多关照。"
+        },
+        {
+          "role": "你",
+          "japanese": "まず何をすればいいですか。",
+          "reading": "まずなにをすればいいですか。",
+          "meaning": "我首先应该做什么？",
+          "rubyHtml": "まず<ruby>何<rt>なに</rt></ruby>をすればいいですか。"
+        },
+        {
+          "role": "同事",
+          "japanese": "先にこの資料を読んでください。",
+          "reading": "さきにこのしりょうをよんでください。",
+          "meaning": "请先读一下这份资料。",
+          "rubyHtml": "<ruby>先<rt>さき</rt></ruby>にこの<ruby>資料<rt>しりょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでください。"
+        },
+        {
+          "role": "你",
+          "japanese": "分からないことがあれば、聞いてもいいですか。",
+          "reading": "わからないことがあれば、きいてもいいですか。",
+          "meaning": "如果有不懂的地方，可以问吗？",
+          "rubyHtml": "<ruby>分<rt>わ</rt></ruby>からないことがあれば、<ruby>聞<rt>き</rt></ruby>いてもいいですか。"
+        },
+        {
+          "role": "同事",
+          "japanese": "もちろんです。いつでも聞いてください。",
+          "reading": "もちろんです。いつでもきいてください。",
+          "meaning": "当然可以。随时都可以问。",
+          "rubyHtml": "もちろんです。いつでも<ruby>聞<rt>き</rt></ruby>いてください。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "同事让你先做什么？",
+        "options": [
+          "先读资料",
+          "先去吃饭",
+          "先打电话",
+          "先回家"
+        ],
+        "answerIndex": 0,
+        "explanation": "「資料を読んでください」是“请阅读资料”。"
+      }
+    },
+    {
+      "id": "work-meeting",
+      "category": "work",
+      "categoryLabel": "工作生活",
+      "title": "参加工作会议",
+      "level": "N4",
+      "goal": "练习会议中确认日程、汇报工作和回答问题。",
+      "tip": "「〜について」表示“关于……”；「報告してください」是职场中常见的指示表达。",
+      "lines": [
+        {
+          "role": "负责人",
+          "japanese": "それでは、会議を始めます。",
+          "reading": "それでは、かいぎをはじめます。",
+          "meaning": "那么，现在开始开会。",
+          "rubyHtml": "それでは、<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。"
+        },
+        {
+          "role": "你",
+          "japanese": "今日の予定を確認してもいいですか。",
+          "reading": "きょうのよていをかくにんしてもいいですか。",
+          "meaning": "可以确认一下今天的安排吗？",
+          "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してもいいですか。"
+        },
+        {
+          "role": "负责人",
+          "japanese": "はい。まず、昨日の作業について報告してください。",
+          "reading": "はい。まず、きのうのさぎょうについてほうこくしてください。",
+          "meaning": "可以。首先，请汇报昨天的工作。",
+          "rubyHtml": "はい。まず、<ruby>昨日<rt>きのう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>について<ruby>報告<rt>ほうこく</rt></ruby>してください。"
+        },
+        {
+          "role": "你",
+          "japanese": "昨日は、ネットワークの設定を確認しました。",
+          "reading": "きのうは、ねっとわーくのせっていをかくにんしました。",
+          "meaning": "昨天我检查了网络设置。",
+          "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>は、ネットワークの<ruby>設定<rt>せってい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。"
+        },
+        {
+          "role": "负责人",
+          "japanese": "問題はありましたか。",
+          "reading": "もんだいはありましたか。",
+          "meaning": "有问题吗？",
+          "rubyHtml": "<ruby>問題<rt>もんだい</rt></ruby>はありましたか。"
+        },
+        {
+          "role": "你",
+          "japanese": "いいえ、特に問題ありませんでした。",
+          "reading": "いいえ、とくにもんだいありませんでした。",
+          "meaning": "没有，特别没有问题。",
+          "rubyHtml": "いいえ、<ruby>特<rt>とく</rt></ruby>に<ruby>問題<rt>もんだい</rt></ruby>ありませんでした。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "你昨天检查了什么？",
+        "options": [
+          "电脑价格",
+          "网络设置",
+          "会议资料",
+          "公司地址"
+        ],
+        "answerIndex": 1,
+        "explanation": "「ネットワークの設定」是网络设置。"
+      }
+    },
+    {
+      "id": "outside-directions",
+      "category": "outside",
+      "categoryLabel": "外出生活",
+      "title": "向路人询问车站方向",
+      "level": "N5",
+      "goal": "练习礼貌地引起注意、问路和确认步行时间。",
+      "tip": "「すみません」可以用于搭话；「〜くらい」表示大约的数量或时间。",
+      "lines": [
+        {
+          "role": "你",
+          "japanese": "すみません。",
+          "reading": "すみません。",
+          "meaning": "不好意思；劳驾。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "路人",
+          "japanese": "はい、何でしょうか。",
+          "reading": "はい、なんでしょうか。",
+          "meaning": "您好，有什么事吗？",
+          "rubyHtml": "はい、<ruby>何<rt>なん</rt></ruby>でしょうか。"
+        },
+        {
+          "role": "你",
+          "japanese": "駅はどこですか。",
+          "reading": "えきはどこですか。",
+          "meaning": "车站在哪里？",
+          "rubyHtml": "<ruby>駅<rt>えき</rt></ruby>はどこですか。"
+        },
+        {
+          "role": "路人",
+          "japanese": "この道をまっすぐ行ってください。",
+          "reading": "このみちをまっすぐいってください。",
+          "meaning": "请沿着这条路直走。",
+          "rubyHtml": "この<ruby>道<rt>みち</rt></ruby>をまっすぐ<ruby>行<rt>い</rt></ruby>ってください。"
+        },
+        {
+          "role": "你",
+          "japanese": "どのくらいかかりますか。",
+          "reading": "どのくらいかかりますか。",
+          "meaning": "大概要花多长时间？"
+        },
+        {
+          "role": "路人",
+          "japanese": "歩いて五分くらいです。",
+          "reading": "あるいてごふんくらいです。",
+          "meaning": "步行大约五分钟。",
+          "rubyHtml": "<ruby>歩<rt>ある</rt></ruby>いて<ruby>五分<rt>ごふん</rt></ruby>くらいです。"
+        },
+        {
+          "role": "你",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "meaning": "非常感谢。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "路人",
+          "japanese": "どういたしまして。",
+          "reading": "どういたしまして。",
+          "meaning": "不客气。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 5,
+        "question": "从这里走到车站大约需要多久？",
+        "options": [
+          "两分钟",
+          "五分钟",
+          "十分钟",
+          "二十分钟"
+        ],
+        "answerIndex": 1,
+        "explanation": "「五分くらい」表示大约五分钟。"
+      }
+    },
+    {
+      "id": "outside-train",
+      "category": "outside",
+      "categoryLabel": "外出生活",
+      "title": "乘坐电车确认路线",
+      "level": "N5–N4",
+      "goal": "练习确认电车方向、站数和乘车方式。",
+      "tip": "「〜まで」表示到某个地点为止；「あと三駅」表示还差三站。",
+      "lines": [
+        {
+          "role": "你",
+          "japanese": "すみません、この電車は新宿に行きますか。",
+          "reading": "すみません、このでんしゃはしんじゅくにいきますか。",
+          "meaning": "请问，这趟电车去新宿吗？",
+          "rubyHtml": "すみません、この<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>新宿<rt>しんじゅく</rt></ruby>に<ruby>行<rt>い</rt></ruby>きますか。"
+        },
+        {
+          "role": "乘客",
+          "japanese": "はい、行きますよ。",
+          "reading": "はい、いきますよ。",
+          "meaning": "是的，去的。",
+          "rubyHtml": "はい、<ruby>行<rt>い</rt></ruby>きますよ。"
+        },
+        {
+          "role": "你",
+          "japanese": "新宿まで何駅ですか。",
+          "reading": "しんじゅくまでなんえきですか。",
+          "meaning": "到新宿还有几站？",
+          "rubyHtml": "<ruby>新宿<rt>しんじゅく</rt></ruby>まで<ruby>何駅<rt>なんえき</rt></ruby>ですか。"
+        },
+        {
+          "role": "乘客",
+          "japanese": "あと三駅です。",
+          "reading": "あとさんえきです。",
+          "meaning": "还有三站。",
+          "rubyHtml": "あと<ruby>三駅<rt>さんえき</rt></ruby>です。"
+        },
+        {
+          "role": "你",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "meaning": "非常感谢。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "乘客",
+          "japanese": "そのまま乗っていてください。",
+          "reading": "そのままのっていてください。",
+          "meaning": "请继续坐着，不用换车。",
+          "rubyHtml": "そのまま<ruby>乗<rt>の</rt></ruby>っていてください。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "到新宿还有几站？",
+        "options": [
+          "一站",
+          "两站",
+          "三站",
+          "五站"
+        ],
+        "answerIndex": 2,
+        "explanation": "「あと三駅」就是“还有三站”。"
+      }
+    },
+    {
+      "id": "dining-konbini",
+      "category": "dining",
+      "categoryLabel": "餐饮生活",
+      "title": "在便利店买饭团",
+      "level": "N5",
+      "goal": "练习购买食物、回答是否加热以及是否需要购物袋。",
+      "tip": "「〜を二つください」是购买两个物品的常用表达；「そのままで大丈夫です」表示不用处理、保持原样即可。",
+      "lines": [
+        {
+          "role": "店员",
+          "japanese": "いらっしゃいませ。",
+          "reading": "いらっしゃいませ。",
+          "meaning": "欢迎光临。"
+        },
+        {
+          "role": "你",
+          "japanese": "おにぎりを二つください。",
+          "reading": "おにぎりをふたつください。",
+          "meaning": "请给我两个饭团。",
+          "rubyHtml": "おにぎりを<ruby>二<rt>ふた</rt></ruby>つください。"
+        },
+        {
+          "role": "店员",
+          "japanese": "温めますか。",
+          "reading": "あたためますか。",
+          "meaning": "需要加热吗？",
+          "rubyHtml": "<ruby>温<rt>あたた</rt></ruby>めますか。"
+        },
+        {
+          "role": "你",
+          "japanese": "いいえ、そのままで大丈夫です。",
+          "reading": "いいえ、そのままでだいじょうぶです。",
+          "meaning": "不用，这样就可以。",
+          "rubyHtml": "いいえ、そのままで<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。"
+        },
+        {
+          "role": "店员",
+          "japanese": "袋はお付けしますか。",
+          "reading": "ふくろはおつけしますか。",
+          "meaning": "需要袋子吗？",
+          "rubyHtml": "<ruby>袋<rt>ふくろ</rt></ruby>はお<ruby>付<rt>つ</rt></ruby>けしますか。"
+        },
+        {
+          "role": "你",
+          "japanese": "はい、一枚お願いします。",
+          "reading": "はい、いちまいおねがいします。",
+          "meaning": "要的，请给我一个袋子。",
+          "rubyHtml": "はい、<ruby>一枚<rt>いちまい</rt></ruby>お願いします。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 2,
+        "question": "店员问你什么？",
+        "options": [
+          "要不要加热？",
+          "要不要筷子？",
+          "要不要收据？",
+          "要不要换商品？"
+        ],
+        "answerIndex": 0,
+        "explanation": "「温めますか」是询问是否需要加热。"
+      }
+    },
+    {
+      "id": "dining-izakaya",
+      "category": "dining",
+      "categoryLabel": "餐饮生活",
+      "title": "和同事去居酒屋点餐",
+      "level": "N4",
+      "goal": "练习入店、说明人数、点饮料和下单。",
+      "tip": "「何名様ですか」是店员询问人数的礼貌说法；「お願いします」可以礼貌地点单。",
+      "lines": [
+        {
+          "role": "店员",
+          "japanese": "いらっしゃいませ。何名様ですか。",
+          "reading": "いらっしゃいませ。なんめいさまですか。",
+          "meaning": "欢迎光临。请问几位？",
+          "rubyHtml": "いらっしゃいませ。<ruby>何名様<rt>なんめいさま</rt></ruby>ですか。"
+        },
+        {
+          "role": "你",
+          "japanese": "二人です。",
+          "reading": "ふたりです。",
+          "meaning": "两位。",
+          "rubyHtml": "<ruby>二人<rt>ふたり</rt></ruby>です。"
+        },
+        {
+          "role": "店员",
+          "japanese": "お飲み物は何にしますか。",
+          "reading": "おのみものはなににしますか。",
+          "meaning": "饮料要点什么？",
+          "rubyHtml": "お<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は<ruby>何<rt>なに</rt></ruby>にしますか。"
+        },
+        {
+          "role": "你",
+          "japanese": "ウーロン茶を一つと、生ビールを一つお願いします。",
+          "reading": "うーろんちゃをひとつと、なまびーるをひとつおねがいします。",
+          "meaning": "请来一杯乌龙茶和一杯生啤。"
+        },
+        {
+          "role": "店员",
+          "japanese": "お料理はお決まりですか。",
+          "reading": "おりょうりはおきまりですか。",
+          "meaning": "菜品决定好了吗？",
+          "rubyHtml": "お<ruby>料理<rt>りょうり</rt></ruby>はお<ruby>決<rt>き</rt></ruby>まりですか。"
+        },
+        {
+          "role": "你",
+          "japanese": "枝豆と焼き鳥をお願いします。",
+          "reading": "えだまめとやきとりをおねがいします。",
+          "meaning": "请来毛豆和烤鸡串。",
+          "rubyHtml": "<ruby>枝豆<rt>えだまめ</rt></ruby>と<ruby>焼<rt>や</rt></ruby>き<ruby>鳥<rt>とり</rt></ruby>をお願いします。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "你点了什么饮料？",
+        "options": [
+          "绿茶和咖啡",
+          "乌龙茶和生啤",
+          "可乐和水",
+          "果汁和红茶"
+        ],
+        "answerIndex": 1,
+        "explanation": "「ウーロン茶」是乌龙茶，「生ビール」是生啤酒。"
+      }
+    },
+    {
+      "id": "social-bank",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "在日本银行开设账户",
+      "level": "N4",
+      "goal": "练习说明开户目的、出示在留卡和填写申请资料。",
+      "tip": "「〜たいです」表示愿望；「〜ばいいですか」用于询问应该怎么做。",
+      "lines": [
+        {
+          "role": "银行职员",
+          "japanese": "いらっしゃいませ。本日はどのようなご用件ですか。",
+          "reading": "いらっしゃいませ。ほんじつはどのようなごようけんですか。",
+          "meaning": "欢迎光临。今天有什么可以帮您？",
+          "rubyHtml": "いらっしゃいませ。<ruby>本日<rt>ほんじつ</rt></ruby>はどのようなご<ruby>用件<rt>ようけん</rt></ruby>ですか。"
+        },
+        {
+          "role": "你",
+          "japanese": "銀行口座を作りたいです。",
+          "reading": "ぎんこうこうざをつくりたいです。",
+          "meaning": "我想开一个银行账户。",
+          "rubyHtml": "<ruby>銀行口座<rt>ぎんこうこうざ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りたいです。"
+        },
+        {
+          "role": "银行职员",
+          "japanese": "在留カードを見せてください。",
+          "reading": "ざいりゅうかーどをみせてください。",
+          "meaning": "请出示在留卡。",
+          "rubyHtml": "<ruby>在留<rt>ざいりゅう</rt></ruby>カードを<ruby>見<rt>み</rt></ruby>せてください。"
+        },
+        {
+          "role": "你",
+          "japanese": "はい、こちらです。",
+          "reading": "はい、こちらです。",
+          "meaning": "好的，在这里。"
+        },
+        {
+          "role": "银行职员",
+          "japanese": "ありがとうございます。こちらの書類にご記入ください。",
+          "reading": "ありがとうございます。こちらのしょるいにごきにゅうください。",
+          "meaning": "谢谢。请填写这份文件。",
+          "rubyHtml": "ありがとうございます。こちらの<ruby>書類<rt>しょるい</rt></ruby>にご<ruby>記入<rt>きにゅう</rt></ruby>ください。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "你",
+          "japanese": "分かりました。ここに住所を書けばいいですか。",
+          "reading": "わかりました。ここにじゅうしょをかけばいいですか。",
+          "meaning": "明白了。这里填写地址就可以吗？",
+          "rubyHtml": "<ruby>分<rt>わ</rt></ruby>かりました。ここに<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>書<rt>か</rt></ruby>けばいいですか。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "你到银行想办理什么？",
+        "options": [
+          "申请信用卡",
+          "开设银行账户",
+          "兑换外币",
+          "申请贷款"
+        ],
+        "answerIndex": 1,
+        "explanation": "「銀行口座を作りたいです」表示想开设银行账户。"
+      }
+    },
+    {
+      "id": "social-clinic",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "在医院说明身体不舒服",
+      "level": "N5–N4",
+      "goal": "练习描述症状、回答医生提问和配合检查。",
+      "tip": "「〜から」可以表示症状从什么时候开始；「少しあります」表示有一点。",
+      "lines": [
+        {
+          "role": "医生",
+          "japanese": "今日はどうされましたか。",
+          "reading": "きょうはどうされましたか。",
+          "meaning": "今天哪里不舒服？",
+          "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>はどうされましたか。"
+        },
+        {
+          "role": "你",
+          "japanese": "昨日から頭が痛いです。",
+          "reading": "きのうからあたまがいたいです。",
+          "meaning": "从昨天开始头疼。",
+          "rubyHtml": "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。"
+        },
+        {
+          "role": "医生",
+          "japanese": "熱はありますか。",
+          "reading": "ねつはありますか。",
+          "meaning": "发烧吗？",
+          "rubyHtml": "<ruby>熱<rt>ねつ</rt></ruby>はありますか。"
+        },
+        {
+          "role": "你",
+          "japanese": "少しあります。",
+          "reading": "すこしあります。",
+          "meaning": "有一点。",
+          "rubyHtml": "<ruby>少<rt>すこ</rt></ruby>しあります。"
+        },
+        {
+          "role": "医生",
+          "japanese": "では、こちらで体温を測ってください。",
+          "reading": "では、こちらでたいおんをはかってください。",
+          "meaning": "那么，请在这里测量体温。",
+          "rubyHtml": "では、こちらで<ruby>体温<rt>たいおん</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ってください。"
+        },
+        {
+          "role": "你",
+          "japanese": "はい、分かりました。",
+          "reading": "はい、わかりました。",
+          "meaning": "好的，明白了。",
+          "rubyHtml": "はい、<ruby>分<rt>わ</rt></ruby>かりました。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "你从什么时候开始头疼？",
+        "options": [
+          "今天早上",
+          "昨天",
+          "上周",
+          "一个月前"
+        ],
+        "answerIndex": 1,
+        "explanation": "「昨日から」表示从昨天开始。"
+      }
+    },
+    {
+      "id": "social-rental",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "看房时询问房租和交通",
+      "level": "N5–N4",
+      "goal": "练习看房、询问租金、交通距离和生活条件。",
+      "tip": "「家賃」是房租；「歩いて十分」表示步行十分钟。",
+      "lines": [
+        {
+          "role": "你",
+          "japanese": "この部屋を見せていただけますか。",
+          "reading": "このへやをみせていただけますか。",
+          "meaning": "可以让我看看这个房间吗？",
+          "rubyHtml": "この<ruby>部屋<rt>へや</rt></ruby>を<ruby>見<rt>み</rt></ruby>せていただけますか。"
+        },
+        {
+          "role": "中介",
+          "japanese": "はい、こちらへどうぞ。",
+          "reading": "はい、こちらへどうぞ。",
+          "meaning": "可以，请这边走。"
+        },
+        {
+          "role": "你",
+          "japanese": "家賃はいくらですか。",
+          "reading": "やちんはいくらですか。",
+          "meaning": "房租多少钱？",
+          "rubyHtml": "<ruby>家賃<rt>やちん</rt></ruby>はいくらですか。"
+        },
+        {
+          "role": "中介",
+          "japanese": "月に七万円です。",
+          "reading": "つきにななまんえんです。",
+          "meaning": "每月七万日元。",
+          "rubyHtml": "<ruby>月<rt>つき</rt></ruby>に<ruby>七万円<rt>ななまんえん</rt></ruby>です。"
+        },
+        {
+          "role": "你",
+          "japanese": "駅まで近いですか。",
+          "reading": "えきまでちかいですか。",
+          "meaning": "离车站近吗？",
+          "rubyHtml": "<ruby>駅<rt>えき</rt></ruby>まで<ruby>近<rt>ちか</rt></ruby>いですか。"
+        },
+        {
+          "role": "中介",
+          "japanese": "歩いて十分くらいです。",
+          "reading": "あるいてじゅっぷんくらいです。",
+          "meaning": "步行大约十分钟。",
+          "rubyHtml": "<ruby>歩<rt>ある</rt></ruby>いて<ruby>十分<rt>じゅっぷん</rt></ruby>くらいです。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "这个房间每月租金是多少？",
+        "options": [
+          "五万日元",
+          "六万日元",
+          "七万日元",
+          "八万日元"
+        ],
+        "answerIndex": 2,
+        "explanation": "「月に七万円」表示每月七万日元。"
+      }
+    },
+    {
+      "id": "social-cityhall",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "在市役所办理住民票",
+      "level": "N4",
+      "goal": "练习说明办理事项、填写申请书和询问表格。",
+      "tip": "「住民票を取る」表示取得住民票；「〜ばいいですか」用于询问填写方法。",
+      "lines": [
+        {
+          "role": "你",
+          "japanese": "すみません。住民票を取りたいです。",
+          "reading": "すみません。じゅうみんひょうをとりたいです。",
+          "meaning": "不好意思，我想开具住民票。",
+          "rubyHtml": "すみません。<ruby>住民票<rt>じゅうみんひょう</rt></ruby>を<ruby>取<rt>と</rt></ruby>りたいです。"
+        },
+        {
+          "role": "职员",
+          "japanese": "こちらの申請書に記入してください。",
+          "reading": "こちらのしんせいしょにきにゅうしてください。",
+          "meaning": "请填写这张申请表。",
+          "rubyHtml": "こちらの<ruby>申請書<rt>しんせいしょ</rt></ruby>に<ruby>記入<rt>きにゅう</rt></ruby>してください。"
+        },
+        {
+          "role": "你",
+          "japanese": "分からないところがあります。",
+          "reading": "わからないところがあります。",
+          "meaning": "有些地方我不明白。",
+          "rubyHtml": "<ruby>分<rt>わ</rt></ruby>からないところがあります。"
+        },
+        {
+          "role": "职员",
+          "japanese": "どの部分ですか。",
+          "reading": "どのぶぶんですか。",
+          "meaning": "是哪一部分？",
+          "rubyHtml": "どの<ruby>部分<rt>ぶぶん</rt></ruby>ですか。"
+        },
+        {
+          "role": "你",
+          "japanese": "ここに住所を書けばいいですか。",
+          "reading": "ここにじゅうしょをかけばいいですか。",
+          "meaning": "这里填写地址就可以吗？",
+          "rubyHtml": "ここに<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>書<rt>か</rt></ruby>けばいいですか。"
+        },
+        {
+          "role": "职员",
+          "japanese": "はい、そのとおりです。",
+          "reading": "はい、そのとおりです。",
+          "meaning": "是的，正是这样。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 0,
+        "question": "你在市役所想办理什么？",
+        "options": [
+          "申请护照",
+          "开具住民票",
+          "办理驾照",
+          "缴纳水费"
+        ],
+        "answerIndex": 1,
+        "explanation": "「住民票を取りたいです」表示想取得住民票。"
+      }
+    }
+  ]
+}
