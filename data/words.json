@@ -8,7 +8,8 @@
     "level": "N5",
     "example": "私は学生です。",
     "exampleReading": "わたしはがくせいです。",
-    "exampleZh": "我是学生。"
+    "exampleZh": "我是学生。",
+    "category": "人物"
   },
   {
     "id": "gakusei",
@@ -19,7 +20,8 @@
     "level": "N5",
     "example": "私は大学生です。",
     "exampleReading": "わたしはだいがくせいです。",
-    "exampleZh": "我是大学生。"
+    "exampleZh": "我是大学生。",
+    "category": "人物"
   },
   {
     "id": "sensei",
@@ -30,7 +32,8 @@
     "level": "N5",
     "example": "田中先生は日本語を教えています。",
     "exampleReading": "たなかせんせいはにほんごをおしえています。",
-    "exampleZh": "田中老师正在教日语。"
+    "exampleZh": "田中老师正在教日语。",
+    "category": "职业"
   },
   {
     "id": "gakkou",
@@ -41,7 +44,8 @@
     "level": "N5",
     "example": "毎朝、学校へ行きます。",
     "exampleReading": "まいあさ、がっこうへいきます。",
-    "exampleZh": "我每天早上去学校。"
+    "exampleZh": "我每天早上去学校。",
+    "category": "地点"
   },
   {
     "id": "nihon",
@@ -52,7 +56,8 @@
     "level": "N5",
     "example": "日本に住んでいます。",
     "exampleReading": "にほんにすんでいます。",
-    "exampleZh": "我住在日本。"
+    "exampleZh": "我住在日本。",
+    "category": "地点"
   },
   {
     "id": "tomodachi",
@@ -63,7 +68,8 @@
     "level": "N5",
     "example": "友達と映画を見ます。",
     "exampleReading": "ともだちとえいがをみます。",
-    "exampleZh": "我和朋友看电影。"
+    "exampleZh": "我和朋友看电影。",
+    "category": "人物"
   },
   {
     "id": "kazoku",
@@ -74,7 +80,8 @@
     "level": "N5",
     "example": "私の家族は四人です。",
     "exampleReading": "わたしのかぞくはよにんです。",
-    "exampleZh": "我家有四口人。"
+    "exampleZh": "我家有四口人。",
+    "category": "家庭"
   },
   {
     "id": "hon",
@@ -85,7 +92,8 @@
     "level": "N5",
     "example": "毎晩、本を読みます。",
     "exampleReading": "まいばん、ほんをよみます。",
-    "exampleZh": "我每天晚上读书。"
+    "exampleZh": "我每天晚上读书。",
+    "category": "文具"
   },
   {
     "id": "mizu",
@@ -96,7 +104,8 @@
     "level": "N5",
     "example": "水を一杯ください。",
     "exampleReading": "みずをいっぱいください。",
-    "exampleZh": "请给我一杯水。"
+    "exampleZh": "请给我一杯水。",
+    "category": "饮食"
   },
   {
     "id": "taberu",
@@ -107,7 +116,8 @@
     "level": "N5",
     "example": "朝ご飯を食べます。",
     "exampleReading": "あさごはんをたべます。",
-    "exampleZh": "我吃早饭。"
+    "exampleZh": "我吃早饭。",
+    "category": "动词"
   },
   {
     "id": "nomu",
@@ -118,7 +128,8 @@
     "level": "N5",
     "example": "毎朝、水を飲みます。",
     "exampleReading": "まいあさ、みずをのみます。",
-    "exampleZh": "我每天早上喝水。"
+    "exampleZh": "我每天早上喝水。",
+    "category": "动词"
   },
   {
     "id": "iku",
@@ -129,7 +140,8 @@
     "level": "N5",
     "example": "明日、学校へ行きます。",
     "exampleReading": "あした、がっこうへいきます。",
-    "exampleZh": "明天去学校。"
+    "exampleZh": "明天去学校。",
+    "category": "动词"
   },
   {
     "id": "kuru",
@@ -140,7 +152,8 @@
     "level": "N5",
     "example": "友達が家に来ます。",
     "exampleReading": "ともだちがいえにきます。",
-    "exampleZh": "朋友来我家。"
+    "exampleZh": "朋友来我家。",
+    "category": "动词"
   },
   {
     "id": "miru",
@@ -151,7 +164,8 @@
     "level": "N5",
     "example": "夜、映画を見ます。",
     "exampleReading": "よる、えいがをみます。",
-    "exampleZh": "晚上看电影。"
+    "exampleZh": "晚上看电影。",
+    "category": "动词"
   },
   {
     "id": "kiku",
@@ -162,7 +176,8 @@
     "level": "N5",
     "example": "音楽を聞きます。",
     "exampleReading": "おんがくをききます。",
-    "exampleZh": "我听音乐。"
+    "exampleZh": "我听音乐。",
+    "category": "动词"
   },
   {
     "id": "hanasu",
@@ -173,7 +188,8 @@
     "level": "N5",
     "example": "日本語で話してください。",
     "exampleReading": "にほんごではなしてください。",
-    "exampleZh": "请用日语说。"
+    "exampleZh": "请用日语说。",
+    "category": "动词"
   },
   {
     "id": "kau",
@@ -184,7 +200,8 @@
     "level": "N5",
     "example": "スーパーで野菜を買います。",
     "exampleReading": "スーパーでやさいをかいます。",
-    "exampleZh": "我在超市买蔬菜。"
+    "exampleZh": "我在超市买蔬菜。",
+    "category": "动词"
   },
   {
     "id": "ookii",
@@ -195,7 +212,8 @@
     "level": "N5",
     "example": "大きい犬がいます。",
     "exampleReading": "おおきいいぬがいます。",
-    "exampleZh": "有一只大狗。"
+    "exampleZh": "有一只大狗。",
+    "category": "形容词"
   },
   {
     "id": "chiisai",
@@ -206,7 +224,8 @@
     "level": "N5",
     "example": "小さい部屋に住んでいます。",
     "exampleReading": "ちいさいへやにすんでいます。",
-    "exampleZh": "我住在一间小房间里。"
+    "exampleZh": "我住在一间小房间里。",
+    "category": "形容词"
   },
   {
     "id": "atarashii",
@@ -217,7 +236,8 @@
     "level": "N5",
     "example": "新しい本を買いました。",
     "exampleReading": "あたらしいほんをかいました。",
-    "exampleZh": "我买了一本新书。"
+    "exampleZh": "我买了一本新书。",
+    "category": "形容词"
   },
   {
     "id": "kyou",
@@ -228,7 +248,8 @@
     "level": "N5",
     "example": "今日は仕事があります。",
     "exampleReading": "きょうはしごとがあります。",
-    "exampleZh": "我今天有工作。"
+    "exampleZh": "我今天有工作。",
+    "category": "时间"
   },
   {
     "id": "ashita",
@@ -239,7 +260,8 @@
     "level": "N5",
     "example": "明日は休みです。",
     "exampleReading": "あしたはやすみです。",
-    "exampleZh": "明天休息。"
+    "exampleZh": "明天休息。",
+    "category": "时间"
   },
   {
     "id": "kinou",
@@ -250,7 +272,8 @@
     "level": "N5",
     "example": "昨日は雨でした。",
     "exampleReading": "きのうはあめでした。",
-    "exampleZh": "昨天下雨了。"
+    "exampleZh": "昨天下雨了。",
+    "category": "时间"
   },
   {
     "id": "jikan",
@@ -261,7 +284,8 @@
     "level": "N5",
     "example": "今、少し時間があります。",
     "exampleReading": "いま、すこしじかんがあります。",
-    "exampleZh": "我现在有一点时间。"
+    "exampleZh": "我现在有一点时间。",
+    "category": "时间"
   },
   {
     "id": "shigoto",
@@ -272,7 +296,8 @@
     "level": "N5",
     "example": "今日は仕事がありません。",
     "exampleReading": "きょうはしごとがありません。",
-    "exampleZh": "我今天没有工作。"
+    "exampleZh": "我今天没有工作。",
+    "category": "职业"
   },
   {
     "id": "densha",
@@ -283,7 +308,8 @@
     "level": "N5",
     "example": "電車で会社へ行きます。",
     "exampleReading": "でんしゃでかいしゃへいきます。",
-    "exampleZh": "我坐电车去公司。"
+    "exampleZh": "我坐电车去公司。",
+    "category": "交通"
   },
   {
     "id": "eki",
@@ -294,7 +320,8 @@
     "level": "N5",
     "example": "駅で友達を待ちます。",
     "exampleReading": "えきでともだちをまちます。",
-    "exampleZh": "我在车站等朋友。"
+    "exampleZh": "我在车站等朋友。",
+    "category": "交通"
   },
   {
     "id": "tenki",
@@ -305,7 +332,8 @@
     "level": "N5",
     "example": "今日は天気がいいです。",
     "exampleReading": "きょうはてんきがいいです。",
-    "exampleZh": "今天天气很好。"
+    "exampleZh": "今天天气很好。",
+    "category": "天气"
   },
   {
     "id": "nihongo",
@@ -316,7 +344,8 @@
     "level": "N5",
     "example": "日本語を勉強しています。",
     "exampleReading": "にほんごをべんきょうしています。",
-    "exampleZh": "我正在学习日语。"
+    "exampleZh": "我正在学习日语。",
+    "category": "学习"
   },
   {
     "id": "benkyou",
@@ -327,7 +356,8 @@
     "level": "N5",
     "example": "毎日、日本語を勉強します。",
     "exampleReading": "まいにち、にほんごをべんきょうします。",
-    "exampleZh": "我每天学习日语。"
+    "exampleZh": "我每天学习日语。",
+    "category": "学习"
   },
   {
     "id": "ryokou",
@@ -338,7 +368,8 @@
     "level": "N4",
     "example": "来年、日本を旅行したいです。",
     "exampleReading": "らいねん、にほんをりょこうしたいです。",
-    "exampleZh": "我明年想去日本旅行。"
+    "exampleZh": "我明年想去日本旅行。",
+    "category": "旅行"
   },
   {
     "id": "okane",
@@ -349,7 +380,8 @@
     "level": "N5",
     "example": "旅行のためにお金を貯めています。",
     "exampleReading": "りょこうのためにおかねをためています。",
-    "exampleZh": "我正在为了旅行存钱。"
+    "exampleZh": "我正在为了旅行存钱。",
+    "category": "生活"
   },
   {
     "id": "mise",
@@ -360,7 +392,8 @@
     "level": "N5",
     "example": "あの店はとても有名です。",
     "exampleReading": "あのみせはとてもゆうめいです。",
-    "exampleZh": "那家店非常有名。"
+    "exampleZh": "那家店非常有名。",
+    "category": "地点"
   },
   {
     "id": "shokuji",
@@ -371,7 +404,8 @@
     "level": "N4",
     "example": "家族と一緒に食事をします。",
     "exampleReading": "かぞくといっしょにしょくじをします。",
-    "exampleZh": "我和家人一起吃饭。"
+    "exampleZh": "我和家人一起吃饭。",
+    "category": "饮食"
   },
   {
     "id": "izakaya",
@@ -382,7 +416,8 @@
     "level": "N4",
     "example": "友達と居酒屋で食事をしました。",
     "exampleReading": "ともだちといざかやでしょくじをしました。",
-    "exampleZh": "我和朋友在居酒屋吃了饭。"
+    "exampleZh": "我和朋友在居酒屋吃了饭。",
+    "category": "饮食"
   },
   {
     "id": "shizuka",
@@ -393,7 +428,8 @@
     "level": "N5",
     "example": "この町は静かです。",
     "exampleReading": "このまちはしずかです。",
-    "exampleZh": "这个城镇很安静。"
+    "exampleZh": "这个城镇很安静。",
+    "category": "形容词"
   },
   {
     "id": "omoshiroi",
@@ -404,7 +440,8 @@
     "level": "N4",
     "example": "この映画はとても面白いです。",
     "exampleReading": "このえいがはとてもおもしろいです。",
-    "exampleZh": "这部电影非常有趣。"
+    "exampleZh": "这部电影非常有趣。",
+    "category": "形容词"
   },
   {
     "id": "benri",
@@ -415,7 +452,8 @@
     "level": "N4",
     "example": "このアプリは便利です。",
     "exampleReading": "このアプリはべんりです。",
-    "exampleZh": "这个应用程序很方便。"
+    "exampleZh": "这个应用程序很方便。",
+    "category": "形容词"
   },
   {
     "id": "anzen",
@@ -426,7 +464,8 @@
     "level": "N4",
     "example": "この町は夜も安全です。",
     "exampleReading": "このまちはよるもあんぜんです。",
-    "exampleZh": "这个城镇晚上也很安全。"
+    "exampleZh": "这个城镇晚上也很安全。",
+    "category": "形容词"
   },
   {
     "id": "bunka",
@@ -437,7 +476,8 @@
     "level": "extra",
     "example": "日本の文化に興味があります。",
     "exampleReading": "にほんのぶんかにきょうみがあります。",
-    "exampleZh": "我对日本文化感兴趣。"
+    "exampleZh": "我对日本文化感兴趣。",
+    "category": "文化"
   },
   {
     "id": "n5-core-001",
