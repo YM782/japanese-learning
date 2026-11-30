@@ -205,6 +205,7 @@ function renderScene() {
         '<span class="scene-pill">' + escapeHtml(scene.categoryLabel) + '</span>' +
         '<span class="scene-pill level">' + escapeHtml(scene.level) + '</span>' +
         '<span class="scene-pill">' + scene.lines.length + ' 句对话</span>' +
+        '<span class="scene-pill audio-coverage">' + scene.lines.filter(line => line.audioUrl).length + ' 句真人 MP3</span>' +
         (progress.mistakes.includes(scene.id) ? '<span class="scene-pill mistake-pill">待复习</span>' : "") +
         (done ? '<span class="scene-pill level">已完成 ✓</span>' : "") +
       '</div>' +
