@@ -1321,6 +1321,432 @@
           "exampleMeaning": "我可以先确认合同再签字吗？"
         }
       ]
+    },
+    {
+      "id": "it-daily-standup",
+      "vocabulary": [
+        {
+          "id": "shinchoku",
+          "word": "進捗",
+          "reading": "しんちょく",
+          "meaning": "进展；进度",
+          "level": "N3",
+          "example": "進捗がありましたら、チャットで共有します。",
+          "exampleReading": "しんちょくがありましたら、ちゃっとできょうゆうします。",
+          "exampleMeaning": "有进展的话，我会在聊天工具里同步。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shougai",
+          "word": "障害",
+          "reading": "しょうがい",
+          "meaning": "故障；障碍",
+          "level": "N3",
+          "example": "ネットワーク障害について、引き続き調査します。",
+          "exampleReading": "ねっとわーくしょうがいについて、ひきつづきちょうさします。",
+          "exampleMeaning": "我会继续调查网络故障。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "ichiji-chousa",
+          "word": "一次調査",
+          "reading": "いちじちょうさ",
+          "meaning": "初步调查；第一轮调查",
+          "level": "N3",
+          "example": "一次調査の結果をまとめます。",
+          "exampleReading": "いちじちょうさのけっかをまとめます。",
+          "exampleMeaning": "整理初步调查结果。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "eikyou-han-i",
+          "word": "影響範囲",
+          "reading": "えいきょうはんい",
+          "meaning": "影响范围",
+          "level": "N3",
+          "example": "影響範囲を確認する予定です。",
+          "exampleReading": "えいきょうはんいをかくにんするよていです。",
+          "exampleMeaning": "计划确认影响范围。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "shidai",
+          "pattern": "〜次第",
+          "level": "N3",
+          "explanation": "表示前项一完成，就立即进行后项。常用于工作汇报、通知和正式沟通。",
+          "formation": "动词ます形去ます + 次第；名词 + 次第",
+          "example": "原因が分かり次第、チームに報告してください。",
+          "exampleReading": "げんいんがわかりしだい、ちーむにほうこくしてください。",
+          "exampleMeaning": "一旦查明原因，请马上向团队报告。"
+        },
+        {
+          "id": "yotei-desu",
+          "pattern": "〜予定です",
+          "level": "N4",
+          "explanation": "表示已经安排或计划要做的事情，适合说明工作计划和预计完成时间。",
+          "formation": "动词辞书形／名词 + の + 予定です",
+          "example": "午後三時までに、影響範囲を確認する予定です。",
+          "exampleReading": "ごごさんじまでに、えいきょうはんいをかくにんするよていです。",
+          "exampleMeaning": "计划在下午三点前确认影响范围。"
+        }
+      ]
+    },
+    {
+      "id": "it-network-incident",
+      "vocabulary": [
+        {
+          "id": "setsuzoku",
+          "word": "接続",
+          "reading": "せつぞく",
+          "meaning": "连接；接入",
+          "level": "N3",
+          "example": "サーバーに接続できないそうです。",
+          "exampleReading": "さーばーにせつぞくできないそうです。",
+          "exampleMeaning": "听说无法连接服务器。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "log",
+          "word": "ログ",
+          "reading": "ろぐ",
+          "meaning": "日志",
+          "level": "N3",
+          "example": "ログを確認したところ、エラーが記録されていました。",
+          "exampleReading": "ろぐをかくにんしたところ、えらーがきろくされていました。",
+          "exampleMeaning": "查看日志后发现记录了错误。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "namae-kaiketsu",
+          "word": "名前解決",
+          "reading": "なまえかいけつ",
+          "meaning": "名称解析；DNS 解析",
+          "level": "N3",
+          "example": "DNSの名前解決に失敗していました。",
+          "exampleReading": "でぃーえぬえすのなまえかいけつにしっぱいしていました。",
+          "exampleMeaning": "DNS 名称解析失败了。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "genin",
+          "word": "原因",
+          "reading": "げんいん",
+          "meaning": "原因",
+          "level": "N3",
+          "example": "原因を特定するまで、影響範囲を確認します。",
+          "exampleReading": "げんいんをとくていするまで、えいきょうはんいをかくにんします。",
+          "exampleMeaning": "确定原因之前，我会确认影响范围。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "you-desu",
+          "pattern": "〜ようです",
+          "level": "N4",
+          "explanation": "根据观察到的情况或听到的信息进行推测，相当于“好像……”。",
+          "formation": "动词普通形／い形容词普通形／な形容词词干 + な + ようです",
+          "example": "午前十時ごろから発生しているようです。",
+          "exampleReading": "ごぜんじゅうじごろからはっせいしているようです。",
+          "exampleMeaning": "好像是从上午十点左右开始发生的。"
+        },
+        {
+          "id": "ta-tokoro",
+          "pattern": "〜たところ",
+          "level": "N3",
+          "explanation": "表示实际做了某个动作后，发现了某种结果或情况。",
+          "formation": "动词た形 + ところ",
+          "example": "ログを確認したところ、DNSの名前解決に失敗していました。",
+          "exampleReading": "ろぐをかくにんしたところ、でぃーえぬえすのなまえかいけつにしっぱいしていました。",
+          "exampleMeaning": "查看日志后发现 DNS 名称解析失败。"
+        }
+      ]
+    },
+    {
+      "id": "it-troubleshooting",
+      "vocabulary": [
+        {
+          "id": "wariateru",
+          "word": "割り当てる",
+          "reading": "わりあてる",
+          "meaning": "分配；指派",
+          "level": "N3",
+          "example": "IPアドレスが正しく割り当てられているか確認してください。",
+          "exampleReading": "あいぴーあどれすがただしくわりあてられているかかくにんしてください。",
+          "exampleMeaning": "请确认 IP 地址是否正确分配。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kotei-ip",
+          "word": "固定IP",
+          "reading": "こていあいぴー",
+          "meaning": "固定 IP 地址",
+          "level": "N3",
+          "example": "固定IPに変更した後で、もう一度接続を試してください。",
+          "exampleReading": "こていあいぴーにへんこうしたあとで、もういちどせつぞくをためしてください。",
+          "exampleMeaning": "改成固定 IP 后再试一次连接。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "gateway",
+          "word": "ゲートウェイ",
+          "reading": "げーとうぇい",
+          "meaning": "网关",
+          "level": "N3",
+          "example": "ゲートウェイの設定を確認してください。",
+          "exampleReading": "げーとうぇいのせっていをかくにんしてください。",
+          "exampleMeaning": "请检查网关设置。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "nyuuryoku-misu",
+          "word": "入力ミス",
+          "reading": "にゅうりょくみす",
+          "meaning": "输入错误",
+          "level": "N3",
+          "example": "ゲートウェイの入力ミスが見つかりました。",
+          "exampleReading": "げーとうぇいのにゅうりょくみすがみつかりました。",
+          "exampleMeaning": "发现了网关输入错误。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ta-ato-de",
+          "pattern": "〜た後で",
+          "level": "N5",
+          "explanation": "表示先完成前项动作，再进行后项动作。",
+          "formation": "动词た形 + 後で",
+          "example": "固定IPに変更した後で、もう一度接続を試してください。",
+          "exampleReading": "こていあいぴーにへんこうしたあとで、もういちどせつぞくをためしてください。",
+          "exampleMeaning": "改成固定 IP 后，再试一次连接。"
+        },
+        {
+          "id": "ta-kekka",
+          "pattern": "〜た結果",
+          "level": "N3",
+          "explanation": "说明经过某个行动、调查或尝试之后得到的结果。",
+          "formation": "动词た形 + 結果",
+          "example": "設定を見直した結果、ゲートウェイの入力ミスが見つかりました。",
+          "exampleReading": "せっていをみなおしたけっか、げーとうぇいのにゅうりょくみすがみつかりました。",
+          "exampleMeaning": "重新检查设置后，发现网关输入错误。"
+        }
+      ]
+    },
+    {
+      "id": "it-code-review",
+      "vocabulary": [
+        {
+          "id": "kansuu",
+          "word": "関数",
+          "reading": "かんすう",
+          "meaning": "函数",
+          "level": "N3",
+          "example": "この関数は、エラー処理が不足しているように見えます。",
+          "exampleReading": "このかんすうは、えらーしょりがふそくしているようにみえます。",
+          "exampleMeaning": "这个函数看起来错误处理不够充分。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "reigai",
+          "word": "例外",
+          "reading": "れいがい",
+          "meaning": "异常；例外",
+          "level": "N3",
+          "example": "どのような場合に、例外が発生しますか。",
+          "exampleReading": "どのようなばあいに、れいがいがはっせいしますか。",
+          "exampleMeaning": "在什么情况下会发生异常？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shori",
+          "word": "処理",
+          "reading": "しょり",
+          "meaning": "处理；处理过程",
+          "level": "N3",
+          "example": "例外処理を追加します。",
+          "exampleReading": "れいがいしょりをついかします。",
+          "exampleMeaning": "我会添加异常处理。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "jikkou",
+          "word": "実行",
+          "reading": "じっこう",
+          "meaning": "执行；运行",
+          "level": "N3",
+          "example": "もう一度テストを実行してもらえますか。",
+          "exampleReading": "もういちどてすとをじっこうしてもらえますか。",
+          "exampleMeaning": "可以再运行一次测试吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "baai-ni-sonaete",
+          "pattern": "〜場合に備えて",
+          "level": "N3",
+          "explanation": "表示为了应对某种可能发生的情况而提前准备。",
+          "formation": "动词普通形／名词 + の + 場合に備えて",
+          "example": "データベースに接続できない場合に備えて、ログを出力したほうがいいです。",
+          "exampleReading": "でーたべーすにせつぞくできないばあいにそなえて、ろぐをしゅつりょくしたほうがいいです。",
+          "exampleMeaning": "为了应对无法连接数据库的情况，最好输出日志。"
+        },
+        {
+          "id": "te-moraemasu-ka",
+          "pattern": "〜てもらえますか",
+          "level": "N4",
+          "explanation": "礼貌地请求对方为自己做某事，常用于同事间的工作请求。",
+          "formation": "动词て形 + もらえますか",
+          "example": "もう一度テストを実行してもらえますか。",
+          "exampleReading": "もういちどてすとをじっこうしてもらえますか。",
+          "exampleMeaning": "可以再运行一次测试吗？"
+        }
+      ]
+    },
+    {
+      "id": "it-security-incident",
+      "vocabulary": [
+        {
+          "id": "fushin",
+          "word": "不審",
+          "reading": "ふしん",
+          "meaning": "可疑；异常",
+          "level": "N3",
+          "example": "不審なログインを検知しました。",
+          "exampleReading": "ふしんなろぐいんをけんちしました。",
+          "exampleMeaning": "检测到了可疑登录。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kenchi",
+          "word": "検知",
+          "reading": "けんち",
+          "meaning": "检测；探测到",
+          "level": "N3",
+          "example": "不審なログインを検知しました。",
+          "exampleReading": "ふしんなろぐいんをけんちしました。",
+          "exampleMeaning": "检测到了可疑登录。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kengen",
+          "word": "権限",
+          "reading": "けんげん",
+          "meaning": "权限",
+          "level": "N3",
+          "example": "アクセス権限を制限したほうがいいと思います。",
+          "exampleReading": "あくせすけんげんをせいげんしたほうがいいとおもいます。",
+          "exampleMeaning": "我认为最好限制访问权限。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "ryuushutsu",
+          "word": "流出",
+          "reading": "りゅうしゅつ",
+          "meaning": "泄露；流出",
+          "level": "N3",
+          "example": "情報が外部に流出したかどうか、確認できますか。",
+          "exampleReading": "じょうほうががいぶにりゅうしゅつしたかどうか、かくにんできますか。",
+          "exampleMeaning": "可以确认信息是否泄露到外部吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "aida",
+          "pattern": "〜間",
+          "level": "N3",
+          "explanation": "表示某个动作或状态持续的期间，常用于说明临时措施的有效时间。",
+          "formation": "动词ている形 + 間；名词 + の + 間",
+          "example": "調査している間、アクセス権限を制限したほうがいいと思います。",
+          "exampleReading": "ちょうさしているあいだ、あくせすけんげんをせいげんしたほうがいいとおもいます。",
+          "exampleMeaning": "我认为调查期间最好限制访问权限。"
+        },
+        {
+          "id": "ka-douka",
+          "pattern": "〜かどうか",
+          "level": "N4",
+          "explanation": "用于把“是否……”作为确认、判断或询问的内容。",
+          "formation": "普通形 + かどうか",
+          "example": "情報が外部に流出したかどうか、確認できますか。",
+          "exampleReading": "じょうほうががいぶにりゅうしゅつしたかどうか、かくにんできますか。",
+          "exampleMeaning": "可以确认信息是否泄露到外部吗？"
+        }
+      ]
+    },
+    {
+      "id": "it-architecture-meeting",
+      "vocabulary": [
+        {
+          "id": "kousei",
+          "word": "構成",
+          "reading": "こうせい",
+          "meaning": "构成；架构",
+          "level": "N3",
+          "example": "このシステムは、複数のサーバーで構成されています。",
+          "exampleReading": "このしすてむは、ふくすうのさーばーでこうせいされています。",
+          "exampleMeaning": "这个系统由多台服务器构成。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "fuka",
+          "word": "負荷",
+          "reading": "ふか",
+          "meaning": "负载；负荷",
+          "level": "N3",
+          "example": "負荷が高くなった場合でも、サービスを継続できますか。",
+          "exampleReading": "ふかがたかくなったばあいでも、さーびすをけいぞくできますか。",
+          "exampleMeaning": "即使负载升高，也能继续提供服务吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "jouchouka",
+          "word": "冗長化",
+          "reading": "じょうちょうか",
+          "meaning": "冗余化；冗余设计",
+          "level": "N3",
+          "example": "サーバーを冗長化することで、障害時もサービスを止めずに運用できます。",
+          "exampleReading": "さーばーをじょうちょうかすることで、しょうがいじもさーびすをとめずにうんようできます。",
+          "exampleMeaning": "通过服务器冗余化，故障时也能维持服务。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "teiansho",
+          "word": "提案書",
+          "reading": "ていあんしょ",
+          "meaning": "提案书；方案文件",
+          "level": "N3",
+          "example": "次回の会議までに提案書を作成します。",
+          "exampleReading": "じかいのかいぎまでにていあんしょをさくせいします。",
+          "exampleMeaning": "我会在下次会议前制作提案书。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "baai-demo",
+          "pattern": "〜場合でも",
+          "level": "N3",
+          "explanation": "表示即使在某种假设或特殊情况下，后项仍然成立。",
+          "formation": "普通形 + 場合でも；名词 + の場合でも",
+          "example": "負荷が高くなった場合でも、サービスを継続できますか。",
+          "exampleReading": "ふかがたかくなったばあいでも、さーびすをけいぞくできますか。",
+          "exampleMeaning": "即使负载升高，也能继续提供服务吗？"
+        },
+        {
+          "id": "ta-ue-de",
+          "pattern": "〜たうえで",
+          "level": "N3",
+          "explanation": "表示先完成前项或充分考虑前项，再进行后项；常用于商务和正式讨论。",
+          "formation": "动词た形 + うえで；名词 + のうえで",
+          "example": "コストも考慮したうえで、構成を決めたいですね。",
+          "exampleReading": "こすともこうりょしたうえで、こうせいをきめたいですね。",
+          "exampleMeaning": "我们应该考虑成本后再决定架构。"
+        }
+      ]
     }
   ]
 }
