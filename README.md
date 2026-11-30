@@ -80,10 +80,10 @@ JLPT level labels are study guidance, not an official exhaustive vocabulary list
 ## Japanese Daily-life Scenario Training（日语生活场景训练）
 
 - Training page: https://ym782.github.io/japanese-learning/scenarios.html
-- The first release includes 12 practical dialogues across five themes: family, work, going out, dining, and social life.
+- The first release includes 12 practical dialogues and 76 dialogue lines across five themes: family, work, going out, dining, and social life.
 - Each dialogue line provides Japanese text, hiragana reading, and Chinese translation. Ruby furigana is shown above many kanji, with a full hiragana reading underneath.
 - Listen to individual lines or the full dialogue, hide/reveal translations, and complete a short listening quiz for each scene.
-- Lines with a verified open-license recording play the credited human MP3. Other lines use the Japanese voice available from the browser or operating system; these are clearly labeled as device speech, not human recordings.
+- Six dialogue-line placements currently use verified open-license human MP3 recordings (three distinct expressions); lines with a verified open-license recording play the credited human MP3. Other lines use the Japanese voice available from the browser or operating system; these are clearly labeled as device speech, not human recordings.
 - The shadowing button uses browser Japanese speech recognition when supported. Microphone access is requested by the browser; recognition accuracy depends on the device, environment, and pronunciation.
 - Scene completion is stored in the current browser using local storage. It is not automatically synchronized across devices.
 - Audio attribution and license details are documented in [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
