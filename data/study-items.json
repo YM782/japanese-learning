@@ -1747,6 +1747,432 @@
           "exampleMeaning": "我们应该考虑成本后再决定架构。"
         }
       ]
+    },
+    {
+      "id": "life-social-insurance",
+      "vocabulary": [
+        {
+          "id": "shakai-hoken",
+          "word": "社会保険",
+          "reading": "しゃかいほけん",
+          "meaning": "社会保险",
+          "level": "N3",
+          "example": "入社後の社会保険について、何か質問はありますか。",
+          "exampleReading": "にゅうしゃごのしゃかいほけんについて、なにかしつもんはありますか。",
+          "exampleMeaning": "入职后关于社会保险，有什么问题吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kenkou-hoken",
+          "word": "健康保険",
+          "reading": "けんこうほけん",
+          "meaning": "健康保险",
+          "level": "N3",
+          "example": "健康保険と厚生年金保険の加入手続きを確認します。",
+          "exampleReading": "けんこうほけんとこうせいねんきんほけんのかにゅうてつづきをかくにんします。",
+          "exampleMeaning": "确认健康保险和厚生年金保险的加入手续。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kousei-nenkin",
+          "word": "厚生年金保険",
+          "reading": "こうせいねんきんほけん",
+          "meaning": "厚生年金保险",
+          "level": "N3",
+          "example": "厚生年金保険の加入条件を確認します。",
+          "exampleReading": "こうせいねんきんほけんのかにゅうじょうけんをかくにんします。",
+          "exampleMeaning": "确认厚生年金保险的加入条件。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "hokenryou",
+          "word": "保険料",
+          "reading": "ほけんりょう",
+          "meaning": "保险费",
+          "level": "N3",
+          "example": "保険料は毎月の給与から差し引かれます。",
+          "exampleReading": "ほけんりょうはまいつきのきゅうよからさしひかれます。",
+          "exampleMeaning": "保险费每月从工资中扣除。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-tsuite",
+          "pattern": "〜について",
+          "level": "N3",
+          "explanation": "以某个主题为中心进行说明、提问或讨论。",
+          "formation": "名词 + について",
+          "example": "社会保険について、何か質問はありますか。",
+          "exampleReading": "しゃかいほけんについて、なにかしつもんはありますか。",
+          "exampleMeaning": "关于社会保险，有什么问题吗？"
+        },
+        {
+          "id": "ta-ue-de-life",
+          "pattern": "〜たうえで",
+          "level": "N3",
+          "explanation": "先完成前项或充分确认前项，再进行后项；常用于正式说明和工作场景。",
+          "formation": "动词た形 + うえで；名词 + のうえで",
+          "example": "加入条件を確認したうえで、会社が必要な手続きを進めます。",
+          "exampleReading": "かにゅうじょうけんをかくにんしたうえで、かいしゃがひつようなてつづきをすすめます。",
+          "exampleMeaning": "确认加入条件后，公司会办理必要手续。"
+        }
+      ]
+    },
+    {
+      "id": "life-payroll-tax",
+      "vocabulary": [
+        {
+          "id": "kyuuyo-meisai",
+          "word": "給与明細",
+          "reading": "きゅうよめいさい",
+          "meaning": "工资单",
+          "level": "N3",
+          "example": "給与明細の見方について教えていただけますか。",
+          "exampleReading": "きゅうよめいさいのみかたについておしえていただけますか。",
+          "exampleMeaning": "可以教我怎么看工资单吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "soushikyuugaku",
+          "word": "総支給額",
+          "reading": "そうしきゅうがく",
+          "meaning": "工资总额；税前总支付额",
+          "level": "N3",
+          "example": "総支給額と控除額を確認してください。",
+          "exampleReading": "そうしきゅうがくとこうじょがくをかくにんしてください。",
+          "exampleMeaning": "请确认工资总额和扣除额。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "koujo",
+          "word": "控除",
+          "reading": "こうじょ",
+          "meaning": "扣除",
+          "level": "N3",
+          "example": "社会保険料などが給与から控除されます。",
+          "exampleReading": "しゃかいほけんりょうなどがきゅうよからこうじょされます。",
+          "exampleMeaning": "社会保险费等会从工资中扣除。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "juuminzei",
+          "word": "住民税",
+          "reading": "じゅうみんぜい",
+          "meaning": "居民税；住民税",
+          "level": "N3",
+          "example": "住民税の扱いは状況によって異なります。",
+          "exampleReading": "じゅうみんぜいのあつかいはじょうきょうによってことなります。",
+          "exampleMeaning": "住民税的处理方式因情况而异。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-yotte-kotonaru",
+          "pattern": "〜によって異なる",
+          "level": "N3",
+          "explanation": "表示结果或处理方式因人、条件、地区或情况而不同。",
+          "formation": "名词 + によって異なる",
+          "example": "住民税の扱いは状況によって異なります。",
+          "exampleReading": "じゅうみんぜいのあつかいはじょうきょうによってことなります。",
+          "exampleMeaning": "住民税的处理方式因情况而异。"
+        },
+        {
+          "id": "ta-ato",
+          "pattern": "〜た後",
+          "level": "N3",
+          "explanation": "表示某个动作或过程完成之后。",
+          "formation": "动词た形 + 後（あと）",
+          "example": "所得税や社会保険料などが差し引かれた後の金額です。",
+          "exampleReading": "しょとくぜいやしゃかいほけんりょうなどがさしひかれたあとのきんがくです。",
+          "exampleMeaning": "这是扣除所得税和社会保险费等之后的金额。"
+        }
+      ]
+    },
+    {
+      "id": "life-employment-contract",
+      "vocabulary": [
+        {
+          "id": "roudou-jouken-tsuuchisho",
+          "word": "労働条件通知書",
+          "reading": "ろうどうじょうけんつうちしょ",
+          "meaning": "劳动条件通知书",
+          "level": "N3",
+          "example": "雇用契約を結ぶ前に、労働条件通知書を確認してください。",
+          "exampleReading": "こようけいやくをむすぶまえに、ろうどうじょうけんつうちしょをかくにんしてください。",
+          "exampleMeaning": "签订劳动合同之前，请确认劳动条件通知书。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shotei-roudou-jikan",
+          "word": "所定労働時間",
+          "reading": "しょていろうどうじかん",
+          "meaning": "规定工作时间",
+          "level": "N3",
+          "example": "所定労働時間と休日について確認したいです。",
+          "exampleReading": "しょていろうどうじかんときゅうじつについてかくにんしたいです。",
+          "exampleMeaning": "我想确认规定工作时间和休息日。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "warimashi-chingin",
+          "word": "割増賃金",
+          "reading": "わりましちんぎん",
+          "meaning": "加成工资；加班等适用的额外工资",
+          "level": "N3",
+          "example": "割増賃金はどのように計算されますか。",
+          "exampleReading": "わりましちんぎんはどのようにけいさんされますか。",
+          "exampleMeaning": "加成工资会如何计算？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "yuukyuu-kyuuka",
+          "word": "有給休暇",
+          "reading": "ゆうきゅうきゅうか",
+          "meaning": "带薪休假",
+          "level": "N3",
+          "example": "有給休暇の申請方法を確認したいです。",
+          "exampleReading": "ゆうきゅうきゅうかのしんせいほうほうをかくにんしたいです。",
+          "exampleMeaning": "我想确认带薪休假的申请方法。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "baai",
+          "pattern": "〜場合",
+          "level": "N3",
+          "explanation": "用于说明假设条件或某种情况发生时的应对方式。",
+          "formation": "普通形 + 場合；名词 + の場合",
+          "example": "残業が発生した場合、割増賃金はどのように計算されますか。",
+          "exampleReading": "ざんぎょうがはっせいしたばあい、わりましちんぎんはどのようにけいさんされますか。",
+          "exampleMeaning": "如果发生加班，加班工资会如何计算？"
+        },
+        {
+          "id": "ni-motozuite",
+          "pattern": "〜に基づいて",
+          "level": "N3",
+          "explanation": "表示以某项规则、资料、事实或依据为基础。",
+          "formation": "名词 + に基づいて",
+          "example": "就業規則と適用される法律に基づいて計算します。",
+          "exampleReading": "しゅうぎょうきそくとてきようされるほうりつにもとづいてけいさんします。",
+          "exampleMeaning": "会根据就业规则和适用法律计算。"
+        }
+      ]
+    },
+    {
+      "id": "life-clinic-visit",
+      "vocabulary": [
+        {
+          "id": "monshin-hyou",
+          "word": "問診票",
+          "reading": "もんしんひょう",
+          "meaning": "问诊表",
+          "level": "N3",
+          "example": "こちらの問診票に症状を記入してください。",
+          "exampleReading": "こちらのもんしんひょうにしょうじょうをきにゅうしてください。",
+          "exampleMeaning": "请在这份问诊表上填写症状。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shoujou",
+          "word": "症状",
+          "reading": "しょうじょう",
+          "meaning": "症状",
+          "level": "N3",
+          "example": "症状と現在服用している薬を記入してください。",
+          "exampleReading": "しょうじょうとげんざいふくようしているくすりをきにゅうしてください。",
+          "exampleMeaning": "请填写症状和目前服用的药物。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "fukuyou",
+          "word": "服用",
+          "reading": "ふくよう",
+          "meaning": "服用；口服药物",
+          "level": "N3",
+          "example": "現在服用している薬はありますか。",
+          "exampleReading": "げんざいふくようしているくすりはありますか。",
+          "exampleMeaning": "目前有正在服用的药物吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shinsatsu",
+          "word": "診察",
+          "reading": "しんさつ",
+          "meaning": "诊察；看诊",
+          "level": "N3",
+          "example": "診察の前に健康保険の資格を確認します。",
+          "exampleReading": "しんさつのまえにけんこうほけんのしかくをかくにんします。",
+          "exampleMeaning": "诊察前会确认健康保险资格。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "you-ni-naru",
+          "pattern": "〜ようになる",
+          "level": "N3",
+          "explanation": "表示某种状态、能力或习惯发生变化，变成某种状态。",
+          "formation": "动词辞书形／ない形 + ようになる",
+          "example": "今朝から咳も出るようになりました。",
+          "exampleReading": "けさからせきもでるようになりました。",
+          "exampleMeaning": "从今天早上开始也出现咳嗽了。"
+        },
+        {
+          "id": "baai-clinic",
+          "pattern": "〜場合",
+          "level": "N3",
+          "explanation": "用于说明某种情况成立时应采取的做法。",
+          "formation": "普通形 + 場合；名词 + の場合",
+          "example": "薬のアレルギーがある場合は、どこに書けばいいですか。",
+          "exampleReading": "くすりのあれるぎーがあるばあいは、どこにかけばいいですか。",
+          "exampleMeaning": "如果有药物过敏，应该写在哪里？"
+        }
+      ]
+    },
+    {
+      "id": "life-moving-house",
+      "vocabulary": [
+        {
+          "id": "shoki-hiyou",
+          "word": "初期費用",
+          "reading": "しょきひよう",
+          "meaning": "初期费用；入住前期费用",
+          "level": "N3",
+          "example": "初期費用と契約条件をご確認ください。",
+          "exampleReading": "しょきひようとけいやくじょうけんをごかくにんください。",
+          "exampleMeaning": "请确认初期费用和合同条件。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shikikin",
+          "word": "敷金",
+          "reading": "しききん",
+          "meaning": "押金；敷金",
+          "level": "N3",
+          "example": "敷金と礼金は、それぞれいくらですか。",
+          "exampleReading": "しききんとれいきんは、それぞれいくらですか。",
+          "exampleMeaning": "押金和礼金分别是多少？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "reikin",
+          "word": "礼金",
+          "reading": "れいきん",
+          "meaning": "礼金",
+          "level": "N3",
+          "example": "礼金の金額を確認したいです。",
+          "exampleReading": "れいきんのきんがくをかくにんしたいです。",
+          "exampleMeaning": "我想确认礼金的金额。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "hoshou-gaisha",
+          "word": "保証会社",
+          "reading": "ほしょうがいしゃ",
+          "meaning": "租房保证公司",
+          "level": "N3",
+          "example": "保証会社の利用料も必要です。",
+          "exampleReading": "ほしょうがいしゃのりようりょうもひつようです。",
+          "exampleMeaning": "还需要保证公司的使用费。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "mae-ni",
+          "pattern": "〜前に",
+          "level": "N3",
+          "explanation": "表示在某个动作或事件发生之前。",
+          "formation": "动词辞书形 + 前に；名词 + の前に",
+          "example": "契約する前に、初期費用と契約条件をご確認ください。",
+          "exampleReading": "けいやくするまえに、しょきひようとけいやくじょうけんをごかくにんください。",
+          "exampleMeaning": "签约之前，请确认初期费用和合同条件。"
+        },
+        {
+          "id": "baai-ga-aru",
+          "pattern": "〜場合がある",
+          "level": "N3",
+          "explanation": "表示某种情况有时可能发生，并非每次都必然发生。",
+          "formation": "普通形 + 場合がある",
+          "example": "ガスの開栓には、立ち会いが必要な場合があります。",
+          "exampleReading": "がすのかいせんには、たちあいがひつようなばあいがあります。",
+          "exampleMeaning": "开通燃气时，有时需要本人在场。"
+        }
+      ]
+    },
+    {
+      "id": "life-labour-consultation",
+      "vocabulary": [
+        {
+          "id": "mibarai-chingin",
+          "word": "未払い賃金",
+          "reading": "みばらいちんぎん",
+          "meaning": "未支付工资；拖欠工资",
+          "level": "N3",
+          "example": "未払いの賃金について、まだ解決していません。",
+          "exampleReading": "みばらいのちんぎんについて、まだかいけつしていません。",
+          "exampleMeaning": "拖欠工资的问题仍未解决。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kinmu-kiroku",
+          "word": "勤務記録",
+          "reading": "きんむきろく",
+          "meaning": "工作记录；出勤记录",
+          "level": "N3",
+          "example": "給与明細や勤務記録を保存しています。",
+          "exampleReading": "きゅうよめいさいやきんむきろくをほぞんしています。",
+          "exampleMeaning": "我保存了工资单和工作记录。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "roudoukyoku",
+          "word": "労働局",
+          "reading": "ろうどうきょく",
+          "meaning": "劳动局",
+          "level": "N3",
+          "example": "労働局の相談窓口について調べています。",
+          "exampleReading": "ろうどうきょくのそうだんまどぐちについてしらべています。",
+          "exampleMeaning": "我正在了解劳动局的咨询窗口。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "sougou-roudou-soudan",
+          "word": "総合労働相談コーナー",
+          "reading": "そうごうろうどうそうだんこーなー",
+          "meaning": "综合劳动咨询窗口",
+          "level": "N3",
+          "example": "総合労働相談コーナーで相談できます。",
+          "exampleReading": "そうごうろうどうそうだんこーなーでそうだんできます。",
+          "exampleMeaning": "可以在综合劳动咨询窗口进行咨询。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "te-oku",
+          "pattern": "〜ておく",
+          "level": "N3",
+          "explanation": "表示为了将来使用或应对某种情况，事先做好准备。",
+          "formation": "动词て形 + おく",
+          "example": "記録を整理しておくといいですよ。",
+          "exampleReading": "きろくをせいりしておくといいですよ。",
+          "exampleMeaning": "最好事先整理好记录。"
+        },
+        {
+          "id": "ni-yotte-kotonaru-life",
+          "pattern": "〜によって異なる",
+          "level": "N3",
+          "explanation": "表示不同对象、窗口或条件会导致不同结果。",
+          "formation": "名词 + によって異なる",
+          "example": "窓口によって対応言語が異なります。",
+          "exampleReading": "まどぐちによってたいおうげんごがことなります。",
+          "exampleMeaning": "不同窗口提供的语言服务有所不同。"
+        }
+      ]
     }
   ]
 }
