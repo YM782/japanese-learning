@@ -2170,6 +2170,105 @@
         "answerIndex": 0,
         "explanation": "「労働局の総合労働相談コーナー」是劳动局的综合劳动咨询窗口。"
       }
+    },
+    {
+      "id": "outside-hotel-checkout",
+      "category": "outside",
+      "categoryLabel": "外出生活",
+      "title": "在酒店前台退房",
+      "level": "N5",
+      "goal": "听懂前台让你在哪里签字。",
+      "tip": "口语里可以省略「を」，说「チェックアウトお願いします」。",
+      "lines": [
+        {
+          "role": "住客",
+          "japanese": "チェックアウトお願いします。",
+          "reading": "ちぇっくあうとおねがいします。",
+          "meaning": "麻烦帮我退房。",
+          "audioUrl": "audio/dialogue/162446.mp3",
+          "audioPage": "https://tatoeba.org/en/sentences/show/2666710",
+          "audioSpeaker": "Mizu",
+          "audioLicense": "CC BY-NC 4.0",
+          "audioSourceLabel": "Tatoeba"
+        },
+        {
+          "role": "前台",
+          "japanese": "こちらに印鑑かサインをお願いします。",
+          "reading": "こちらにいんかんかさいんをおねがいします。",
+          "meaning": "请在这里盖章或签字。",
+          "audioUrl": "audio/dialogue/191493.mp3",
+          "audioPage": "https://tatoeba.org/en/sentences/show/3193627",
+          "audioSpeaker": "yomi",
+          "audioLicense": "CC BY-NC 4.0",
+          "audioSourceLabel": "Tatoeba"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "前台请住客做什么？",
+        "options": [
+          "交还房卡",
+          "在这里盖章或签字",
+          "出示车票"
+        ],
+        "answerIndex": 1,
+        "explanation": "「印鑑かサイン」给出了两种选择。"
+      }
+    },
+    {
+      "id": "it-startup-help",
+      "category": "it",
+      "categoryLabel": "IT职场",
+      "title": "向 IT 支持说明电脑无法启动",
+      "level": "N4",
+      "goal": "说清电脑原本能启动、现在却启动不了的变化。",
+      "tip": "「起動しません」说的是当前状态。「起動しなくなりました」还说明以前能启动。",
+      "lines": [
+        {
+          "role": "IT 支持",
+          "japanese": "お手伝いしましょうか？",
+          "reading": "おてつだいしましょうか？",
+          "meaning": "需要我帮忙吗？",
+          "audioUrl": "audio/dialogue/103609.mp3",
+          "audioPage": "https://tatoeba.org/en/sentences/show/2125747",
+          "audioSpeaker": "yomi",
+          "audioLicense": "CC BY-NC 4.0",
+          "audioSourceLabel": "Tatoeba"
+        },
+        {
+          "role": "同事",
+          "japanese": "パソコンが起動しなくなりました。",
+          "reading": "ぱそこんがきどうしなくなりました。",
+          "meaning": "我的电脑启动不了了。",
+          "audioUrl": "audio/dialogue/168906.mp3",
+          "audioPage": "https://tatoeba.org/en/sentences/show/2869687",
+          "audioSpeaker": "Mizu",
+          "audioLicense": "CC BY-NC 4.0",
+          "audioSourceLabel": "Tatoeba"
+        },
+        {
+          "role": "IT 支持",
+          "japanese": "ちょっと待って下さい。",
+          "reading": "ちょっとまってください。",
+          "meaning": "请稍等一下。",
+          "audioUrl": "audio/dialogue/12698.mp3",
+          "audioPage": "https://tatoeba.org/en/sentences/show/202733",
+          "audioSpeaker": "huizi99",
+          "audioLicense": "CC BY-NC 4.0",
+          "audioSourceLabel": "Tatoeba"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "同事报告了什么变化？",
+        "options": [
+          "电脑启动变慢了",
+          "电脑会自动关机",
+          "电脑现在启动不了了"
+        ],
+        "answerIndex": 2,
+        "explanation": "「起動しなくなりました」说明电脑以前能启动，现在启动不了了。"
+      }
     }
   ]
 }

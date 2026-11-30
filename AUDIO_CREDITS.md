@@ -360,3 +360,16 @@
 - 本次为原有词库新增 652 个 Tofugu/WaniKani 真人 MP3 链接；与原有词汇及其他已授权录音合并后，当前词汇库共有 945 条真人音频链接。
 - 新增链接使用固定来源版本：`9725e0e7d628ab616e8b14e126d3daa33eba8d36`。例如，词条“青い（あおい）”对应文件 `青い【あおい】.mp3`。
 - 877 条精确匹配和每条音频的署名字段均保存在 `data/words.json`；本文件上方原始 293 条表格保留作逐条历史登记。
+
+
+## 酒店退房与 IT 支持对话
+
+以下对话由 Tatoeba 独立例句编排。日语原文采用 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/)，本站编写平假名、中文翻译与练习。以下 MP3 原样保存，采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，限非商业使用。
+
+| 日语原句与出处 | 句子贡献者 | 录音贡献者与原始音频 |
+|---|---|---|
+| [チェックアウトお願いします。](https://tatoeba.org/en/sentences/show/2666710) | tommy_san | [Mizu](https://tatoeba.org/en/audio/download/162446) |
+| [こちらに印鑑かサインをお願いします。](https://tatoeba.org/en/sentences/show/3193627) | tommy_san | [yomi](https://tatoeba.org/en/audio/download/191493) |
+| [お手伝いしましょうか？](https://tatoeba.org/en/sentences/show/2125747) | bunbuku | [yomi](https://tatoeba.org/en/audio/download/103609) |
+| [パソコンが起動しなくなりました。](https://tatoeba.org/en/sentences/show/2869687) | tommy_san | [Mizu](https://tatoeba.org/en/audio/download/168906) |
+| [ちょっと待って下さい。](https://tatoeba.org/en/sentences/show/202733) | bunbuku | [huizi99](https://tatoeba.org/en/audio/download/12698) |

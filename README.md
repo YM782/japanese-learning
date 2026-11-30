@@ -75,7 +75,7 @@ Start with [COURSE-INDEX.md](COURSE-INDEX.md)（課程索引），再閱讀 [STU
 - Learning progress and custom words are stored locally in the current browser.
 - GitHub Pages publishes the static site from the source configured under Settings → Pages. After a commit, allow a few minutes for deployment and check the Pages status if the page has not updated.
 
-The vocabulary deck now contains 1,367 entries: 735 N5 and 632 N4 (1,304 from OpenJLPT plus 63 previously curated additions). JLPT labels are unofficial community-level approximations, not an official exhaustive list. The deck has 945 human-audio links. There are 307 Chinese example translations; where a new source example has no Chinese translation, the card shows its original English reference rather than inventing a translation.
+The vocabulary deck now contains 1,379 entries: 740 N5 and 639 N4 (1,304 from OpenJLPT plus 75 curated additions). JLPT labels are unofficial community-level approximations, not an official exhaustive list. The deck has 945 human-audio links. There are 307 Chinese example translations; where a new source example has no Chinese translation, the card shows its original English reference rather than inventing a translation.
 
 
 ## Japanese Daily-life Scenario Training（日语生活场景训练）

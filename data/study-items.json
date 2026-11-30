@@ -2173,6 +2173,159 @@
           "exampleMeaning": "不同窗口提供的语言服务有所不同。"
         }
       ]
+    },
+    {
+      "id": "outside-hotel-checkout",
+      "vocabulary": [
+        {
+          "id": "word-1",
+          "word": "チェックアウト",
+          "reading": "ちぇっくあうと",
+          "meaning": "退房",
+          "level": "N5",
+          "example": "チェックアウトお願いします。",
+          "exampleReading": "ちぇっくあうとおねがいします。",
+          "exampleMeaning": "麻烦帮我退房。"
+        },
+        {
+          "id": "word-2",
+          "word": "こちら",
+          "reading": "こちら",
+          "meaning": "这里",
+          "level": "N5",
+          "example": "こちらに印鑑かサインをお願いします。",
+          "exampleReading": "こちらにいんかんかさいんをおねがいします。",
+          "exampleMeaning": "请在这里盖章或签字。"
+        },
+        {
+          "id": "word-3",
+          "word": "印鑑",
+          "reading": "いんかん",
+          "meaning": "印章",
+          "level": "N5",
+          "example": "こちらに印鑑かサインをお願いします。",
+          "exampleReading": "こちらにいんかんかさいんをおねがいします。",
+          "exampleMeaning": "请在这里盖章或签字。"
+        },
+        {
+          "id": "word-4",
+          "word": "サイン",
+          "reading": "さいん",
+          "meaning": "签名",
+          "level": "N5",
+          "example": "こちらに印鑑かサインをお願いします。",
+          "exampleReading": "こちらにいんかんかさいんをおねがいします。",
+          "exampleMeaning": "请在这里盖章或签字。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "grammar-1",
+          "pattern": "〜をお願いします",
+          "level": "N5",
+          "explanation": "礼貌地请对方办理事情或提供所需物品。",
+          "formation": "名词 + をお願いします",
+          "example": "チェックアウトお願いします。",
+          "exampleReading": "ちぇっくあうとおねがいします。",
+          "exampleMeaning": "麻烦帮我退房。",
+          "audioUrl": "audio/dialogue/162446.mp3"
+        },
+        {
+          "id": "grammar-2",
+          "pattern": "A か B",
+          "level": "N5",
+          "explanation": "在两个选项中任选其一。",
+          "formation": "名词 A + か + 名词 B",
+          "example": "こちらに印鑑かサインをお願いします。",
+          "exampleReading": "こちらにいんかんかさいんをおねがいします。",
+          "exampleMeaning": "请在这里盖章或签字。",
+          "audioUrl": "audio/dialogue/191493.mp3"
+        }
+      ]
+    },
+    {
+      "id": "it-startup-help",
+      "vocabulary": [
+        {
+          "id": "word-1",
+          "word": "手伝い",
+          "reading": "てつだい",
+          "meaning": "帮助；帮忙",
+          "level": "N4",
+          "example": "お手伝いしましょうか？",
+          "exampleReading": "おてつだいしましょうか？",
+          "exampleMeaning": "需要我帮忙吗？"
+        },
+        {
+          "id": "word-2",
+          "word": "パソコン",
+          "reading": "ぱそこん",
+          "meaning": "个人电脑",
+          "level": "N4",
+          "example": "パソコンが起動しなくなりました。",
+          "exampleReading": "ぱそこんがきどうしなくなりました。",
+          "exampleMeaning": "我的电脑启动不了了。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav.mp3",
+          "audioAttribution": ""
+        },
+        {
+          "id": "word-3",
+          "word": "起動する",
+          "reading": "きどうする",
+          "meaning": "启动（机器或程序）",
+          "level": "N4",
+          "example": "パソコンが起動しなくなりました。",
+          "exampleReading": "ぱそこんがきどうしなくなりました。",
+          "exampleMeaning": "我的电脑启动不了了。"
+        },
+        {
+          "id": "word-4",
+          "word": "待つ",
+          "reading": "まつ",
+          "meaning": "等候",
+          "level": "N4",
+          "example": "ちょっと待って下さい。",
+          "exampleReading": "ちょっとまってください。",
+          "exampleMeaning": "请稍等一下。",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%BE%85%E3%81%A4%E3%80%90%E3%81%BE%E3%81%A4%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "grammar-1",
+          "pattern": "〜ましょうか",
+          "level": "N4",
+          "explanation": "主动提议为对方做某事。",
+          "formation": "动词ます形去ます + ましょうか",
+          "example": "お手伝いしましょうか？",
+          "exampleReading": "おてつだいしましょうか？",
+          "exampleMeaning": "需要我帮忙吗？",
+          "audioUrl": "audio/dialogue/103609.mp3"
+        },
+        {
+          "id": "grammar-2",
+          "pattern": "〜なくなる",
+          "level": "N4",
+          "explanation": "原来能做或经常发生的事，如今不再发生。",
+          "formation": "动词ない形去ない + なくなる",
+          "example": "パソコンが起動しなくなりました。",
+          "exampleReading": "ぱそこんがきどうしなくなりました。",
+          "exampleMeaning": "我的电脑启动不了了。",
+          "audioUrl": "audio/dialogue/168906.mp3"
+        },
+        {
+          "id": "grammar-3",
+          "pattern": "〜てください",
+          "level": "N4",
+          "explanation": "礼貌地请求对方做某事。",
+          "formation": "动词て形 + ください",
+          "example": "ちょっと待って下さい。",
+          "exampleReading": "ちょっとまってください。",
+          "exampleMeaning": "请稍等一下。",
+          "audioUrl": "audio/dialogue/12698.mp3"
+        }
+      ]
     }
   ]
 }

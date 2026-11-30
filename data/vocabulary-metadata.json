@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30",
-  "totalWords": 1367,
+  "updatedAt": "2026-12-01",
+  "totalWords": 1379,
   "byLevel": {
-    "N5": 735,
-    "N4": 632
+    "N5": 740,
+    "N4": 639
   },
   "sourceVocabulary": {
     "openjlpt": {
@@ -14,7 +14,8 @@
       "license": "CC BY-SA 4.0",
       "levelNote": "Unofficial community approximations based on Jonathan Waller's lists; JLPT has not published official vocabulary lists since 2010."
     },
-    "existingCuratedAdditions": 63
+    "existingCuratedAdditions": 63,
+    "lifeSupplement": 12
   },
   "chineseGlosses": {
     "repository": "lxl66566/Japanese-Chinese-thesaurus",
@@ -27,9 +28,9 @@
   "examples": {
     "source": "Tatoeba via OpenJLPT",
     "license": "CC BY 2.0 FR",
-    "withJapaneseText": 1352,
-    "withFurigana": 1285,
-    "withChineseTranslation": 307,
+    "withJapaneseText": 1364,
+    "withFurigana": 1297,
+    "withChineseTranslation": 320,
     "withEnglishReference": 1046
   },
   "audio": {
@@ -43,7 +44,6 @@
   "notes": [
     "Existing vocabulary IDs and Chinese examples are preserved for exact word+reading matches.",
     "New entries without Chinese example translations show the original English reference when available.",
-    "The JLPT level assignments are unofficial community guidance, not an official word list.",
-    "The entry せっけん is flagged for manual review because its English gloss appears inconsistent with the common meaning soap."
+    "The JLPT level assignments are unofficial community guidance, not an official word list."
   ]
 }
