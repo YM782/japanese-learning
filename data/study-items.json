@@ -1,0 +1,1326 @@
+{
+  "version": 1,
+  "reviewAlgorithm": "spaced-intervals-v1",
+  "scenes": [
+    {
+      "id": "family-morning",
+      "vocabulary": [
+        {
+          "id": "asagohan",
+          "word": "朝ご飯",
+          "reading": "あさごはん",
+          "meaning": "早饭",
+          "level": "N5",
+          "example": "朝ご飯は何？",
+          "exampleReading": "あさごはんはなに？",
+          "exampleMeaning": "早饭吃什么？",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%9C%9D%E3%81%94%E9%A3%AF%E3%80%90%E3%81%82%E3%81%95%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "tamago",
+          "word": "卵",
+          "reading": "たまご",
+          "meaning": "鸡蛋",
+          "level": "N5",
+          "example": "パンと卵だよ。",
+          "exampleReading": "ぱんとたまごだよ。",
+          "exampleMeaning": "面包和鸡蛋。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%8D%B5%E3%80%90%E3%81%9F%E3%81%BE%E3%81%94%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "koohii",
+          "word": "コーヒー",
+          "reading": "こーひー",
+          "meaning": "咖啡",
+          "level": "N5",
+          "example": "コーヒーもある？",
+          "exampleReading": "こーひーもある？",
+          "exampleMeaning": "也有咖啡吗？",
+          "audioKind": "human-word",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC.wav.mp3"
+        },
+        {
+          "id": "kao-arau",
+          "word": "顔を洗う",
+          "reading": "かおをあらう",
+          "meaning": "洗脸",
+          "level": "N5",
+          "example": "先に顔を洗ってくるね。",
+          "exampleReading": "さきにかおをあらってくるね。",
+          "exampleMeaning": "我先去洗脸再回来。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "n-wa-nani",
+          "pattern": "N は何？",
+          "level": "N5",
+          "explanation": "用来询问某物是什么，口语中常省略「ですか」。",
+          "formation": "名词 + は + 何（なに）？",
+          "example": "朝ご飯は何？",
+          "exampleReading": "あさごはんはなに？",
+          "exampleMeaning": "早饭吃什么？"
+        },
+        {
+          "id": "te-kuru",
+          "pattern": "Vてくる",
+          "level": "N4",
+          "explanation": "表示先去做某事，然后回到说话者所在位置。",
+          "formation": "动词て形 + くる",
+          "example": "先に顔を洗ってくるね。",
+          "exampleReading": "さきにかおをあらってくるね。",
+          "exampleMeaning": "我先去洗脸再回来。"
+        }
+      ]
+    },
+    {
+      "id": "family-chores",
+      "vocabulary": [
+        {
+          "id": "sentakumono",
+          "word": "洗濯物",
+          "reading": "せんたくもの",
+          "meaning": "洗好的衣物；待洗衣物",
+          "level": "N4",
+          "example": "洗濯物を干してくれる？",
+          "exampleReading": "せんたくものをほしてくれる？",
+          "exampleMeaning": "可以帮我晾衣服吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "hosu",
+          "word": "干す",
+          "reading": "ほす",
+          "meaning": "晾晒",
+          "level": "N4",
+          "example": "洗濯物を干してくれる？",
+          "exampleReading": "せんたくものをほしてくれる？",
+          "exampleMeaning": "可以帮我晾衣服吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "heya",
+          "word": "部屋",
+          "reading": "へや",
+          "meaning": "房间",
+          "level": "N5",
+          "example": "私は部屋を掃除するね。",
+          "exampleReading": "わたしはへやをそうじするね。",
+          "exampleMeaning": "我来打扫房间。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%83%A8%E5%B1%8B%E3%80%90%E3%81%B8%E3%82%84%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "genkan",
+          "word": "玄関",
+          "reading": "げんかん",
+          "meaning": "玄关；入户门厅",
+          "level": "N4",
+          "example": "玄関の横にあるよ。",
+          "exampleReading": "げんかんのよこにあるよ。",
+          "exampleMeaning": "在玄关旁边。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%8E%84%E9%96%A2%E3%80%90%E3%81%92%E3%82%93%E3%81%8B%E3%82%93%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "te-kureru",
+          "pattern": "Vてくれる？",
+          "level": "N4",
+          "explanation": "向关系较近的人请求对方为自己做某事，语气比命令柔和。",
+          "formation": "动词て形 + くれる？",
+          "example": "洗濯物を干してくれる？",
+          "exampleReading": "せんたくものをほしてくれる？",
+          "exampleMeaning": "可以帮我晾衣服吗？"
+        },
+        {
+          "id": "tara",
+          "pattern": "Vたら",
+          "level": "N4",
+          "explanation": "表示某动作完成之后，或某条件成立时再做后项。",
+          "formation": "动词た形 + ら",
+          "example": "終わったら窓も開けるね。",
+          "exampleReading": "おわったらまどもあけるね。",
+          "exampleMeaning": "做完之后我也会打开窗户。"
+        }
+      ]
+    },
+    {
+      "id": "work-first-day",
+      "vocabulary": [
+        {
+          "id": "osewaninaru",
+          "word": "お世話になる",
+          "reading": "おせわになる",
+          "meaning": "承蒙关照；受到照顾",
+          "level": "N4",
+          "example": "今日からお世話になります。",
+          "exampleReading": "きょうからおせわになります。",
+          "exampleMeaning": "从今天起请多关照。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shiryou",
+          "word": "資料",
+          "reading": "しりょう",
+          "meaning": "资料",
+          "level": "N4",
+          "example": "先にこの資料を読んでください。",
+          "exampleReading": "さきにこのしりょうをよんでください。",
+          "exampleMeaning": "请先读这份资料。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "yomu",
+          "word": "読む",
+          "reading": "よむ",
+          "meaning": "阅读；读",
+          "level": "N5",
+          "example": "先にこの資料を読んでください。",
+          "exampleReading": "さきにこのしりょうをよんでください。",
+          "exampleMeaning": "请先读这份资料。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E8%AA%AD%E3%82%80%E3%80%90%E3%82%88%E3%82%80%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "kiku",
+          "word": "聞く",
+          "reading": "きく",
+          "meaning": "询问；听",
+          "level": "N5",
+          "example": "いつでも聞いてください。",
+          "exampleReading": "いつでもきいてください。",
+          "exampleMeaning": "随时都可以问。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E8%81%9E%E3%81%8F%E3%80%90%E3%81%8D%E3%81%8F%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "te-kudasai",
+          "pattern": "Vてください",
+          "level": "N5",
+          "explanation": "礼貌地请求或指示对方做某事。",
+          "formation": "动词て形 + ください",
+          "example": "この資料を読んでください。",
+          "exampleReading": "このしりょうをよんでください。",
+          "exampleMeaning": "请读这份资料。"
+        },
+        {
+          "id": "temo-ii",
+          "pattern": "Vてもいいですか",
+          "level": "N5",
+          "explanation": "询问是否允许自己做某事。",
+          "formation": "动词て形 + もいいですか",
+          "example": "聞いてもいいですか。",
+          "exampleReading": "きいてもいいですか。",
+          "exampleMeaning": "我可以问吗？"
+        }
+      ]
+    },
+    {
+      "id": "work-meeting",
+      "vocabulary": [
+        {
+          "id": "kaigi",
+          "word": "会議",
+          "reading": "かいぎ",
+          "meaning": "会议",
+          "level": "N4",
+          "example": "それでは、会議を始めます。",
+          "exampleReading": "それでは、かいぎをはじめます。",
+          "exampleMeaning": "那么，我们开始开会。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "yotei",
+          "word": "予定",
+          "reading": "よてい",
+          "meaning": "计划；安排",
+          "level": "N4",
+          "example": "今日の予定を確認してもいいですか。",
+          "exampleReading": "きょうのよていをかくにんしてもいいですか。",
+          "exampleMeaning": "我可以确认今天的安排吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kakunin",
+          "word": "確認",
+          "reading": "かくにん",
+          "meaning": "确认；核对",
+          "level": "N4",
+          "example": "ネットワークの設定を確認しました。",
+          "exampleReading": "ねっとわーくのせっていをかくにんしました。",
+          "exampleMeaning": "我确认了网络设置。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "houkoku",
+          "word": "報告",
+          "reading": "ほうこく",
+          "meaning": "报告",
+          "level": "N4",
+          "example": "昨日の作業について報告してください。",
+          "exampleReading": "きのうのさぎょうについてほうこくしてください。",
+          "exampleMeaning": "请汇报昨天的工作。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-tsuite",
+          "pattern": "Nについて",
+          "level": "N4",
+          "explanation": "表示谈论或说明某个主题，相当于“关于……”。",
+          "formation": "名词 + について",
+          "example": "昨日の作業について報告してください。",
+          "exampleReading": "きのうのさぎょうについてほうこくしてください。",
+          "exampleMeaning": "请汇报关于昨天工作的情况。"
+        },
+        {
+          "id": "te-mo-ii-meeting",
+          "pattern": "Vてもいいですか",
+          "level": "N5",
+          "explanation": "用于礼貌地请求许可；在会议中可用于提问或确认。",
+          "formation": "动词て形 + もいいですか",
+          "example": "今日の予定を確認してもいいですか。",
+          "exampleReading": "きょうのよていをかくにんしてもいいですか。",
+          "exampleMeaning": "我可以确认今天的安排吗？"
+        }
+      ]
+    },
+    {
+      "id": "outside-directions",
+      "vocabulary": [
+        {
+          "id": "eki",
+          "word": "駅",
+          "reading": "えき",
+          "meaning": "车站",
+          "level": "N5",
+          "example": "駅はどこですか。",
+          "exampleReading": "えきはどこですか。",
+          "exampleMeaning": "车站在哪里？",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A7%85%E3%80%90%E3%81%88%E3%81%8D%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "michi",
+          "word": "道",
+          "reading": "みち",
+          "meaning": "道路；路",
+          "level": "N5",
+          "example": "この道をまっすぐ行ってください。",
+          "exampleReading": "このみちをまっすぐいってください。",
+          "exampleMeaning": "请沿着这条路一直走。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%81%93%E3%80%90%E3%81%BF%E3%81%A1%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "massugu",
+          "word": "まっすぐ",
+          "reading": "まっすぐ",
+          "meaning": "一直；笔直地",
+          "level": "N5",
+          "example": "この道をまっすぐ行ってください。",
+          "exampleReading": "このみちをまっすぐいってください。",
+          "exampleMeaning": "请沿着这条路直走。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "aruku",
+          "word": "歩く",
+          "reading": "あるく",
+          "meaning": "步行；走路",
+          "level": "N5",
+          "example": "歩いて五分くらいです。",
+          "exampleReading": "あるいてごふんくらいです。",
+          "exampleMeaning": "走路大约五分钟。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%AD%A9%E3%81%8F%E3%80%90%E3%81%82%E3%82%8B%E3%81%8F%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "te-kudasai-directions",
+          "pattern": "Vてください",
+          "level": "N5",
+          "explanation": "用于给出礼貌的路线指示或请求。",
+          "formation": "动词て形 + ください",
+          "example": "まっすぐ行ってください。",
+          "exampleReading": "まっすぐいってください。",
+          "exampleMeaning": "请一直往前走。"
+        },
+        {
+          "id": "kurai",
+          "pattern": "数量 + くらい",
+          "level": "N5",
+          "explanation": "表示大约的数量、时间或程度。",
+          "formation": "数量词 + くらい",
+          "example": "歩いて五分くらいです。",
+          "exampleReading": "あるいてごふんくらいです。",
+          "exampleMeaning": "步行大约五分钟。"
+        }
+      ]
+    },
+    {
+      "id": "outside-train",
+      "vocabulary": [
+        {
+          "id": "densha",
+          "word": "電車",
+          "reading": "でんしゃ",
+          "meaning": "电车；列车",
+          "level": "N5",
+          "example": "この電車は新宿に行きますか。",
+          "exampleReading": "このでんしゃはしんじゅくにいきますか。",
+          "exampleMeaning": "这趟电车去新宿吗？",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%9B%BB%E8%BB%8A%E3%80%90%E3%81%A7%E3%82%93%E3%81%97%E3%82%83%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "shinjuku",
+          "word": "新宿",
+          "reading": "しんじゅく",
+          "meaning": "新宿（地名）",
+          "level": "N5",
+          "example": "この電車は新宿に行きますか。",
+          "exampleReading": "このでんしゃはしんじゅくにいきますか。",
+          "exampleMeaning": "这趟电车去新宿吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "noru",
+          "word": "乗る",
+          "reading": "のる",
+          "meaning": "乘坐；上车",
+          "level": "N5",
+          "example": "そのまま乗っていてください。",
+          "exampleReading": "そのままのっていてください。",
+          "exampleMeaning": "请继续乘坐，不要下车。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E4%B9%97%E3%82%8B%E3%80%90%E3%81%AE%E3%82%8B%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "oriru",
+          "word": "降りる",
+          "reading": "おりる",
+          "meaning": "下车；下来",
+          "level": "N5",
+          "example": "次の駅で降ります。",
+          "exampleReading": "つぎのえきでおります。",
+          "exampleMeaning": "在下一站下车。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%99%8D%E3%82%8A%E3%82%8B%E3%80%90%E3%81%8A%E3%82%8A%E3%82%8B%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-iku",
+          "pattern": "Nに行く",
+          "level": "N5",
+          "explanation": "表示前往某个地点；地点前用助词「に」。",
+          "formation": "地点 + に + 行く",
+          "example": "この電車は新宿に行きますか。",
+          "exampleReading": "このでんしゃはしんじゅくにいきますか。",
+          "exampleMeaning": "这趟电车去新宿吗？"
+        },
+        {
+          "id": "te-iru-kudasai",
+          "pattern": "Vていてください",
+          "level": "N4",
+          "explanation": "请求对方保持某个动作或状态。",
+          "formation": "动词て形 + いてください",
+          "example": "そのまま乗っていてください。",
+          "exampleReading": "そのままのっていてください。",
+          "exampleMeaning": "请继续坐在这趟车上。"
+        }
+      ]
+    },
+    {
+      "id": "dining-konbini",
+      "vocabulary": [
+        {
+          "id": "onigiri",
+          "word": "おにぎり",
+          "reading": "おにぎり",
+          "meaning": "饭团",
+          "level": "N5",
+          "example": "おにぎりを二つください。",
+          "exampleReading": "おにぎりをふたつください。",
+          "exampleMeaning": "请给我两个饭团。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "atatameru",
+          "word": "温める",
+          "reading": "あたためる",
+          "meaning": "加热；热一下",
+          "level": "N4",
+          "example": "温めますか。",
+          "exampleReading": "あたためますか。",
+          "exampleMeaning": "需要加热吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "sono-mama",
+          "word": "そのまま",
+          "reading": "そのまま",
+          "meaning": "保持原样；就那样",
+          "level": "N4",
+          "example": "そのままで大丈夫です。",
+          "exampleReading": "そのままでだいじょうぶです。",
+          "exampleMeaning": "不用加热，保持原样就可以。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "fukuro",
+          "word": "袋",
+          "reading": "ふくろ",
+          "meaning": "袋子",
+          "level": "N4",
+          "example": "袋はお付けしますか。",
+          "exampleReading": "ふくろはおつけしますか。",
+          "exampleMeaning": "需要袋子吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "wo-kudasai",
+          "pattern": "Nをください",
+          "level": "N5",
+          "explanation": "在商店或餐厅请求购买、拿取某物。",
+          "formation": "名词 + を + ください",
+          "example": "おにぎりを二つください。",
+          "exampleReading": "おにぎりをふたつください。",
+          "exampleMeaning": "请给我两个饭团。"
+        },
+        {
+          "id": "masu-ka",
+          "pattern": "Vますか",
+          "level": "N5",
+          "explanation": "礼貌地询问对方是否做某事或是否需要某物。",
+          "formation": "动词ます形 + か",
+          "example": "温めますか。",
+          "exampleReading": "あたためますか。",
+          "exampleMeaning": "需要加热吗？"
+        }
+      ]
+    },
+    {
+      "id": "dining-izakaya",
+      "vocabulary": [
+        {
+          "id": "izakaya",
+          "word": "居酒屋",
+          "reading": "いざかや",
+          "meaning": "居酒屋；日式酒馆",
+          "level": "N4",
+          "example": "同僚と居酒屋に行きます。",
+          "exampleReading": "どうりょうといざかやにいきます。",
+          "exampleMeaning": "和同事去居酒屋。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%B1%85%E9%85%92%E5%B1%8B%E3%80%90%E3%81%84%E3%81%96%E3%81%8B%E3%82%84%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "nomimono",
+          "word": "飲み物",
+          "reading": "のみもの",
+          "meaning": "饮料",
+          "level": "N4",
+          "example": "お飲み物は何にしますか。",
+          "exampleReading": "おのみものはなににしますか。",
+          "exampleMeaning": "您想喝什么？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "nama-biiru",
+          "word": "生ビール",
+          "reading": "なまびーる",
+          "meaning": "生啤酒",
+          "level": "N4",
+          "example": "生ビールを一つお願いします。",
+          "exampleReading": "なまびーるをひとつおねがいします。",
+          "exampleMeaning": "请来一杯生啤酒。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "ryouri",
+          "word": "料理",
+          "reading": "りょうり",
+          "meaning": "菜肴；料理",
+          "level": "N4",
+          "example": "お料理はお決まりですか。",
+          "exampleReading": "おりょうりはおきまりですか。",
+          "exampleMeaning": "您决定好点什么菜了吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-shimasu",
+          "pattern": "Nにします",
+          "level": "N4",
+          "explanation": "在多个选项中做决定，表示“就选……”。",
+          "formation": "名词 + にします",
+          "example": "ウーロン茶にします。",
+          "exampleReading": "うーろんちゃにします。",
+          "exampleMeaning": "我选乌龙茶。"
+        },
+        {
+          "id": "wo-onegaishimasu",
+          "pattern": "Nをお願いします",
+          "level": "N5–N4",
+          "explanation": "在餐厅、商店等场合礼貌地点单或提出请求。",
+          "formation": "名词 + を + お願いします",
+          "example": "枝豆と焼き鳥をお願いします。",
+          "exampleReading": "えだまめとやきとりをおねがいします。",
+          "exampleMeaning": "请来毛豆和烤鸡串。"
+        }
+      ]
+    },
+    {
+      "id": "social-bank",
+      "vocabulary": [
+        {
+          "id": "ginkou",
+          "word": "銀行",
+          "reading": "ぎんこう",
+          "meaning": "银行",
+          "level": "N5",
+          "example": "銀行口座を作りたいです。",
+          "exampleReading": "ぎんこうこうざをつくりたいです。",
+          "exampleMeaning": "我想开设银行账户。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%8A%80%E8%A1%8C%E3%80%90%E3%81%8E%E3%82%93%E3%81%93%E3%81%86%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "kouza",
+          "word": "口座",
+          "reading": "こうざ",
+          "meaning": "账户；银行账户",
+          "level": "N4",
+          "example": "銀行口座を作りたいです。",
+          "exampleReading": "ぎんこうこうざをつくりたいです。",
+          "exampleMeaning": "我想开设银行账户。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "zairyuu-card",
+          "word": "在留カード",
+          "reading": "ざいりゅうかーど",
+          "meaning": "在留卡",
+          "level": "N4",
+          "example": "在留カードを見せてください。",
+          "exampleReading": "ざいりゅうかーどをみせてください。",
+          "exampleMeaning": "请出示在留卡。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shorui",
+          "word": "書類",
+          "reading": "しょるい",
+          "meaning": "文件；资料",
+          "level": "N4",
+          "example": "こちらの書類にご記入ください。",
+          "exampleReading": "こちらのしょるいにごきにゅうください。",
+          "exampleMeaning": "请填写这份文件。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "tai",
+          "pattern": "Vたいです",
+          "level": "N5",
+          "explanation": "表达说话者希望做某事。",
+          "formation": "动词ます形去ます + たいです",
+          "example": "銀行口座を作りたいです。",
+          "exampleReading": "ぎんこうこうざをつくりたいです。",
+          "exampleMeaning": "我想开设银行账户。"
+        },
+        {
+          "id": "ba-ii",
+          "pattern": "Vばいいですか",
+          "level": "N4",
+          "explanation": "询问应该怎样做，或寻求建议。",
+          "formation": "动词ば形 + いいですか",
+          "example": "ここに住所を書けばいいですか。",
+          "exampleReading": "ここにじゅうしょをかけばいいですか。",
+          "exampleMeaning": "我在这里填写地址就可以吗？"
+        }
+      ]
+    },
+    {
+      "id": "social-clinic",
+      "vocabulary": [
+        {
+          "id": "byouin",
+          "word": "病院",
+          "reading": "びょういん",
+          "meaning": "医院",
+          "level": "N5",
+          "example": "病院へ行きます。",
+          "exampleReading": "びょういんへいきます。",
+          "exampleMeaning": "去医院。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%97%85%E9%99%A2%E3%80%90%E3%81%B3%E3%82%87%E3%81%86%E3%81%84%E3%82%93%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "atama",
+          "word": "頭",
+          "reading": "あたま",
+          "meaning": "头",
+          "level": "N5",
+          "example": "昨日から頭が痛いです。",
+          "exampleReading": "きのうからあたまがいたいです。",
+          "exampleMeaning": "从昨天开始头疼。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A0%AD%E3%80%90%E3%81%82%E3%81%9F%E3%81%BE%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "netsu",
+          "word": "熱",
+          "reading": "ねつ",
+          "meaning": "发烧；体温；热度",
+          "level": "N4",
+          "example": "熱はありますか。",
+          "exampleReading": "ねつはありますか。",
+          "exampleMeaning": "发烧吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "taion",
+          "word": "体温",
+          "reading": "たいおん",
+          "meaning": "体温",
+          "level": "N4",
+          "example": "体温を測ってください。",
+          "exampleReading": "たいおんをはかってください。",
+          "exampleMeaning": "请测量体温。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "kara-start",
+          "pattern": "Nから",
+          "level": "N5",
+          "explanation": "表示动作或状态开始的时间点，相当于“从……开始”。",
+          "formation": "时间名词 + から",
+          "example": "昨日から頭が痛いです。",
+          "exampleReading": "きのうからあたまがいたいです。",
+          "exampleMeaning": "从昨天开始头疼。"
+        },
+        {
+          "id": "te-kudasai-clinic",
+          "pattern": "Vてください",
+          "level": "N5",
+          "explanation": "医生或工作人员礼貌地提出指示。",
+          "formation": "动词て形 + ください",
+          "example": "こちらで体温を測ってください。",
+          "exampleReading": "こちらでたいおんをはかってください。",
+          "exampleMeaning": "请在这里测量体温。"
+        }
+      ]
+    },
+    {
+      "id": "social-rental",
+      "vocabulary": [
+        {
+          "id": "heya",
+          "word": "部屋",
+          "reading": "へや",
+          "meaning": "房间",
+          "level": "N5",
+          "example": "この部屋を見せていただけますか。",
+          "exampleReading": "このへやをみせていただけますか。",
+          "exampleMeaning": "可以让我看看这个房间吗？",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%83%A8%E5%B1%8B%E3%80%90%E3%81%B8%E3%82%84%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "yachin",
+          "word": "家賃",
+          "reading": "やちん",
+          "meaning": "房租",
+          "level": "N4",
+          "example": "家賃はいくらですか。",
+          "exampleReading": "やちんはいくらですか。",
+          "exampleMeaning": "房租多少钱？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "chikai",
+          "word": "近い",
+          "reading": "ちかい",
+          "meaning": "近；距离近",
+          "level": "N5",
+          "example": "駅まで近いですか。",
+          "exampleReading": "えきまでちかいですか。",
+          "exampleMeaning": "离车站近吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "aruku-rental",
+          "word": "歩く",
+          "reading": "あるく",
+          "meaning": "步行",
+          "level": "N5",
+          "example": "歩いて十分くらいです。",
+          "exampleReading": "あるいてじゅっぷんくらいです。",
+          "exampleMeaning": "步行大约十分钟。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%AD%A9%E3%81%8F%E3%80%90%E3%81%82%E3%82%8B%E3%81%8F%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "te-itadakemasu-ka",
+          "pattern": "Vていただけますか",
+          "level": "N4",
+          "explanation": "非常礼貌地请求对方为自己做某事。",
+          "formation": "动词て形 + いただけますか",
+          "example": "この部屋を見せていただけますか。",
+          "exampleReading": "このへやをみせていただけますか。",
+          "exampleMeaning": "可以请您让我看看这个房间吗？"
+        },
+        {
+          "id": "made",
+          "pattern": "Nまで",
+          "level": "N5",
+          "explanation": "表示空间或时间的终点，相当于“到……为止”。",
+          "formation": "地点／时间 + まで",
+          "example": "駅まで近いですか。",
+          "exampleReading": "えきまでちかいですか。",
+          "exampleMeaning": "到车站近吗？"
+        }
+      ]
+    },
+    {
+      "id": "social-cityhall",
+      "vocabulary": [
+        {
+          "id": "shiminhyou",
+          "word": "住民票",
+          "reading": "じゅうみんひょう",
+          "meaning": "住民票；居民登记证明",
+          "level": "N4",
+          "example": "住民票を取りたいです。",
+          "exampleReading": "じゅうみんひょうをとりたいです。",
+          "exampleMeaning": "我想开具住民票。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shinseisho",
+          "word": "申請書",
+          "reading": "しんせいしょ",
+          "meaning": "申请表",
+          "level": "N4",
+          "example": "こちらの申請書に記入してください。",
+          "exampleReading": "こちらのしんせいしょにきにゅうしてください。",
+          "exampleMeaning": "请填写这份申请表。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kinyuu",
+          "word": "記入",
+          "reading": "きにゅう",
+          "meaning": "填写；记入",
+          "level": "N4",
+          "example": "申請書に記入してください。",
+          "exampleReading": "しんせいしょにきにゅうしてください。",
+          "exampleMeaning": "请填写申请表。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "juusho",
+          "word": "住所",
+          "reading": "じゅうしょ",
+          "meaning": "住址",
+          "level": "N5–N4",
+          "example": "ここに住所を書けばいいですか。",
+          "exampleReading": "ここにじゅうしょをかけばいいですか。",
+          "exampleMeaning": "我在这里填写住址就可以吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "tai-cityhall",
+          "pattern": "Vたいです",
+          "level": "N5",
+          "explanation": "表达自己希望办理或取得某项服务。",
+          "formation": "动词ます形去ます + たいです",
+          "example": "住民票を取りたいです。",
+          "exampleReading": "じゅうみんひょうをとりたいです。",
+          "exampleMeaning": "我想开具住民票。"
+        },
+        {
+          "id": "ba-ii-cityhall",
+          "pattern": "Vばいいですか",
+          "level": "N4",
+          "explanation": "询问填写方法、办理步骤或正确做法。",
+          "formation": "动词ば形 + いいですか",
+          "example": "ここに住所を書けばいいですか。",
+          "exampleReading": "ここにじゅうしょをかけばいいですか。",
+          "exampleMeaning": "我在这里写住址就可以吗？"
+        }
+      ]
+    },
+    {
+      "id": "outside-hotel-checkin",
+      "vocabulary": [
+        {
+          "id": "yoyaku",
+          "word": "予約",
+          "reading": "よやく",
+          "meaning": "预约；预订",
+          "level": "N4",
+          "example": "予約している田中です。",
+          "exampleReading": "よやくしているたなかです。",
+          "exampleMeaning": "我是预约了房间的田中。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "namae",
+          "word": "名前",
+          "reading": "なまえ",
+          "meaning": "姓名；名字",
+          "level": "N5",
+          "example": "お名前をお願いします。",
+          "exampleReading": "おなまえをおねがいします。",
+          "exampleMeaning": "请告诉我您的姓名。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "mibunshoumeisho",
+          "word": "身分証明書",
+          "reading": "みぶんしょうめいしょ",
+          "meaning": "身份证明文件",
+          "level": "N4",
+          "example": "身分証明書を見せていただけますか。",
+          "exampleReading": "みぶんしょうめいしょをみせていただけますか。",
+          "exampleMeaning": "可以出示身份证件吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "choushoku",
+          "word": "朝食",
+          "reading": "ちょうしょく",
+          "meaning": "早餐",
+          "level": "N4",
+          "example": "朝食は一階のレストランで、七時から十時までです。",
+          "exampleReading": "ちょうしょくはいっかいのれすとらんで、しちじからじゅうじまでです。",
+          "exampleMeaning": "早餐在一楼餐厅，时间是七点到十点。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "teiru-reservation",
+          "pattern": "Vている",
+          "level": "N4",
+          "explanation": "表示正在进行的动作，也可表示已经形成并持续的状态，如已经预订。",
+          "formation": "动词て形 + いる",
+          "example": "予約している田中です。",
+          "exampleReading": "よやくしているたなかです。",
+          "exampleMeaning": "我是已经预约的田中。"
+        },
+        {
+          "id": "te-itadakemasu-hotel",
+          "pattern": "Vていただけますか",
+          "level": "N4",
+          "explanation": "酒店服务中常用的礼貌请求表达。",
+          "formation": "动词て形 + いただけますか",
+          "example": "身分証明書を見せていただけますか。",
+          "exampleReading": "みぶんしょうめいしょをみせていただけますか。",
+          "exampleMeaning": "可以请您出示身份证件吗？"
+        }
+      ]
+    },
+    {
+      "id": "shopping-clothes",
+      "vocabulary": [
+        {
+          "id": "shirt",
+          "word": "シャツ",
+          "reading": "しゃつ",
+          "meaning": "衬衫",
+          "level": "N5",
+          "example": "このシャツのMサイズはありますか。",
+          "exampleReading": "このしゃつのえむさいずはありますか。",
+          "exampleMeaning": "这件衬衫有M码吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "saizu",
+          "word": "サイズ",
+          "reading": "さいず",
+          "meaning": "尺码；尺寸",
+          "level": "N4",
+          "example": "このシャツのMサイズはありますか。",
+          "exampleReading": "このしゃつのえむさいずはありますか。",
+          "exampleMeaning": "这件衬衫有M码吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shichaku",
+          "word": "試着",
+          "reading": "しちゃく",
+          "meaning": "试穿",
+          "level": "N4",
+          "example": "ご試着なさいますか。",
+          "exampleReading": "ごしちゃくなさいますか。",
+          "exampleMeaning": "您需要试穿吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "chiisai",
+          "word": "小さい",
+          "reading": "ちいさい",
+          "meaning": "小的；尺寸小",
+          "level": "N5",
+          "example": "少し小さいので、Lサイズを試してもいいですか。",
+          "exampleReading": "すこしちいさいので、えるさいずをためしてもいいですか。",
+          "exampleMeaning": "有点小，我可以试试L码吗？",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%B0%8F%E3%81%95%E3%81%84%E3%80%90%E3%81%A1%E3%81%84%E3%81%95%E3%81%84%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "wa-arimasu-ka",
+          "pattern": "Nはありますか",
+          "level": "N5",
+          "explanation": "询问店铺是否有某个商品、尺码或颜色。",
+          "formation": "名词 + は + ありますか",
+          "example": "このシャツのMサイズはありますか。",
+          "exampleReading": "このしゃつのえむさいずはありますか。",
+          "exampleMeaning": "这件衬衫有M码吗？"
+        },
+        {
+          "id": "node",
+          "pattern": "A／Vので",
+          "level": "N4",
+          "explanation": "说明原因，语气通常比「から」更柔和、客观。",
+          "formation": "普通形 + ので",
+          "example": "少し小さいので、Lサイズを試してもいいですか。",
+          "exampleReading": "すこしちいさいので、えるさいずをためしてもいいですか。",
+          "exampleMeaning": "因为有点小，可以试试L码吗？"
+        }
+      ]
+    },
+    {
+      "id": "outside-travel-ticket",
+      "vocabulary": [
+        {
+          "id": "shinkansen",
+          "word": "新幹線",
+          "reading": "しんかんせん",
+          "meaning": "新干线",
+          "level": "N4",
+          "example": "京都までの新幹線の切符を一枚お願いします。",
+          "exampleReading": "きょうとまでのしんかんせんのきっぷをいちまいおねがいします。",
+          "exampleMeaning": "请给我一张去京都的新干线车票。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kippu",
+          "word": "切符",
+          "reading": "きっぷ",
+          "meaning": "车票",
+          "level": "N5",
+          "example": "切符を一枚お願いします。",
+          "exampleReading": "きっぷをいちまいおねがいします。",
+          "exampleMeaning": "请给我一张车票。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "katamichi",
+          "word": "片道",
+          "reading": "かたみち",
+          "meaning": "单程",
+          "level": "N4",
+          "example": "片道です。",
+          "exampleReading": "かたみちです。",
+          "exampleMeaning": "单程。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shiteiseki",
+          "word": "指定席",
+          "reading": "していせき",
+          "meaning": "指定席；对号座",
+          "level": "N4",
+          "example": "その列車の指定席をお願いします。",
+          "exampleReading": "そのれっしゃのしていせきをおねがいします。",
+          "exampleMeaning": "请给我这班列车的指定席。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "made-travel",
+          "pattern": "地点 + まで",
+          "level": "N5",
+          "explanation": "表示移动的目的地或终点。",
+          "formation": "地点 + まで",
+          "example": "京都までの新幹線の切符を一枚お願いします。",
+          "exampleReading": "きょうとまでのしんかんせんのきっぷをいちまいおねがいします。",
+          "exampleMeaning": "请给我一张去京都的新干线车票。"
+        },
+        {
+          "id": "tai-travel",
+          "pattern": "Vたいです",
+          "level": "N5",
+          "explanation": "表达自己希望进行的动作。",
+          "formation": "动词ます形去ます + たいです",
+          "example": "今日の午後に出発したいです。",
+          "exampleReading": "きょうのごごにしゅっぱつしたいです。",
+          "exampleMeaning": "我想今天下午出发。"
+        }
+      ]
+    },
+    {
+      "id": "work-job-interview",
+      "vocabulary": [
+        {
+          "id": "jikoshoukai",
+          "word": "自己紹介",
+          "reading": "じこしょうかい",
+          "meaning": "自我介绍",
+          "level": "N4",
+          "example": "まず、自己紹介をお願いします。",
+          "exampleReading": "まず、じこしょうかいをおねがいします。",
+          "exampleMeaning": "首先请做一下自我介绍。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "daigaku",
+          "word": "大学",
+          "reading": "だいがく",
+          "meaning": "大学",
+          "level": "N5",
+          "example": "大学ではコンピューターサイエンスを学びました。",
+          "exampleReading": "だいがくではこんぴゅーたーさいえんすをまなびました。",
+          "exampleMeaning": "我在大学学习了计算机科学。",
+          "audioKind": "human-word",
+          "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%A7%E5%AD%A6%E3%80%90%E3%81%A0%E3%81%84%E3%81%8C%E3%81%8F%E3%80%91.mp3",
+          "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+        },
+        {
+          "id": "jitsumukeiken",
+          "word": "実務経験",
+          "reading": "じつむけいけん",
+          "meaning": "实际工作经验",
+          "level": "N3",
+          "example": "実務経験はありますか。",
+          "exampleReading": "じつむけいけんはありますか。",
+          "exampleMeaning": "您有实际工作经验吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "unyou",
+          "word": "運用",
+          "reading": "うんよう",
+          "meaning": "运维；运营；运行管理",
+          "level": "N3",
+          "example": "運用やサポートの仕事を経験したいです。",
+          "exampleReading": "うんようやさぽーとのしごとをけいけんしたいです。",
+          "exampleMeaning": "我想积累运维和技术支持方面的经验。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ni-kyoumi",
+          "pattern": "Nに興味がある",
+          "level": "N4",
+          "explanation": "表示对某个领域、活动或事物感兴趣。",
+          "formation": "名词 + に + 興味がある",
+          "example": "ネットワークの仕事に興味があります。",
+          "exampleReading": "ねっとわーくのしごとにきょうみがあります。",
+          "exampleMeaning": "我对网络方面的工作感兴趣。"
+        },
+        {
+          "id": "ga-arimasen-ga",
+          "pattern": "〜がありませんが",
+          "level": "N4",
+          "explanation": "先说明目前没有某种经验或条件，再用「が」转折补充后文。",
+          "formation": "名词 + がありませんが、〜",
+          "example": "まだ実務経験はありませんが、勉強を続けています。",
+          "exampleReading": "まだじつむけいけんはありませんが、べんきょうをつづけています。",
+          "exampleMeaning": "目前还没有实际工作经验，但我在持续学习。"
+        }
+      ]
+    },
+    {
+      "id": "work-colleague-help",
+      "vocabulary": [
+        {
+          "id": "pasokon",
+          "word": "パソコン",
+          "reading": "ぱそこん",
+          "meaning": "电脑；个人电脑",
+          "level": "N5",
+          "example": "パソコンがネットワークにつながらないんです。",
+          "exampleReading": "ぱそこんがねっとわーくにつながらないんです。",
+          "exampleMeaning": "电脑连接不上网络。",
+          "audioKind": "human-word",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav.mp3"
+        },
+        {
+          "id": "nettowaaku",
+          "word": "ネットワーク",
+          "reading": "ねっとわーく",
+          "meaning": "网络",
+          "level": "N3",
+          "example": "ネットワークにつながらないんです。",
+          "exampleReading": "ねっとわーくにつながらないんです。",
+          "exampleMeaning": "连接不上网络。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "setsuzoku",
+          "word": "接続",
+          "reading": "せつぞく",
+          "meaning": "连接；接入",
+          "level": "N3",
+          "example": "Wi-Fiに接続されているか確認しましょう。",
+          "exampleReading": "わいふぁいにせつぞくされているかかくにんしましょう。",
+          "exampleMeaning": "我们确认一下是否连接了Wi-Fi。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "kakunin-it",
+          "word": "確認",
+          "reading": "かくにん",
+          "meaning": "确认；检查",
+          "level": "N4",
+          "example": "まず、Wi-Fiに接続されているか確認しましょう。",
+          "exampleReading": "まず、わいふぁいにせつぞくされているかかくにんしましょう。",
+          "exampleMeaning": "首先确认一下是否连接了Wi-Fi。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "ndesu",
+          "pattern": "〜んです",
+          "level": "N4",
+          "explanation": "用于解释背景、说明原因或引出需要对方理解的情况。",
+          "formation": "普通形 + んです",
+          "example": "パソコンがネットワークにつながらないんです。",
+          "exampleReading": "ぱそこんがねっとわーくにつながらないんです。",
+          "exampleMeaning": "电脑连接不上网络。"
+        },
+        {
+          "id": "mashou",
+          "pattern": "Vましょう",
+          "level": "N5",
+          "explanation": "表示提议一起做某事，相当于“我们来……吧”。",
+          "formation": "动词ます形去ます + ましょう",
+          "example": "まず、確認しましょう。",
+          "exampleReading": "まず、かくにんしましょう。",
+          "exampleMeaning": "我们先确认一下吧。"
+        }
+      ]
+    },
+    {
+      "id": "social-rental-contract",
+      "vocabulary": [
+        {
+          "id": "shokihiyou",
+          "word": "初期費用",
+          "reading": "しょきひよう",
+          "meaning": "初期费用；入住前费用",
+          "level": "N3",
+          "example": "初期費用は全部でいくらですか。",
+          "exampleReading": "しょきひようはぜんぶでいくらですか。",
+          "exampleMeaning": "初期费用总共多少钱？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "shikikin",
+          "word": "敷金",
+          "reading": "しききん",
+          "meaning": "押金；保证金",
+          "level": "N3",
+          "example": "敷金と礼金などを含めて、合計で二十万円です。",
+          "exampleReading": "しききんとれいきんなどをふくめて、ごうけいでにじゅうまんえんです。",
+          "exampleMeaning": "包含押金和礼金等，合计二十万日元。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "reikin",
+          "word": "礼金",
+          "reading": "れいきん",
+          "meaning": "礼金；支付给房东的礼金",
+          "level": "N3",
+          "example": "敷金と礼金などを含めて、合計で二十万円です。",
+          "exampleReading": "しききんとれいきんなどをふくめて、ごうけいでにじゅうまんえんです。",
+          "exampleMeaning": "包含押金和礼金等，合计二十万日元。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "keiyakusho",
+          "word": "契約書",
+          "reading": "けいやくしょ",
+          "meaning": "合同文件；契约书",
+          "level": "N4",
+          "example": "契約書を確認してから、サインしてもいいですか。",
+          "exampleReading": "けいやくしょをかくにんしてから、さいんしてもいいですか。",
+          "exampleMeaning": "我可以确认合同后再签字吗？",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "wo-fukumete",
+          "pattern": "Nを含めて",
+          "level": "N3",
+          "explanation": "表示把某项内容也计算在内。",
+          "formation": "名词 + を含めて",
+          "example": "敷金と礼金などを含めて、合計で二十万円です。",
+          "exampleReading": "しききんとれいきんなどをふくめて、ごうけいでにじゅうまんえんです。",
+          "exampleMeaning": "包含押金和礼金等，合计二十万日元。"
+        },
+        {
+          "id": "te-kara-contract",
+          "pattern": "Vてから",
+          "level": "N5",
+          "explanation": "表示先完成前项动作，再进行后项动作。",
+          "formation": "动词て形 + から",
+          "example": "契約書を確認してから、サインしてもいいですか。",
+          "exampleReading": "けいやくしょをかくにんしてから、さいんしてもいいですか。",
+          "exampleMeaning": "我可以先确认合同再签字吗？"
+        }
+      ]
+    }
+  ]
+}
