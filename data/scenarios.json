@@ -176,15 +176,21 @@
       "lines": [
         {
           "role": "你",
-          "japanese": "おはようございます。今日からお世話になります。",
-          "reading": "おはようございます。きょうからおせわになります。",
-          "meaning": "早上好，今天起请多关照。",
-          "rubyHtml": "おはようございます。<ruby>今日<rt>きょう</rt></ruby>からお<ruby>世話<rt>せわ</rt></ruby>になります。",
+          "japanese": "おはようございます。",
+          "reading": "おはようございます。",
+          "meaning": "早上好。",
           "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
           "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
           "audioSpeaker": "Fukujinzuke",
           "audioLicense": "CC BY 4.0",
           "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "你",
+          "japanese": "今日からお世話になります。",
+          "reading": "きょうからおせわになります。",
+          "meaning": "从今天起请多关照。",
+          "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>からお<ruby>世話<rt>せわ</rt></ruby>になります。"
         },
         {
           "role": "同事",
@@ -222,7 +228,7 @@
         }
       ],
       "quiz": {
-        "lineIndex": 3,
+        "lineIndex": 4,
         "question": "同事让你先做什么？",
         "options": [
           "先读资料",
@@ -616,6 +622,24 @@
           "japanese": "はい、こちらです。",
           "reading": "はい、こちらです。",
           "meaning": "好的，在这里。"
+        },
+        {
+          "role": "银行职员",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "meaning": "谢谢您。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "银行职员",
+          "japanese": "こちらの書類にご記入ください。",
+          "reading": "こちらのしょるいにごきにゅうください。",
+          "meaning": "请填写这份文件。",
+          "rubyHtml": "こちらの<ruby>書類<rt>しょるい</rt></ruby>にご<ruby>記入<rt>きにゅう</rt></ruby>ください。"
         },
         {
           "role": "银行职员",
