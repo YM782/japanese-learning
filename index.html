@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="日语发音学习卡片：汉字、平假名、中文释义、日语语音和例句。">
+  <title>日语发音学习卡片｜Japanese Pronunciation Academy</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="日语发音学习卡片首页">
+      <span class="brand-mark">日</span>
+      <span><strong>ことばカード</strong><small>JAPANESE PRONUNCIATION</small></span>
+    </a>
+    <div class="header-note">每天一点日语，慢慢听懂日本</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">N5 — N4 · VOCABULARY · LISTENING</p>
+        <h1>日语发音学习卡片</h1>
+        <p class="hero-copy">先看日语汉字，再看下面的平假名，听发音、记中文、读例句。</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>あ</span><span>い</span><span>う</span></div>
+    </section>
+
+    <section class="stats" aria-label="学习统计">
+      <article class="stat-card"><span>词汇总数</span><strong id="statTotal">—</strong><small>基础词库与自定义词汇</small></article>
+      <article class="stat-card"><span>已经掌握</span><strong id="statKnown">0</strong><small>标记为熟悉的词汇</small></article>
+      <article class="stat-card"><span>我的收藏</span><strong id="statFavorites">0</strong><small>随时回顾重点词</small></article>
+      <article class="stat-card"><span>掌握比例</span><strong id="statPercent">0%</strong><small id="statProgressText">继续积累</small></article>
+    </section>
+
+    <section class="toolbar">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="搜索日语、平假名或中文…" autocomplete="off"></label>
+      <label class="select-wrap"><span>学习级别</span><select id="levelSelect"><option value="all">全部级别</option><option value="N5">N5 基础</option><option value="N4">N4 进阶</option><option value="extra">拓展词汇</option></select></label>
+    </section>
+
+    <nav class="status-tabs" aria-label="词汇筛选">
+      <button class="tab active" data-status="all">全部词汇</button>
+      <button class="tab" data-status="unknown">还没掌握</button>
+      <button class="tab" data-status="known">已经掌握</button>
+      <button class="tab" data-status="favorites">我的收藏</button>
+    </nav>
+
+    <section class="study-layout">
+      <aside class="study-aside">
+        <div class="aside-card">
+          <p class="aside-label">学习提示</p>
+          <h2>四步记住一个词</h2>
+          <ol>
+            <li>先读日语汉字</li>
+            <li>看下面的平假名</li>
+            <li>点击喇叭听发音</li>
+            <li>翻面理解例句</li>
+          </ol>
+        </div>
+        <div class="aside-card keyboard-card">
+          <p class="aside-label">快捷键</p>
+          <p><kbd>←</kbd><kbd>→</kbd> 切换单词</p>
+          <p><kbd>空格</kbd> 翻转卡片</p>
+        </div>
+        <div class="aside-card voice-card">
+          <p class="aside-label">发音说明</p>
+          <p id="voiceStatus">使用浏览器或操作系统提供的日语语音。</p>
+        </div>
+      </aside>
+
+      <div class="study-main">
+        <div class="card-heading">
+          <span id="currentCounter">准备开始</span>
+          <span class="card-hint">点击卡片或“查看中文”翻面</span>
+        </div>
+
+        <div class="flashcard" id="flashcard">
+          <div class="flashcard-inner" id="cardInner">
+            <article class="card-face card-front">
+              <div class="card-topline"><span id="levelBadge" class="level-badge">N5</span><span class="card-kicker">JAPANESE WORD</span></div>
+              <div class="word-area">
+                <div class="word-main" id="wordMain">文化</div>
+                <div class="word-reading" id="wordReading">ぶんか</div>
+                <p class="reading-caption">平假名读音</p>
+              </div>
+              <button class="audio-button" id="speakWord" type="button"><span>🔊</span> 听单词发音</button>
+              <button class="flip-button" id="flipButton" type="button">查看中文释义 <span>↗</span></button>
+              <span class="card-decoration" aria-hidden="true">ことば</span>
+            </article>
+
+            <article class="card-face card-back">
+              <div class="card-topline"><span class="level-badge">中文释义</span><span class="card-kicker">MEANING & EXAMPLE</span></div>
+              <div class="meaning-area">
+                <p class="meaning-label">中文意思</p>
+                <h2 id="wordMeaning">文化</h2>
+                <p id="wordPos" class="word-pos">名词</p>
+              </div>
+              <div class="example-box">
+                <p class="example-label">例句</p>
+                <p id="exampleJapanese" class="example-japanese">日本の文化に興味があります。</p>
+                <p id="exampleReading" class="example-reading">にほんのぶんかにきょうみがあります。</p>
+                <p id="exampleChinese" class="example-chinese">我对日本文化感兴趣。</p>
+                <button id="speakExample" class="text-audio" type="button">🔊 听例句</button>
+              </div>
+              <button class="flip-button back-flip" id="backFlipButton" type="button">返回日语 <span>↗</span></button>
+            </article>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="action-button secondary" id="prevButton" type="button">← 上一个</button>
+          <button class="action-button secondary" id="favoriteButton" type="button">☆ 收藏</button>
+          <button class="action-button primary" id="knownButton" type="button">✓ 我掌握了</button>
+          <button class="action-button secondary" id="nextButton" type="button">下一个 →</button>
+        </div>
+        <div class="deck-progress"><div class="progress-track"><span id="deckProgress"></span></div><span id="progressLabel">0 / 0</span></div>
+        <p id="emptyState" class="empty-state" hidden>没有找到符合条件的词汇。试试其他搜索词或筛选条件。</p>
+      </div>
+    </section>
+
+    <section class="word-library">
+      <div class="section-heading"><div><p class="eyebrow">YOUR WORD BANK</p><h2>词汇列表</h2></div><span id="listCount" class="muted-label">— 个词汇</span></div>
+      <div id="wordList" class="word-list"></div>
+    </section>
+
+    <section class="custom-section">
+      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>添加自己的单词</h2></div><button id="exportButton" class="outline-button" type="button">导出自定义词汇</button></div>
+      <form id="addForm" class="add-form">
+        <label>日语单词<input name="word" required maxlength="40" placeholder="例如：文化"></label>
+        <label>平假名<input name="reading" required maxlength="60" placeholder="例如：ぶんか"></label>
+        <label>中文释义<input name="meaning" required maxlength="100" placeholder="例如：文化"></label>
+        <label>级别<select name="level"><option value="N5">N5</option><option value="N4">N4</option><option value="extra" selected>拓展</option></select></label>
+        <label>词性<input name="pos" maxlength="40" placeholder="例如：名词"></label>
+        <label>日语例句<input name="example" maxlength="120" placeholder="例如：日本の文化が好きです。"></label>
+        <label>例句平假名<input name="exampleReading" maxlength="160" placeholder="にほんのぶんかがすきです。"></label>
+        <label>例句中文<input name="exampleZh" maxlength="160" placeholder="我喜欢日本文化。"></label>
+        <button class="action-button primary add-submit" type="submit">＋ 添加到我的词库</button>
+      </form>
+      <p class="storage-note">自定义词汇、收藏和掌握进度保存在当前浏览器中。可通过“导出自定义词汇”备份。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>ことばカード · 日语发音学习</span>
+    <span>词汇分级仅作学习参考；发音由设备日语语音支持决定。</span>
+    <a href="https://github.com/YM782/japanese-learning" target="_blank" rel="noreferrer">GitHub 仓库 ↗</a>
+  </footer>
+</body>
+</html>
