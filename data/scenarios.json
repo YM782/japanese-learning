@@ -578,6 +578,24 @@
           "reading": "えだまめとやきとりをおねがいします。",
           "meaning": "请来毛豆和烤鸡串。",
           "rubyHtml": "<ruby>枝豆<rt>えだまめ</rt></ruby>と<ruby>焼<rt>や</rt></ruby>き<ruby>鳥<rt>とり</rt></ruby>をお願いします。"
+        },
+        {
+          "role": "店员",
+          "japanese": "お待たせしました。ご注文の料理です。",
+          "reading": "おまたせしました。ごちゅうもんのりょうりです。",
+          "meaning": "久等了，这是您点的菜。",
+          "rubyHtml": "お<ruby>待<rt>ま</rt></ruby>たせしました。ご<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>です。"
+        },
+        {
+          "role": "你",
+          "japanese": "いただきます。",
+          "reading": "いただきます。",
+          "meaning": "我开动了。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
         }
       ],
       "quiz": {
