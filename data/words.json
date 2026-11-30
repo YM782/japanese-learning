@@ -52,8 +52,11 @@
     "exampleReading": "まいあさ、がっこうへいきます。",
     "exampleZh": "我每天早上去学校。",
     "category": "地点",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%AD%A6%E6%A0%A1%E3%80%90%E3%81%8C%E3%81%A3%E3%81%93%E3%81%86%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Ja-gakk%C5%8D.oga/Ja-gakk%C5%8D.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-gakk%C5%8D.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "nihon",
@@ -108,8 +111,11 @@
     "exampleReading": "まいばん、ほんをよみます。",
     "exampleZh": "我每天晚上读书。",
     "category": "文具",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%9C%AC%E3%80%90%E3%81%BB%E3%82%93%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/Ja-WaniKaniTofuguMale-hon.oga/Ja-WaniKaniTofuguMale-hon.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-hon.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "mizu",
@@ -346,8 +352,11 @@
     "exampleReading": "きょうはしごとがありません。",
     "exampleZh": "我今天没有工作。",
     "category": "职业",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E4%BB%95%E4%BA%8B%E3%80%90%E3%81%97%E3%81%94%E3%81%A8%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Ja-shigoto.ogg/Ja-shigoto.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-shigoto.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "densha",
@@ -374,8 +383,11 @@
     "exampleReading": "えきでともだちをまちます。",
     "exampleZh": "我在车站等朋友。",
     "category": "交通",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A7%85%E3%80%90%E3%81%88%E3%81%8D%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Ja-WaniKaniTofuguMale-eki.ogg/Ja-WaniKaniTofuguMale-eki.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-eki.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "tenki",
@@ -388,8 +400,11 @@
     "exampleReading": "きょうはてんきがいいです。",
     "exampleZh": "今天天气很好。",
     "category": "天气",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%A9%E6%B0%97%E3%80%90%E3%81%A6%E3%82%93%E3%81%8D%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/Ja-WaniKaniTofuguMale-tenki.oga/Ja-WaniKaniTofuguMale-tenki.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-tenki.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "nihongo",
@@ -454,9 +469,9 @@
     "meaning": "商店；店铺",
     "pos": "名词",
     "level": "N5",
-    "example": "あの店はとても有名です。",
-    "exampleReading": "あのみせはとてもゆうめいです。",
-    "exampleZh": "那家店非常有名。",
+    "example": "この店は夜十時まで開いています。",
+    "exampleReading": "このみせはよるじゅうじまであいています。",
+    "exampleZh": "这家店营业到晚上十点。",
     "category": "地点",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%BA%97%E3%80%90%E3%81%BF%E3%81%9B%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
@@ -582,8 +597,11 @@
     "example": "あの人は私の先生です。",
     "exampleReading": "あのひとはわたしのせんせいです。",
     "exampleZh": "那个人是我的老师。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E4%BA%BA%E3%80%90%E3%81%B2%E3%81%A8%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Ja-hito.ogg/Ja-hito.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-hito.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-003",
@@ -610,8 +628,11 @@
     "example": "あの女の人は医者です。",
     "exampleReading": "あのおんなのひとはいしゃです。",
     "exampleZh": "那位女士是医生。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A5%B3%E3%80%90%E3%81%8A%E3%82%93%E3%81%AA%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Ja-on%27na.oga/Ja-on%27na.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-on%27na.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-005",
@@ -1696,8 +1717,11 @@
     "example": "夜は家で日本語を勉強します。",
     "exampleReading": "よるはいえでにほんごをべんきょうします。",
     "exampleZh": "晚上在家学习日语。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%9C%E3%80%90%E3%82%88%E3%82%8B%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Ja-WaniKaniTofuguMale-yoru.ogg/Ja-WaniKaniTofuguMale-yoru.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-yoru.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-085",
@@ -1789,11 +1813,14 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "私の家は駅の近くにあります。",
-    "exampleReading": "わたしのいえはえきのちかくにあります。",
-    "exampleZh": "我家在车站附近。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%AE%B6%E3%80%90%E3%81%84%E3%81%88%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "example": "今日は家でゆっくり休みます。",
+    "exampleReading": "きょうはいえでゆっくりやすみます。",
+    "exampleZh": "今天我在家好好休息。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Ja-WaniKaniTofuguMale-ie.oga/Ja-WaniKaniTofuguMale-ie.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-ie.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-092",
@@ -1803,9 +1830,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "うちは駅から歩いて十分です。",
-    "exampleReading": "うちはえきからあるいてじゅっぷんです。",
-    "exampleZh": "我家从车站走路十分钟就到。"
+    "example": "今日はうちで映画を見ます。",
+    "exampleReading": "きょうはうちでえいがをみます。",
+    "exampleZh": "我今天在家看电影。"
   },
   {
     "id": "n5-core-093",
@@ -1815,9 +1842,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "部屋をきれいに掃除しました。",
-    "exampleReading": "へやをきれいにそうじしました。",
-    "exampleZh": "我把房间打扫干净了。",
+    "example": "部屋をきれいにしました。",
+    "exampleReading": "へやをきれいにしました。",
+    "exampleZh": "我把房间收拾干净了。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%83%A8%E5%B1%8B%E3%80%90%E3%81%B8%E3%82%84%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1843,9 +1870,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "庭にきれいな花が咲いています。",
-    "exampleReading": "にわにきれいなはながさいています。",
-    "exampleZh": "院子里开着漂亮的花。",
+    "example": "庭に花がたくさん咲いています。",
+    "exampleReading": "にわにはながたくさんさいています。",
+    "exampleZh": "院子里开着很多花。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%BA%AD%E3%80%90%E3%81%AB%E3%82%8F%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1857,8 +1884,8 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "母は台所で晩ご飯を作っています。",
-    "exampleReading": "はははだいどころでばんごはんをつくっています。",
+    "example": "母は台所で夕飯を作っています。",
+    "exampleReading": "はははだいどころでゆうはんをつくっています。",
     "exampleZh": "妈妈正在厨房做晚饭。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%8F%B0%E6%89%80%E3%80%90%E3%81%A0%E3%81%84%E3%81%A9%E3%81%93%E3%82%8D%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
@@ -1883,9 +1910,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "お風呂に入ってから寝ます。",
-    "exampleReading": "おふろにはいってからねます。",
-    "exampleZh": "我洗完澡再睡觉。",
+    "example": "毎晩、お風呂に入ります。",
+    "exampleReading": "まいばん、おふろにはいります。",
+    "exampleZh": "我每天晚上洗澡。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E3%81%8A%E9%A2%A8%E5%91%82%E3%80%90%E3%81%8A%E3%81%B5%E3%82%8D%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1927,7 +1954,7 @@
     "category": "地点",
     "example": "郵便局から荷物を送りました。",
     "exampleReading": "ゆうびんきょくからにもつをおくりました。",
-    "exampleZh": "我从邮局寄出了包裹。",
+    "exampleZh": "我从邮局寄了包裹。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%83%B5%E4%BE%BF%E5%B1%80%E3%80%90%E3%82%86%E3%81%86%E3%81%B3%E3%82%93%E3%81%8D%E3%82%87%E3%81%8F%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1939,9 +1966,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "風邪をひいたので、病院へ行きます。",
-    "exampleReading": "かぜをひいたので、びょういんへいきます。",
-    "exampleZh": "因为感冒了，所以去医院。",
+    "example": "熱があるので、病院へ行きます。",
+    "exampleReading": "ねつがあるので、びょういんへいきます。",
+    "exampleZh": "我发烧了，所以去医院。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%97%85%E9%99%A2%E3%80%90%E3%81%B3%E3%82%87%E3%81%86%E3%81%84%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1953,9 +1980,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "図書館で日本語の本を借りました。",
-    "exampleReading": "としょかんでにほんごのほんをかりました。",
-    "exampleZh": "我在图书馆借了日语书。",
+    "example": "図書館で日本語を勉強します。",
+    "exampleReading": "としょかんでにほんごをべんきょうします。",
+    "exampleZh": "我在图书馆学习日语。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%80%90%E3%81%A8%E3%81%97%E3%82%87%E3%81%8B%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1967,9 +1994,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "天気がいいので、公園を散歩しましょう。",
-    "exampleReading": "てんきがいいので、こうえんをさんぽしましょう。",
-    "exampleZh": "天气很好，我们去公园散步吧。",
+    "example": "週末は子供と公園へ行きます。",
+    "exampleReading": "しゅうまつはこどもとこうえんへいきます。",
+    "exampleZh": "周末我和孩子去公园。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%85%AC%E5%9C%92%E3%80%90%E3%81%93%E3%81%86%E3%81%88%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -1995,7 +2022,7 @@
     "category": "地点",
     "example": "帰りにコンビニで水を買います。",
     "exampleReading": "かえりにこんびにでみずをかいます。",
-    "exampleZh": "回去时在便利店买水。"
+    "exampleZh": "回去时我会在便利店买水。"
   },
   {
     "id": "n5-core-107",
@@ -2005,9 +2032,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "駅の近くのレストランで食べましょう。",
-    "exampleReading": "えきのちかくのれすとらんでたべましょう。",
-    "exampleZh": "我们在车站附近的餐厅吃饭吧。"
+    "example": "近くのレストランで昼ご飯を食べましょう。",
+    "exampleReading": "ちかくのれすとらんでひるごはんをたべましょう。",
+    "exampleZh": "我们去附近的餐厅吃午饭吧。"
   },
   {
     "id": "n5-core-108",
@@ -2017,9 +2044,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "喫茶店でコーヒーを飲みながら話しました。",
-    "exampleReading": "きっさてんでこーひーをのみながらはなしました。",
-    "exampleZh": "我们在咖啡馆一边喝咖啡一边聊天。",
+    "example": "駅前の喫茶店で友達と会いました。",
+    "exampleReading": "えきまえのきっさてんでともだちとあいました。",
+    "exampleZh": "我在车站前的咖啡馆见了朋友。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%96%AB%E8%8C%B6%E5%BA%97%E3%80%90%E3%81%8D%E3%81%A3%E3%81%95%E3%81%A6%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2031,9 +2058,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "旅行のときは駅の近くのホテルに泊まります。",
-    "exampleReading": "りょこうのときはえきのちかくのほてるにとまります。",
-    "exampleZh": "旅行时我住在车站附近的酒店。"
+    "example": "駅の近くのホテルに泊まりました。",
+    "exampleReading": "えきのちかくのほてるにとまりました。",
+    "exampleZh": "我住在车站附近的酒店。"
   },
   {
     "id": "n5-core-110",
@@ -2043,9 +2070,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "兄は東京の大学で勉強しています。",
-    "exampleReading": "あにはとうきょうのだいがくでべんきょうしています。",
-    "exampleZh": "哥哥在东京的大学学习。",
+    "example": "兄は東京の大学に通っています。",
+    "exampleReading": "あにはとうきょうのだいがくにかよっています。",
+    "exampleZh": "哥哥在东京上大学。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%A7%E5%AD%A6%E3%80%90%E3%81%A0%E3%81%84%E3%81%8C%E3%81%8F%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2057,9 +2084,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "教室に入る前に、ドアをノックしてください。",
-    "exampleReading": "きょうしつにはいるまえに、どあをのっくしてください。",
-    "exampleZh": "进入教室前请敲门。",
+    "example": "教室に学生が二十人います。",
+    "exampleReading": "きょうしつにがくせいがにじゅうにんいます。",
+    "exampleZh": "教室里有二十名学生。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%95%99%E5%AE%A4%E3%80%90%E3%81%8D%E3%82%87%E3%81%86%E3%81%97%E3%81%A4%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2073,7 +2100,7 @@
     "category": "地点",
     "example": "あなたの国では何語を話しますか。",
     "exampleReading": "あなたのくにではなにごをはなしますか。",
-    "exampleZh": "你的国家说什么语言？",
+    "exampleZh": "你们国家说什么语言？",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%9B%BD%E3%80%90%E3%81%8F%E3%81%AB%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2087,7 +2114,7 @@
     "category": "地点",
     "example": "この町は静かで住みやすいです。",
     "exampleReading": "このまちはしずかですみやすいです。",
-    "exampleZh": "这个城镇安静又适合居住。",
+    "exampleZh": "这个城镇很安静，适合居住。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%94%BA%E3%80%90%E3%81%BE%E3%81%A1%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2102,8 +2129,11 @@
     "example": "夏休みに海で泳ぎたいです。",
     "exampleReading": "なつやすみにうみでおよぎたいです。",
     "exampleZh": "暑假我想在海里游泳。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%B5%B7%E3%80%90%E3%81%86%E3%81%BF%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Ja-WaniKaniTofuguMale-umi.ogg/Ja-WaniKaniTofuguMale-umi.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-umi.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-115",
@@ -2144,8 +2174,11 @@
     "example": "今日は空が青くてきれいです。",
     "exampleReading": "きょうはそらがあおくてきれいです。",
     "exampleZh": "今天天空湛蓝，很漂亮。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%A9%BA%E3%80%90%E3%81%9D%E3%82%89%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/41/Ja-WaniKaniTofuguMale-sora.oga/Ja-WaniKaniTofuguMale-sora.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-sora.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-118",
@@ -2155,9 +2188,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "駅までの道を教えてください。",
-    "exampleReading": "えきまでのみちをおしえてください。",
-    "exampleZh": "请告诉我去车站的路。",
+    "example": "この道をまっすぐ行ってください。",
+    "exampleReading": "このみちをまっすぐいってください。",
+    "exampleZh": "请沿着这条路直走。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%81%93%E3%80%90%E3%81%BF%E3%81%A1%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2169,9 +2202,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "この橋を渡ると、駅があります。",
-    "exampleReading": "このはしをわたると、えきがあります。",
-    "exampleZh": "过了这座桥就有车站。",
+    "example": "あの橋を渡ると駅があります。",
+    "exampleReading": "あのはしをわたるとえきがあります。",
+    "exampleZh": "过了那座桥就有车站。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%A9%8B%E3%80%90%E3%81%AF%E3%81%97%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2183,9 +2216,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "入口の前で待っています。",
-    "exampleReading": "いりぐちのまえでまっています。",
-    "exampleZh": "我在入口前面等。"
+    "example": "入口は建物の右側です。",
+    "exampleReading": "いりぐちはたてもののみぎがわです。",
+    "exampleZh": "入口在建筑物的右侧。"
   },
   {
     "id": "n5-core-121",
@@ -2195,9 +2228,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "出口は右側にあります。",
-    "exampleReading": "でぐちはみぎがわにあります。",
-    "exampleZh": "出口在右侧。",
+    "example": "次の出口で降りてください。",
+    "exampleReading": "つぎのでぐちでおりてください。",
+    "exampleZh": "请在下一个出口下车。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%87%BA%E5%8F%A3%E3%80%90%E3%81%A7%E3%81%90%E3%81%A1%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2237,9 +2270,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "毎朝、バスで会社へ通っています。",
-    "exampleReading": "まいあさ、ばすでかいしゃへかよっています。",
-    "exampleZh": "我每天早上坐公交车去上班。"
+    "example": "毎朝、バスで学校へ行きます。",
+    "exampleReading": "まいあさ、ばすでがっこうへいきます。",
+    "exampleZh": "我每天早上坐公交车去学校。"
   },
   {
     "id": "n5-core-125",
@@ -2249,9 +2282,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "雨が降っているので、タクシーで帰ります。",
-    "exampleReading": "あめがふっているので、たくしーでかえります。",
-    "exampleZh": "因为正在下雨，所以我坐出租车回家。"
+    "example": "雨が降っていたので、タクシーに乗りました。",
+    "exampleReading": "あめがふっていたので、たくしーにのりました。",
+    "exampleZh": "因为当时在下雨，所以我坐了出租车。"
   },
   {
     "id": "n5-core-126",
@@ -2261,9 +2294,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "明日の朝、飛行機で大阪へ行きます。",
-    "exampleReading": "あしたのあさ、ひこうきでおおさかへいきます。",
-    "exampleZh": "明天早上我坐飞机去大阪。",
+    "example": "来週、飛行機で大阪へ行きます。",
+    "exampleReading": "らいしゅう、ひこうきでおおさかへいきます。",
+    "exampleZh": "下周我坐飞机去大阪。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A3%9B%E8%A1%8C%E6%A9%9F%E3%80%90%E3%81%B2%E3%81%93%E3%81%86%E3%81%8D%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2275,8 +2308,8 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "船に乗って島へ行きました。",
-    "exampleReading": "ふねにのってしまへいきました。",
+    "example": "船で島へ渡りました。",
+    "exampleReading": "ふねでしまへわたりました。",
     "exampleZh": "我坐船去了岛上。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E8%88%B9%E3%80%90%E3%81%B5%E3%81%AD%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
@@ -2289,9 +2322,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "地下鉄で新宿まで行けます。",
-    "exampleReading": "ちかてつでしんじゅくまでいけます。",
-    "exampleZh": "可以坐地铁到新宿。",
+    "example": "地下鉄に乗って新宿へ行きます。",
+    "exampleReading": "ちかてつにのってしんじゅくへいきます。",
+    "exampleZh": "我坐地铁去新宿。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%9C%B0%E4%B8%8B%E9%89%84%E3%80%90%E3%81%A1%E3%81%8B%E3%81%A6%E3%81%A4%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2303,9 +2336,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝はご飯と味噌汁を食べます。",
-    "exampleReading": "あさはごはんとみそしるをたべます。",
-    "exampleZh": "早上我吃米饭和味噌汤。",
+    "example": "ご飯をもう一杯ください。",
+    "exampleReading": "ごはんをもういっぱいください。",
+    "exampleZh": "请再给我一碗米饭。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E3%81%94%E9%A3%AF%E3%80%90%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2317,9 +2350,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝ご飯はいつも七時ごろ食べます。",
-    "exampleReading": "あさごはんはいつもしちじごろたべます。",
-    "exampleZh": "我通常七点左右吃早饭。",
+    "example": "朝ご飯はパンと卵です。",
+    "exampleReading": "あさごはんはぱんとたまごです。",
+    "exampleZh": "早饭是面包和鸡蛋。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%9C%9D%E3%81%94%E9%A3%AF%E3%80%90%E3%81%82%E3%81%95%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2331,9 +2364,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "昼ご飯を一緒に食べませんか。",
-    "exampleReading": "ひるごはんをいっしょにたべませんか。",
-    "exampleZh": "要不要一起吃午饭？",
+    "example": "今日は友達と昼ご飯を食べます。",
+    "exampleReading": "きょうはともだちとひるごはんをたべます。",
+    "exampleZh": "今天我和朋友一起吃午饭。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%98%BC%E3%81%94%E9%A3%AF%E3%80%90%E3%81%B2%E3%82%8B%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2345,9 +2378,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "今日は家族と晩ご飯を食べます。",
-    "exampleReading": "きょうはかぞくとばんごはんをたべます。",
-    "exampleZh": "今天我和家人一起吃晚饭。",
+    "example": "晩ご飯は家で食べます。",
+    "exampleReading": "ばんごはんはいえでたべます。",
+    "exampleZh": "晚饭在家吃。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%99%A9%E3%81%94%E9%A3%AF%E3%80%90%E3%81%B0%E3%82%93%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2359,9 +2392,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝はパンと牛乳にします。",
-    "exampleReading": "あさはぱんとぎゅうにゅうにします。",
-    "exampleZh": "早饭我吃面包、喝牛奶。"
+    "example": "毎朝、パンを一枚食べます。",
+    "exampleReading": "まいあさ、ぱんをいちまいたべます。",
+    "exampleZh": "我每天早上吃一片面包。"
   },
   {
     "id": "n5-core-134",
@@ -2371,9 +2404,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "卵を二つ使って、朝ご飯を作りました。",
-    "exampleReading": "たまごをふたつつかって、あさごはんをつくりました。",
-    "exampleZh": "我用了两个鸡蛋做早饭。",
+    "example": "卵を二つ買いました。",
+    "exampleReading": "たまごをふたつかいました。",
+    "exampleZh": "我买了两个鸡蛋。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%8D%B5%E3%80%90%E3%81%9F%E3%81%BE%E3%81%94%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2385,9 +2418,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "今日は肉より魚が食べたいです。",
-    "exampleReading": "きょうはにくよりさかながたべたいです。",
-    "exampleZh": "今天比起肉，我更想吃鱼。",
+    "example": "今日は肉と野菜を炒めます。",
+    "exampleReading": "きょうはにくとやさいをいためます。",
+    "exampleZh": "今天我炒肉和蔬菜。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E8%82%89%E3%80%90%E3%81%AB%E3%81%8F%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2399,11 +2432,14 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "この店は新鮮な魚がおいしいです。",
-    "exampleReading": "このみせはしんせんなさかながおいしいです。",
-    "exampleZh": "这家店的鱼很新鲜、很好吃。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%AD%9A%E3%80%90%E3%81%95%E3%81%8B%E3%81%AA%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "example": "魚が好きで、よく食べます。",
+    "exampleReading": "さかながすきで、よくたべます。",
+    "exampleZh": "我喜欢鱼，经常吃。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a3/Ja-WaniKaniTofuguMale-sakana.oga/Ja-WaniKaniTofuguMale-sakana.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-sakana.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-137",
@@ -2413,9 +2449,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "毎日、野菜をたくさん食べるようにしています。",
-    "exampleReading": "まいにち、やさいをたくさんたべるようにしています。",
-    "exampleZh": "我尽量每天多吃蔬菜。",
+    "example": "毎日野菜を食べるようにしています。",
+    "exampleReading": "まいにちやさいをたべるようにしています。",
+    "exampleZh": "我尽量每天都吃蔬菜。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%87%8E%E8%8F%9C%E3%80%90%E3%82%84%E3%81%95%E3%81%84%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2427,9 +2463,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "スーパーで果物を買ってきました。",
-    "exampleReading": "すーぱーでくだものをかってきました。",
-    "exampleZh": "我从超市买了水果回来。",
+    "example": "食後に果物を食べます。",
+    "exampleReading": "しょくごにくだものをたべます。",
+    "exampleZh": "我饭后吃水果。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%9E%9C%E7%89%A9%E3%80%90%E3%81%8F%E3%81%A0%E3%82%82%E3%81%AE%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2441,9 +2477,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝食にりんごを一つ食べました。",
-    "exampleReading": "ちょうしょくにりんごをひとつたべました。",
-    "exampleZh": "早餐我吃了一个苹果。"
+    "example": "りんごを一つください。",
+    "exampleReading": "りんごをひとつください。",
+    "exampleZh": "请给我一个苹果。"
   },
   {
     "id": "n5-core-140",
@@ -2453,9 +2489,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "冬になると、みかんをよく食べます。",
-    "exampleReading": "ふゆになると、みかんをよくたべます。",
-    "exampleZh": "一到冬天，我就经常吃橘子。"
+    "example": "冬はみかんをよく食べます。",
+    "exampleReading": "ふゆはみかんをよくたべます。",
+    "exampleZh": "冬天我经常吃橘子。"
   },
   {
     "id": "n5-core-141",
@@ -2465,9 +2501,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "子供はバナナが大好きです。",
-    "exampleReading": "こどもはばなながだいすきです。",
-    "exampleZh": "孩子非常喜欢香蕉。"
+    "example": "朝、バナナを一本食べました。",
+    "exampleReading": "あさ、ばななをいっぽんたべました。",
+    "exampleZh": "早上我吃了一根香蕉。"
   },
   {
     "id": "n5-core-142",
@@ -2477,9 +2513,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "いちごに砂糖を少しかけました。",
-    "exampleReading": "いちごにさとうをすこしかけました。",
-    "exampleZh": "我在草莓上撒了一点糖。"
+    "example": "このいちごは甘くておいしいです。",
+    "exampleReading": "このいちごはあまくておいしいです。",
+    "exampleZh": "这个草莓又甜又好吃。"
   },
   {
     "id": "n5-core-143",
@@ -2501,9 +2537,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "この店は国産の米を使っています。",
-    "exampleReading": "このみせはこくさんのこめをつかっています。",
-    "exampleZh": "这家店使用国产大米。",
+    "example": "日本では米をよく食べます。",
+    "exampleReading": "にほんではこめをよくたべます。",
+    "exampleZh": "在日本，人们经常吃米饭。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%B1%B3%E3%80%90%E3%81%93%E3%82%81%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2515,9 +2551,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "毎朝、牛乳を一杯飲みます。",
-    "exampleReading": "まいあさ、ぎゅうにゅうをいっぱいのみます。",
-    "exampleZh": "我每天早上喝一杯牛奶。",
+    "example": "毎朝、牛乳を飲みます。",
+    "exampleReading": "まいあさ、ぎゅうにゅうをのみます。",
+    "exampleZh": "我每天早上喝牛奶。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%89%9B%E4%B9%B3%E3%80%90%E3%81%8E%E3%82%85%E3%81%86%E3%81%AB%E3%82%85%E3%81%86%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2529,11 +2565,14 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "食事のあとで温かいお茶を飲みます。",
-    "exampleReading": "しょくじのあとであたたかいおちゃをのみます。",
-    "exampleZh": "饭后我喝热茶。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E3%81%8A%E8%8C%B6%E3%80%90%E3%81%8A%E3%81%A1%E3%82%83%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "example": "食事のあとでお茶を飲みます。",
+    "exampleReading": "しょくじのあとでおちゃをのみます。",
+    "exampleZh": "吃完饭后我喝茶。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Ja-WaniKaniTofuguMale-ocha.oga/Ja-WaniKaniTofuguMale-ocha.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-ocha.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-147",
@@ -2545,7 +2584,7 @@
     "category": "饮食",
     "example": "午後は紅茶を飲みながら本を読みます。",
     "exampleReading": "ごごはこうちゃをのみながらほんをよみます。",
-    "exampleZh": "下午我一边喝红茶一边读书。",
+    "exampleZh": "下午我一边喝红茶一边看书。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%B4%85%E8%8C%B6%E3%80%90%E3%81%93%E3%81%86%E3%81%A1%E3%82%83%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2557,9 +2596,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝、コーヒーを一杯お願いします。",
-    "exampleReading": "あさ、こーひーをいっぱいおねがいします。",
-    "exampleZh": "早上请给我一杯咖啡。"
+    "example": "朝はコーヒーを一杯飲みます。",
+    "exampleReading": "あさはこーひーをいっぱいのみます。",
+    "exampleZh": "早上我喝一杯咖啡。"
   },
   {
     "id": "n5-core-149",
@@ -2569,9 +2608,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "暑い日は冷たいジュースが飲みたくなります。",
-    "exampleReading": "あついひはつめたいじゅーすがのみたくなります。",
-    "exampleZh": "天气热的时候就想喝冰果汁。"
+    "example": "子供はオレンジジュースが好きです。",
+    "exampleReading": "こどもはおれんじじゅーすがすきです。",
+    "exampleZh": "孩子喜欢橙汁。"
   },
   {
     "id": "n5-core-150",
@@ -2581,9 +2620,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "スープに塩を少し入れてください。",
-    "exampleReading": "すーぷにしおをすこしいれてください。",
-    "exampleZh": "请在汤里加一点盐。",
+    "example": "スープに塩を少し入れます。",
+    "exampleReading": "すーぷにしおをすこしいれます。",
+    "exampleZh": "我在汤里放一点盐。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A1%A9%E3%80%90%E3%81%97%E3%81%8A%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2597,7 +2636,7 @@
     "category": "饮食",
     "example": "コーヒーに砂糖を入れますか。",
     "exampleReading": "こーひーにさとうをいれますか。",
-    "exampleZh": "你要在咖啡里加糖吗？",
+    "exampleZh": "咖啡里要加糖吗？",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%A0%82%E7%B3%96%E3%80%90%E3%81%95%E3%81%A8%E3%81%86%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2609,9 +2648,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "刺身には醤油をつけて食べます。",
-    "exampleReading": "さしみにはしょうゆをつけてたべます。",
-    "exampleZh": "吃生鱼片时蘸酱油。",
+    "example": "刺身に醤油をつけて食べます。",
+    "exampleReading": "さしみにしょうゆをつけてたべます。",
+    "exampleZh": "我蘸酱油吃生鱼片。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%86%A4%E6%B2%B9%E3%80%90%E3%81%97%E3%82%87%E3%81%86%E3%82%86%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2623,9 +2662,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "寒い日は味噌汁を飲むと温まります。",
-    "exampleReading": "さむいひはみそしるをのむとあたたまります。",
-    "exampleZh": "天气冷时喝味噌汤会暖和起来。",
+    "example": "朝ご飯に味噌汁を飲みます。",
+    "exampleReading": "あさごはんにみそしるをのみます。",
+    "exampleZh": "早餐喝味噌汤。",
     "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%91%B3%E5%99%8C%E6%B1%81%E3%80%90%E3%81%BF%E3%81%9D%E3%81%97%E3%82%8B%E3%80%91.mp3",
     "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
@@ -2710,8 +2749,11 @@
     "example": "本を読むときは眼鏡をかけます。",
     "exampleReading": "ほんをよむときはめがねをかけます。",
     "exampleZh": "读书的时候我戴眼镜。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%9C%BC%E9%8F%A1%E3%80%90%E3%82%81%E3%81%8C%E3%81%AD%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f3/Ja-megane.ogg/Ja-megane.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-megane.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-160",
@@ -3004,8 +3046,11 @@
     "example": "朝、顔を洗ってから出かけます。",
     "exampleReading": "あさ、かおをあらってからでかけます。",
     "exampleZh": "早上洗完脸再出门。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A1%94%E3%80%90%E3%81%8B%E3%81%8A%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Ja-WaniKaniTofuguMale-kao.oga/Ja-WaniKaniTofuguMale-kao.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-kao.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-182",
@@ -3172,8 +3217,11 @@
     "example": "冬になると、この町にも雪が降ります。",
     "exampleReading": "ふゆになると、このまちにもゆきがふります。",
     "exampleZh": "一到冬天，这个城镇也会下雪。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%9B%AA%E3%80%90%E3%82%86%E3%81%8D%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Ja-WaniKaniTofuguMale-yuki.ogg/Ja-WaniKaniTofuguMale-yuki.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-yuki.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-194",
@@ -3298,8 +3346,11 @@
     "example": "山の上から星がよく見えます。",
     "exampleReading": "やまのうえからほしがよくみえます。",
     "exampleZh": "从山上可以清楚地看到星星。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%98%9F%E3%80%90%E3%81%BB%E3%81%97%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Ja-hoshi.ogg/Ja-hoshi.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-hoshi.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-203",
@@ -3312,8 +3363,11 @@
     "example": "近所の犬は毎朝元気に走っています。",
     "exampleReading": "きんじょのいぬはまいあさげんきにはしっています。",
     "exampleZh": "附近的狗每天早上都精神十足地奔跑。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%8A%AC%E3%80%90%E3%81%84%E3%81%AC%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Ja-WaniKaniTofuguMale-inu.oga/Ja-WaniKaniTofuguMale-inu.oga.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-inu.oga",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-204",
@@ -4080,8 +4134,11 @@
     "example": "この漢字は難しいので、何度も練習します。",
     "exampleReading": "このかんじはむずかしいので、なんどもれんしゅうします。",
     "exampleZh": "这个汉字很难，所以我要反复练习。",
-    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%9B%A3%E3%81%97%E3%81%84%E3%80%90%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84%E3%80%91.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Ja-muzukashii.ogg/Ja-muzukashii.ogg.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-muzukashii.ogg",
+    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
+    "audioLicense": "CC BY-SA 4.0"
   },
   {
     "id": "n5-core-260",
