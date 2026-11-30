@@ -9,7 +9,9 @@
     "example": "私は学生です。",
     "exampleReading": "わたしはがくせいです。",
     "exampleZh": "我是学生。",
-    "category": "人物"
+    "category": "人物",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%A7%81%E3%80%90%E3%82%8F%E3%81%9F%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "gakusei",
@@ -21,7 +23,9 @@
     "example": "私は大学生です。",
     "exampleReading": "わたしはだいがくせいです。",
     "exampleZh": "我是大学生。",
-    "category": "人物"
+    "category": "人物",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AD%A6%E7%94%9F%E3%80%90%E3%81%8C%E3%81%8F%E3%81%9B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "sensei",
@@ -33,7 +37,9 @@
     "example": "田中先生は日本語を教えています。",
     "exampleReading": "たなかせんせいはにほんごをおしえています。",
     "exampleZh": "田中老师正在教日语。",
-    "category": "职业"
+    "category": "职业",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%88%E7%94%9F%E3%80%90%E3%81%9B%E3%82%93%E3%81%9B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "gakkou",
@@ -45,7 +51,9 @@
     "example": "毎朝、学校へ行きます。",
     "exampleReading": "まいあさ、がっこうへいきます。",
     "exampleZh": "我每天早上去学校。",
-    "category": "地点"
+    "category": "地点",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AD%A6%E6%A0%A1%E3%80%90%E3%81%8C%E3%81%A3%E3%81%93%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "nihon",
@@ -57,7 +65,9 @@
     "example": "日本に住んでいます。",
     "exampleReading": "にほんにすんでいます。",
     "exampleZh": "我住在日本。",
-    "category": "地点"
+    "category": "地点",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%97%A5%E6%9C%AC%E3%80%90%E3%81%AB%E3%81%BB%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "tomodachi",
@@ -69,7 +79,9 @@
     "example": "友達と映画を見ます。",
     "exampleReading": "ともだちとえいがをみます。",
     "exampleZh": "我和朋友看电影。",
-    "category": "人物"
+    "category": "人物",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8F%8B%E9%81%94%E3%80%90%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kazoku",
@@ -81,7 +93,9 @@
     "example": "私の家族は四人です。",
     "exampleReading": "わたしのかぞくはよにんです。",
     "exampleZh": "我家有四口人。",
-    "category": "家庭"
+    "category": "家庭",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AE%B6%E6%97%8F%E3%80%90%E3%81%8B%E3%81%9E%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "hon",
@@ -93,7 +107,9 @@
     "example": "毎晩、本を読みます。",
     "exampleReading": "まいばん、ほんをよみます。",
     "exampleZh": "我每天晚上读书。",
-    "category": "文具"
+    "category": "文具",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%AC%E3%80%90%E3%81%BB%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "mizu",
@@ -105,7 +121,9 @@
     "example": "水を一杯ください。",
     "exampleReading": "みずをいっぱいください。",
     "exampleZh": "请给我一杯水。",
-    "category": "饮食"
+    "category": "饮食",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B0%B4%E3%80%90%E3%81%BF%E3%81%9A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "taberu",
@@ -117,7 +135,9 @@
     "example": "朝ご飯を食べます。",
     "exampleReading": "あさごはんをたべます。",
     "exampleZh": "我吃早饭。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A3%9F%E3%81%B9%E3%82%8B%E3%80%90%E3%81%9F%E3%81%B9%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "nomu",
@@ -129,7 +149,9 @@
     "example": "毎朝、水を飲みます。",
     "exampleReading": "まいあさ、みずをのみます。",
     "exampleZh": "我每天早上喝水。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A3%B2%E3%82%80%E3%80%90%E3%81%AE%E3%82%80%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "iku",
@@ -141,7 +163,9 @@
     "example": "明日、学校へ行きます。",
     "exampleReading": "あした、がっこうへいきます。",
     "exampleZh": "明天去学校。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%A1%8C%E3%81%8F%E3%80%90%E3%81%84%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kuru",
@@ -153,7 +177,9 @@
     "example": "友達が家に来ます。",
     "exampleReading": "ともだちがいえにきます。",
     "exampleZh": "朋友来我家。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9D%A5%E3%82%8B%E3%80%90%E3%81%8F%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "miru",
@@ -165,7 +191,9 @@
     "example": "夜、映画を見ます。",
     "exampleReading": "よる、えいがをみます。",
     "exampleZh": "晚上看电影。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%A6%8B%E3%82%8B%E3%80%90%E3%81%BF%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kiku",
@@ -177,7 +205,9 @@
     "example": "音楽を聞きます。",
     "exampleReading": "おんがくをききます。",
     "exampleZh": "我听音乐。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%81%9E%E3%81%8F%E3%80%90%E3%81%8D%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "hanasu",
@@ -189,7 +219,9 @@
     "example": "日本語で話してください。",
     "exampleReading": "にほんごではなしてください。",
     "exampleZh": "请用日语说。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%A9%B1%E3%81%99%E3%80%90%E3%81%AF%E3%81%AA%E3%81%99%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kau",
@@ -201,7 +233,9 @@
     "example": "スーパーで野菜を買います。",
     "exampleReading": "スーパーでやさいをかいます。",
     "exampleZh": "我在超市买蔬菜。",
-    "category": "动词"
+    "category": "动词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B2%B7%E3%81%86%E3%80%90%E3%81%8B%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "ookii",
@@ -213,7 +247,9 @@
     "example": "大きい犬がいます。",
     "exampleReading": "おおきいいぬがいます。",
     "exampleZh": "有一只大狗。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A4%A7%E3%81%8D%E3%81%84%E3%80%90%E3%81%8A%E3%81%8A%E3%81%8D%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "chiisai",
@@ -225,7 +261,9 @@
     "example": "小さい部屋に住んでいます。",
     "exampleReading": "ちいさいへやにすんでいます。",
     "exampleZh": "我住在一间小房间里。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B0%8F%E3%81%95%E3%81%84%E3%80%90%E3%81%A1%E3%81%84%E3%81%95%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "atarashii",
@@ -237,7 +275,9 @@
     "example": "新しい本を買いました。",
     "exampleReading": "あたらしいほんをかいました。",
     "exampleZh": "我买了一本新书。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%96%B0%E3%81%97%E3%81%84%E3%80%90%E3%81%82%E3%81%9F%E3%82%89%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kyou",
@@ -249,7 +289,9 @@
     "example": "今日は仕事があります。",
     "exampleReading": "きょうはしごとがあります。",
     "exampleZh": "我今天有工作。",
-    "category": "时间"
+    "category": "时间",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BB%8A%E6%97%A5%E3%80%90%E3%81%8D%E3%82%87%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "ashita",
@@ -261,7 +303,9 @@
     "example": "明日は休みです。",
     "exampleReading": "あしたはやすみです。",
     "exampleZh": "明天休息。",
-    "category": "时间"
+    "category": "时间",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%8E%E6%97%A5%E3%80%90%E3%81%82%E3%81%97%E3%81%9F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "kinou",
@@ -273,7 +317,9 @@
     "example": "昨日は雨でした。",
     "exampleReading": "きのうはあめでした。",
     "exampleZh": "昨天下雨了。",
-    "category": "时间"
+    "category": "时间",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%A8%E6%97%A5%E3%80%90%E3%81%8D%E3%81%AE%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "jikan",
@@ -285,7 +331,9 @@
     "example": "今、少し時間があります。",
     "exampleReading": "いま、すこしじかんがあります。",
     "exampleZh": "我现在有一点时间。",
-    "category": "时间"
+    "category": "时间",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%99%82%E9%96%93%E3%80%90%E3%81%98%E3%81%8B%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "shigoto",
@@ -297,7 +345,9 @@
     "example": "今日は仕事がありません。",
     "exampleReading": "きょうはしごとがありません。",
     "exampleZh": "我今天没有工作。",
-    "category": "职业"
+    "category": "职业",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BB%95%E4%BA%8B%E3%80%90%E3%81%97%E3%81%94%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "densha",
@@ -309,7 +359,9 @@
     "example": "電車で会社へ行きます。",
     "exampleReading": "でんしゃでかいしゃへいきます。",
     "exampleZh": "我坐电车去公司。",
-    "category": "交通"
+    "category": "交通",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%BB%E8%BB%8A%E3%80%90%E3%81%A7%E3%82%93%E3%81%97%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "eki",
@@ -321,7 +373,9 @@
     "example": "駅で友達を待ちます。",
     "exampleReading": "えきでともだちをまちます。",
     "exampleZh": "我在车站等朋友。",
-    "category": "交通"
+    "category": "交通",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A7%85%E3%80%90%E3%81%88%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "tenki",
@@ -333,7 +387,9 @@
     "example": "今日は天気がいいです。",
     "exampleReading": "きょうはてんきがいいです。",
     "exampleZh": "今天天气很好。",
-    "category": "天气"
+    "category": "天气",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A4%A9%E6%B0%97%E3%80%90%E3%81%A6%E3%82%93%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "nihongo",
@@ -345,7 +401,9 @@
     "example": "日本語を勉強しています。",
     "exampleReading": "にほんごをべんきょうしています。",
     "exampleZh": "我正在学习日语。",
-    "category": "学习"
+    "category": "学习",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%80%90%E3%81%AB%E3%81%BB%E3%82%93%E3%81%94%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "benkyou",
@@ -357,7 +415,9 @@
     "example": "毎日、日本語を勉強します。",
     "exampleReading": "まいにち、にほんごをべんきょうします。",
     "exampleZh": "我每天学习日语。",
-    "category": "学习"
+    "category": "学习",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8B%89%E5%BC%B7%E3%80%90%E3%81%B9%E3%82%93%E3%81%8D%E3%82%87%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "ryokou",
@@ -369,7 +429,9 @@
     "example": "来年、日本を旅行したいです。",
     "exampleReading": "らいねん、にほんをりょこうしたいです。",
     "exampleZh": "我明年想去日本旅行。",
-    "category": "旅行"
+    "category": "旅行",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%97%85%E8%A1%8C%E3%80%90%E3%82%8A%E3%82%87%E3%81%93%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "okane",
@@ -381,7 +443,9 @@
     "example": "旅行のためにお金を貯めています。",
     "exampleReading": "りょこうのためにおかねをためています。",
     "exampleZh": "我正在为了旅行存钱。",
-    "category": "生活"
+    "category": "生活",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E9%87%91%E3%80%90%E3%81%8A%E3%81%8B%E3%81%AD%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "mise",
@@ -393,7 +457,9 @@
     "example": "あの店はとても有名です。",
     "exampleReading": "あのみせはとてもゆうめいです。",
     "exampleZh": "那家店非常有名。",
-    "category": "地点"
+    "category": "地点",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BA%97%E3%80%90%E3%81%BF%E3%81%9B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "shokuji",
@@ -405,7 +471,9 @@
     "example": "家族と一緒に食事をします。",
     "exampleReading": "かぞくといっしょにしょくじをします。",
     "exampleZh": "我和家人一起吃饭。",
-    "category": "饮食"
+    "category": "饮食",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A3%9F%E4%BA%8B%E3%80%90%E3%81%97%E3%82%87%E3%81%8F%E3%81%98%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "izakaya",
@@ -417,7 +485,9 @@
     "example": "友達と居酒屋で食事をしました。",
     "exampleReading": "ともだちといざかやでしょくじをしました。",
     "exampleZh": "我和朋友在居酒屋吃了饭。",
-    "category": "饮食"
+    "category": "饮食",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B1%85%E9%85%92%E5%B1%8B%E3%80%90%E3%81%84%E3%81%96%E3%81%8B%E3%82%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "shizuka",
@@ -429,7 +499,9 @@
     "example": "この町は静かです。",
     "exampleReading": "このまちはしずかです。",
     "exampleZh": "这个城镇很安静。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9D%99%E3%81%8B%E3%80%90%E3%81%97%E3%81%9A%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "omoshiroi",
@@ -441,7 +513,9 @@
     "example": "この映画はとても面白いです。",
     "exampleReading": "このえいがはとてもおもしろいです。",
     "exampleZh": "这部电影非常有趣。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9D%A2%E7%99%BD%E3%81%84%E3%80%90%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "benri",
@@ -453,7 +527,9 @@
     "example": "このアプリは便利です。",
     "exampleReading": "このアプリはべんりです。",
     "exampleZh": "这个应用程序很方便。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BE%BF%E5%88%A9%E3%80%90%E3%81%B9%E3%82%93%E3%82%8A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "anzen",
@@ -465,7 +541,9 @@
     "example": "この町は夜も安全です。",
     "exampleReading": "このまちはよるもあんぜんです。",
     "exampleZh": "这个城镇晚上也很安全。",
-    "category": "形容词"
+    "category": "形容词",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AE%89%E5%85%A8%E3%80%90%E3%81%82%E3%82%93%E3%81%9C%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "bunka",
@@ -477,7 +555,9 @@
     "example": "日本の文化に興味があります。",
     "exampleReading": "にほんのぶんかにきょうみがあります。",
     "exampleZh": "我对日本文化感兴趣。",
-    "category": "文化"
+    "category": "文化",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%96%87%E5%8C%96%E3%80%90%E3%81%B6%E3%82%93%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-001",
@@ -501,7 +581,9 @@
     "category": "人物",
     "example": "あの人は私の先生です。",
     "exampleReading": "あのひとはわたしのせんせいです。",
-    "exampleZh": "那个人是我的老师。"
+    "exampleZh": "那个人是我的老师。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%BA%E3%80%90%E3%81%B2%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-003",
@@ -513,7 +595,9 @@
     "category": "人物",
     "example": "あの男の人は田中さんです。",
     "exampleReading": "あのおとこのひとはたなかさんです。",
-    "exampleZh": "那位男士是田中先生。"
+    "exampleZh": "那位男士是田中先生。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%94%B7%E3%80%90%E3%81%8A%E3%81%A8%E3%81%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-004",
@@ -525,7 +609,9 @@
     "category": "人物",
     "example": "あの女の人は医者です。",
     "exampleReading": "あのおんなのひとはいしゃです。",
-    "exampleZh": "那位女士是医生。"
+    "exampleZh": "那位女士是医生。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A5%B3%E3%80%90%E3%81%8A%E3%82%93%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-005",
@@ -537,7 +623,9 @@
     "category": "人物",
     "example": "男の子が公園で遊んでいます。",
     "exampleReading": "おとこのこがこうえんであそんでいます。",
-    "exampleZh": "男孩正在公园里玩。"
+    "exampleZh": "男孩正在公园里玩。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%94%B7%E3%81%AE%E5%AD%90%E3%80%90%E3%81%8A%E3%81%A8%E3%81%93%E3%81%AE%E3%81%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-006",
@@ -549,7 +637,9 @@
     "category": "人物",
     "example": "女の子は本を読んでいます。",
     "exampleReading": "おんなのこはほんをよんでいます。",
-    "exampleZh": "女孩正在读书。"
+    "exampleZh": "女孩正在读书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A5%B3%E3%81%AE%E5%AD%90%E3%80%90%E3%81%8A%E3%82%93%E3%81%AA%E3%81%AE%E3%81%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-007",
@@ -561,7 +651,9 @@
     "category": "人物",
     "example": "子供は毎日よく遊びます。",
     "exampleReading": "こどもはまいにちよくあそびます。",
-    "exampleZh": "孩子每天都玩得很开心。"
+    "exampleZh": "孩子每天都玩得很开心。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AD%90%E4%BE%9B%E3%80%90%E3%81%93%E3%81%A9%E3%82%82%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-008",
@@ -573,7 +665,9 @@
     "category": "家庭",
     "example": "お父さんは会社へ行きました。",
     "exampleReading": "おとうさんはかいしゃへいきました。",
-    "exampleZh": "爸爸去公司了。"
+    "exampleZh": "爸爸去公司了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E7%88%B6%E3%81%95%E3%82%93%E3%80%90%E3%81%8A%E3%81%A8%E3%81%86%E3%81%95%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-009",
@@ -585,7 +679,9 @@
     "category": "家庭",
     "example": "お母さんは台所で料理をしています。",
     "exampleReading": "おかあさんはだいどころでりょうりをしています。",
-    "exampleZh": "妈妈正在厨房做饭。"
+    "exampleZh": "妈妈正在厨房做饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E6%AF%8D%E3%81%95%E3%82%93%E3%80%90%E3%81%8A%E3%81%8B%E3%81%82%E3%81%95%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-010",
@@ -597,7 +693,9 @@
     "category": "家庭",
     "example": "お兄さんは大学生です。",
     "exampleReading": "おにいさんはだいがくせいです。",
-    "exampleZh": "哥哥是大学生。"
+    "exampleZh": "哥哥是大学生。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E5%85%84%E3%81%95%E3%82%93%E3%80%90%E3%81%8A%E3%81%AB%E3%81%84%E3%81%95%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-011",
@@ -609,7 +707,9 @@
     "category": "家庭",
     "example": "お姉さんは毎日日本語を勉強します。",
     "exampleReading": "おねえさんはまいにちにほんごをべんきょうします。",
-    "exampleZh": "姐姐每天学习日语。"
+    "exampleZh": "姐姐每天学习日语。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E5%A7%89%E3%81%95%E3%82%93%E3%80%90%E3%81%8A%E3%81%AD%E3%81%88%E3%81%95%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-012",
@@ -621,7 +721,9 @@
     "category": "家庭",
     "example": "弟はサッカーが好きです。",
     "exampleReading": "おとうとはさっかーがすきです。",
-    "exampleZh": "弟弟喜欢足球。"
+    "exampleZh": "弟弟喜欢足球。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BC%9F%E3%80%90%E3%81%8A%E3%81%A8%E3%81%86%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-013",
@@ -633,7 +735,9 @@
     "category": "家庭",
     "example": "妹は学校で勉強しています。",
     "exampleReading": "いもうとはがっこうでべんきょうしています。",
-    "exampleZh": "妹妹正在学校学习。"
+    "exampleZh": "妹妹正在学校学习。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A6%B9%E3%80%90%E3%81%84%E3%82%82%E3%81%86%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-014",
@@ -669,7 +773,9 @@
     "category": "职业",
     "example": "父は会社員です。",
     "exampleReading": "ちちはかいしゃいんです。",
-    "exampleZh": "父亲是公司职员。"
+    "exampleZh": "父亲是公司职员。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BC%9A%E7%A4%BE%E5%93%A1%E3%80%90%E3%81%8B%E3%81%84%E3%81%97%E3%82%83%E3%81%84%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-017",
@@ -681,7 +787,9 @@
     "category": "职业",
     "example": "あの人は病院で働く医者です。",
     "exampleReading": "あのひとはびょういんではたらくいしゃです。",
-    "exampleZh": "那个人是在医院工作的医生。"
+    "exampleZh": "那个人是在医院工作的医生。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8C%BB%E8%80%85%E3%80%90%E3%81%84%E3%81%97%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-018",
@@ -693,7 +801,9 @@
     "category": "职业",
     "example": "店員さんにメニューを見せてもらいました。",
     "exampleReading": "てんいんさんにめにゅーをみせてもらいました。",
-    "exampleZh": "店员给我看了菜单。"
+    "exampleZh": "店员给我看了菜单。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BA%97%E5%93%A1%E3%80%90%E3%81%A6%E3%82%93%E3%81%84%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-019",
@@ -705,7 +815,9 @@
     "category": "职业",
     "example": "会社の社員は朝九時に来ます。",
     "exampleReading": "かいしゃのしゃいんはあさくじにきます。",
-    "exampleZh": "公司的员工早上九点来。"
+    "exampleZh": "公司的员工早上九点来。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%A4%BE%E5%93%A1%E3%80%90%E3%81%97%E3%82%83%E3%81%84%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-020",
@@ -729,7 +841,9 @@
     "category": "疑问",
     "example": "あの人は誰ですか。",
     "exampleReading": "あのひとはだれですか。",
-    "exampleZh": "那个人是谁？"
+    "exampleZh": "那个人是谁？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%AA%B0%E3%80%90%E3%81%A0%E3%82%8C%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-022",
@@ -753,7 +867,9 @@
     "category": "疑问",
     "example": "これは何ですか。",
     "exampleReading": "これはなんですか。",
-    "exampleZh": "这是什么？"
+    "exampleZh": "这是什么？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BD%95%E3%80%90%E3%81%AA%E3%81%AB%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-024",
@@ -813,7 +929,9 @@
     "category": "人物",
     "example": "彼は私の友達です。",
     "exampleReading": "かれはわたしのともだちです。",
-    "exampleZh": "他是我的朋友。"
+    "exampleZh": "他是我的朋友。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BD%BC%E3%80%90%E3%81%8B%E3%82%8C%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-029",
@@ -825,7 +943,9 @@
     "category": "人物",
     "example": "彼女は日本語の先生です。",
     "exampleReading": "かのじょはにほんごのせんせいです。",
-    "exampleZh": "她是日语老师。"
+    "exampleZh": "她是日语老师。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BD%BC%E5%A5%B3%E3%80%90%E3%81%8B%E3%81%AE%E3%81%98%E3%82%87%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-030",
@@ -837,7 +957,9 @@
     "category": "人物",
     "example": "僕は毎日日本語を勉強しています。",
     "exampleReading": "ぼくはまいにちにほんごをべんきょうしています。",
-    "exampleZh": "我每天都在学习日语。"
+    "exampleZh": "我每天都在学习日语。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%83%95%E3%80%90%E3%81%BC%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-031",
@@ -861,7 +983,9 @@
     "category": "数字",
     "example": "数字の一を書いてください。",
     "exampleReading": "すうじのいちをかいてください。",
-    "exampleZh": "请写数字一。"
+    "exampleZh": "请写数字一。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%80%E3%80%90%E3%81%84%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-033",
@@ -873,7 +997,9 @@
     "category": "数字",
     "example": "りんごを二つください。",
     "exampleReading": "りんごをふたつください。",
-    "exampleZh": "请给我两个苹果。"
+    "exampleZh": "请给我两个苹果。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%8C%E3%80%90%E3%81%AB%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-034",
@@ -885,7 +1011,9 @@
     "category": "数字",
     "example": "子供が三人います。",
     "exampleReading": "こどもがさんにんいます。",
-    "exampleZh": "有三个孩子。"
+    "exampleZh": "有三个孩子。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%89%E3%80%90%E3%81%95%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-035",
@@ -897,7 +1025,9 @@
     "category": "数字",
     "example": "駅まで四分ぐらいです。",
     "exampleReading": "えきまでよんぷんぐらいです。",
-    "exampleZh": "到车站大约四分钟。"
+    "exampleZh": "到车站大约四分钟。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%9B%E3%80%90%E3%82%88%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-036",
@@ -909,7 +1039,9 @@
     "category": "数字",
     "example": "五時に家を出ます。",
     "exampleReading": "ごじにいえをでます。",
-    "exampleZh": "我五点出门。"
+    "exampleZh": "我五点出门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%94%E3%80%90%E3%81%94%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-037",
@@ -921,7 +1053,9 @@
     "category": "数字",
     "example": "りんごを六つ買いました。",
     "exampleReading": "りんごをむっつかいました。",
-    "exampleZh": "我买了六个苹果。"
+    "exampleZh": "我买了六个苹果。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AD%E3%80%90%E3%82%8D%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-038",
@@ -933,7 +1067,9 @@
     "category": "数字",
     "example": "毎朝、七時に起きます。",
     "exampleReading": "まいあさ、しちじにおきます。",
-    "exampleZh": "我每天早上七点起床。"
+    "exampleZh": "我每天早上七点起床。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%83%E3%80%90%E3%81%AA%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-039",
@@ -945,7 +1081,9 @@
     "category": "数字",
     "example": "この店は八時に閉まります。",
     "exampleReading": "このみせははちじにしまります。",
-    "exampleZh": "这家店八点关门。"
+    "exampleZh": "这家店八点关门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AB%E3%80%90%E3%81%AF%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-040",
@@ -957,7 +1095,9 @@
     "category": "数字",
     "example": "今日は九時から仕事です。",
     "exampleReading": "きょうはくじからしごとです。",
-    "exampleZh": "我今天九点开始工作。"
+    "exampleZh": "我今天九点开始工作。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B9%9D%E3%80%90%E3%81%8D%E3%82%85%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-041",
@@ -969,7 +1109,9 @@
     "category": "数字",
     "example": "十人で旅行に行きます。",
     "exampleReading": "じゅうにんでりょこうにいきます。",
-    "exampleZh": "我们十个人一起去旅行。"
+    "exampleZh": "我们十个人一起去旅行。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8D%81%E3%80%90%E3%81%98%E3%82%85%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-042",
@@ -981,7 +1123,9 @@
     "category": "数字",
     "example": "この本は百円です。",
     "exampleReading": "このほんはひゃくえんです。",
-    "exampleZh": "这本书一百日元。"
+    "exampleZh": "这本书一百日元。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%99%BE%E3%80%90%E3%81%B2%E3%82%83%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-043",
@@ -993,7 +1137,9 @@
     "category": "数字",
     "example": "駅まで千メートルあります。",
     "exampleReading": "えきまでせんめーとるあります。",
-    "exampleZh": "到车站有一千米。"
+    "exampleZh": "到车站有一千米。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8D%83%E3%80%90%E3%81%9B%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-044",
@@ -1005,7 +1151,9 @@
     "category": "数字",
     "example": "この町の人口は一万人です。",
     "exampleReading": "このまちのじんこうはいちまんにんです。",
-    "exampleZh": "这个城镇有一万人口。"
+    "exampleZh": "这个城镇有一万人口。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%87%E3%80%90%E3%81%BE%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-045",
@@ -1017,7 +1165,9 @@
     "category": "数字",
     "example": "コーヒーを一つお願いします。",
     "exampleReading": "こーひーをひとつおねがいします。",
-    "exampleZh": "请给我一杯咖啡。"
+    "exampleZh": "请给我一杯咖啡。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%80%E3%81%A4%E3%80%90%E3%81%B2%E3%81%A8%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-046",
@@ -1029,7 +1179,9 @@
     "category": "数字",
     "example": "卵を二つ買いました。",
     "exampleReading": "たまごをふたつかいました。",
-    "exampleZh": "我买了两个鸡蛋。"
+    "exampleZh": "我买了两个鸡蛋。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%8C%E3%81%A4%E3%80%90%E3%81%B5%E3%81%9F%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-047",
@@ -1041,7 +1193,9 @@
     "category": "数字",
     "example": "みかんを三つください。",
     "exampleReading": "みかんをみっつください。",
-    "exampleZh": "请给我三个橘子。"
+    "exampleZh": "请给我三个橘子。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%89%E3%81%A4%E3%80%90%E3%81%BF%E3%81%A3%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-048",
@@ -1053,7 +1207,9 @@
     "category": "数字",
     "example": "箱の中にりんごが四つあります。",
     "exampleReading": "はこのなかにりんごがよっつあります。",
-    "exampleZh": "箱子里有四个苹果。"
+    "exampleZh": "箱子里有四个苹果。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%9B%E3%81%A4%E3%80%90%E3%82%88%E3%81%A3%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-049",
@@ -1065,7 +1221,9 @@
     "category": "数字",
     "example": "机の上に本が五つあります。",
     "exampleReading": "つくえのうえにほんがいつつあります。",
-    "exampleZh": "桌子上有五本书。"
+    "exampleZh": "桌子上有五本书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%94%E3%81%A4%E3%80%90%E3%81%84%E3%81%A4%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-050",
@@ -1077,7 +1235,9 @@
     "category": "数字",
     "example": "今日は一人で昼ご飯を食べます。",
     "exampleReading": "きょうはひとりでひるごはんをたべます。",
-    "exampleZh": "今天我一个人吃午饭。"
+    "exampleZh": "今天我一个人吃午饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%80%E4%BA%BA%E3%80%90%E3%81%B2%E3%81%A8%E3%82%8A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-051",
@@ -1101,7 +1261,9 @@
     "category": "时间",
     "example": "二日は友達と映画を見ます。",
     "exampleReading": "ふつかはともだちとえいがをみます。",
-    "exampleZh": "二号我和朋友看电影。"
+    "exampleZh": "二号我和朋友看电影。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%8C%E6%97%A5%E3%80%90%E3%81%B5%E3%81%A4%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-053",
@@ -1113,7 +1275,9 @@
     "category": "时间",
     "example": "三日に東京へ行きます。",
     "exampleReading": "みっかにとうきょうへいきます。",
-    "exampleZh": "三号我去东京。"
+    "exampleZh": "三号我去东京。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%89%E6%97%A5%E3%80%90%E3%81%BF%E3%81%A3%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-054",
@@ -1125,7 +1289,9 @@
     "category": "时间",
     "example": "四日は会社が休みです。",
     "exampleReading": "よっかはかいしゃがやすみです。",
-    "exampleZh": "四号公司休息。"
+    "exampleZh": "四号公司休息。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%9B%E6%97%A5%E3%80%90%E3%82%88%E3%81%A3%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-055",
@@ -1137,7 +1303,9 @@
     "category": "时间",
     "example": "五日に荷物が届きます。",
     "exampleReading": "いつかににもつがとどきます。",
-    "exampleZh": "五号包裹会送到。"
+    "exampleZh": "五号包裹会送到。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%94%E6%97%A5%E3%80%90%E3%81%84%E3%81%A4%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-056",
@@ -1149,7 +1317,9 @@
     "category": "时间",
     "example": "六日は家族と食事をします。",
     "exampleReading": "むいかはかぞくとしょくじをします。",
-    "exampleZh": "六号我和家人吃饭。"
+    "exampleZh": "六号我和家人吃饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AD%E6%97%A5%E3%80%90%E3%82%80%E3%81%84%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-057",
@@ -1161,7 +1331,9 @@
     "category": "时间",
     "example": "七日までに宿題を出してください。",
     "exampleReading": "なのかまでにしゅくだいをだしてください。",
-    "exampleZh": "请在七号之前交作业。"
+    "exampleZh": "请在七号之前交作业。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%83%E6%97%A5%E3%80%90%E3%81%AA%E3%81%AE%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-058",
@@ -1173,7 +1345,9 @@
     "category": "时间",
     "example": "八日に新しい仕事が始まります。",
     "exampleReading": "ようかにあたらしいしごとがはじまります。",
-    "exampleZh": "八号开始新工作。"
+    "exampleZh": "八号开始新工作。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AB%E6%97%A5%E3%80%90%E3%82%88%E3%81%86%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-059",
@@ -1185,7 +1359,9 @@
     "category": "时间",
     "example": "九日は病院へ行きます。",
     "exampleReading": "ここのかはびょういんへいきます。",
-    "exampleZh": "九号我去医院。"
+    "exampleZh": "九号我去医院。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B9%9D%E6%97%A5%E3%80%90%E3%81%93%E3%81%93%E3%81%AE%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-060",
@@ -1197,7 +1373,9 @@
     "category": "时间",
     "example": "十日に友達が日本へ来ます。",
     "exampleReading": "とおかにともだちがにほんへきます。",
-    "exampleZh": "十号朋友来日本。"
+    "exampleZh": "十号朋友来日本。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8D%81%E6%97%A5%E3%80%90%E3%81%A8%E3%81%8A%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-061",
@@ -1221,7 +1399,9 @@
     "category": "时间",
     "example": "二十日に家賃を払います。",
     "exampleReading": "はつかにやちんをはらいます。",
-    "exampleZh": "二十号交房租。"
+    "exampleZh": "二十号交房租。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%8C%E5%8D%81%E6%97%A5%E3%80%90%E3%81%AF%E3%81%A4%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-063",
@@ -1233,7 +1413,9 @@
     "category": "时间",
     "example": "一月はとても寒いです。",
     "exampleReading": "いちがつはとてもさむいです。",
-    "exampleZh": "一月非常冷。"
+    "exampleZh": "一月非常冷。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B8%80%E6%9C%88%E3%80%90%E3%81%84%E3%81%A1%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-064",
@@ -1245,7 +1427,9 @@
     "category": "时间",
     "example": "二月に雪が降りました。",
     "exampleReading": "にがつにゆきがふりました。",
-    "exampleZh": "二月下雪了。"
+    "exampleZh": "二月下雪了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%8C%E6%9C%88%E3%80%90%E3%81%AB%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-065",
@@ -1269,7 +1453,9 @@
     "category": "时间",
     "example": "日本では四月に新学期が始まります。",
     "exampleReading": "にほんではしがつにしんがっきがはじまります。",
-    "exampleZh": "在日本，新学期从四月开始。"
+    "exampleZh": "在日本，新学期从四月开始。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%9B%E6%9C%88%E3%80%90%E3%81%97%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-067",
@@ -1281,7 +1467,9 @@
     "category": "时间",
     "example": "五月は気持ちのいい季節です。",
     "exampleReading": "ごがつはきもちのいいきせつです。",
-    "exampleZh": "五月是令人舒适的季节。"
+    "exampleZh": "五月是令人舒适的季节。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BA%94%E6%9C%88%E3%80%90%E3%81%94%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-068",
@@ -1293,7 +1481,9 @@
     "category": "时间",
     "example": "六月は雨の日が多いです。",
     "exampleReading": "ろくがつはあめのひがおおいです。",
-    "exampleZh": "六月雨天很多。"
+    "exampleZh": "六月雨天很多。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AD%E6%9C%88%E3%80%90%E3%82%8D%E3%81%8F%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-069",
@@ -1341,7 +1531,9 @@
     "category": "时间",
     "example": "十月に旅行する予定です。",
     "exampleReading": "じゅうがつにりょこうするよていです。",
-    "exampleZh": "我计划十月去旅行。"
+    "exampleZh": "我计划十月去旅行。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8D%81%E6%9C%88%E3%80%90%E3%81%98%E3%82%85%E3%81%86%E3%81%8C%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-073",
@@ -1377,7 +1569,9 @@
     "category": "时间",
     "example": "月曜日は朝から会議があります。",
     "exampleReading": "げつようびはあさからかいぎがあります。",
-    "exampleZh": "星期一从早上开始有会议。"
+    "exampleZh": "星期一从早上开始有会议。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%88%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%92%E3%81%A4%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-076",
@@ -1389,7 +1583,9 @@
     "category": "时间",
     "example": "火曜日に日本語の授業があります。",
     "exampleReading": "かようびににほんごのじゅぎょうがあります。",
-    "exampleZh": "星期二有日语课。"
+    "exampleZh": "星期二有日语课。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%81%AB%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%8B%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-077",
@@ -1401,7 +1597,9 @@
     "category": "时间",
     "example": "水曜日は早く帰ります。",
     "exampleReading": "すいようびははやくかえります。",
-    "exampleZh": "星期三我早点回家。"
+    "exampleZh": "星期三我早点回家。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%99%E3%81%84%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-078",
@@ -1413,7 +1611,9 @@
     "category": "时间",
     "example": "木曜日に友達と昼ご飯を食べます。",
     "exampleReading": "もくようびにともだちとひるごはんをたべます。",
-    "exampleZh": "星期四和朋友吃午饭。"
+    "exampleZh": "星期四和朋友吃午饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%A8%E6%9B%9C%E6%97%A5%E3%80%90%E3%82%82%E3%81%8F%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-079",
@@ -1425,7 +1625,9 @@
     "category": "时间",
     "example": "金曜日の夜は映画を見ます。",
     "exampleReading": "きんようびのよるはえいがをみます。",
-    "exampleZh": "星期五晚上看电影。"
+    "exampleZh": "星期五晚上看电影。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%87%91%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%8D%E3%82%93%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-080",
@@ -1437,7 +1639,9 @@
     "category": "时间",
     "example": "土曜日は部屋を掃除します。",
     "exampleReading": "どようびはへやをそうじします。",
-    "exampleZh": "星期六打扫房间。"
+    "exampleZh": "星期六打扫房间。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%A9%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-081",
@@ -1449,7 +1653,9 @@
     "category": "时间",
     "example": "日曜日は家族と出かけます。",
     "exampleReading": "にちようびはかぞくとでかけます。",
-    "exampleZh": "星期日和家人出门。"
+    "exampleZh": "星期日和家人出门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%97%A5%E6%9B%9C%E6%97%A5%E3%80%90%E3%81%AB%E3%81%A1%E3%82%88%E3%81%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-082",
@@ -1461,7 +1667,9 @@
     "category": "时间",
     "example": "朝はコーヒーを飲みます。",
     "exampleReading": "あさはこーひーをのみます。",
-    "exampleZh": "早上喝咖啡。"
+    "exampleZh": "早上喝咖啡。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%9D%E3%80%90%E3%81%82%E3%81%95%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-083",
@@ -1473,7 +1681,9 @@
     "category": "时间",
     "example": "昼は会社の近くで食べます。",
     "exampleReading": "ひるはかいしゃのちかくでたべます。",
-    "exampleZh": "中午在公司附近吃饭。"
+    "exampleZh": "中午在公司附近吃饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%BC%E3%80%90%E3%81%B2%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-084",
@@ -1485,7 +1695,9 @@
     "category": "时间",
     "example": "夜は家で日本語を勉強します。",
     "exampleReading": "よるはいえでにほんごをべんきょうします。",
-    "exampleZh": "晚上在家学习日语。"
+    "exampleZh": "晚上在家学习日语。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A4%9C%E3%80%90%E3%82%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-085",
@@ -1509,7 +1721,9 @@
     "category": "时间",
     "example": "毎朝、顔を洗ってから朝ご飯を食べます。",
     "exampleReading": "まいあさ、かおをあらってからあさごはんをたべます。",
-    "exampleZh": "每天早上洗脸后吃早饭。"
+    "exampleZh": "每天早上洗脸后吃早饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AF%8E%E6%9C%9D%E3%80%90%E3%81%BE%E3%81%84%E3%81%82%E3%81%95%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-087",
@@ -1521,7 +1735,9 @@
     "category": "时间",
     "example": "毎晩、寝る前に本を読みます。",
     "exampleReading": "まいばん、ねるまえにほんをよみます。",
-    "exampleZh": "每天晚上睡前读书。"
+    "exampleZh": "每天晚上睡前读书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AF%8E%E6%99%A9%E3%80%90%E3%81%BE%E3%81%84%E3%81%B0%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-088",
@@ -1533,7 +1749,9 @@
     "category": "时间",
     "example": "毎日、日本語を少しずつ勉強しています。",
     "exampleReading": "まいにち、にほんごをすこしずつべんきょうしています。",
-    "exampleZh": "我每天一点一点地学习日语。"
+    "exampleZh": "我每天一点一点地学习日语。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AF%8E%E6%97%A5%E3%80%90%E3%81%BE%E3%81%84%E3%81%AB%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-089",
@@ -1545,7 +1763,9 @@
     "category": "时间",
     "example": "今、駅で友達を待っています。",
     "exampleReading": "いま、えきでともだちをまっています。",
-    "exampleZh": "现在我正在车站等朋友。"
+    "exampleZh": "现在我正在车站等朋友。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BB%8A%E3%80%90%E3%81%84%E3%81%BE%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-090",
@@ -1557,7 +1777,9 @@
     "category": "时间",
     "example": "今年、日本語能力試験を受けます。",
     "exampleReading": "ことし、にほんごのうりょくしけんをうけます。",
-    "exampleZh": "今年我要参加日语能力考试。"
+    "exampleZh": "今年我要参加日语能力考试。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BB%8A%E5%B9%B4%E3%80%90%E3%81%93%E3%81%A8%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-091",
@@ -1569,7 +1791,9 @@
     "category": "地点",
     "example": "私の家は駅の近くにあります。",
     "exampleReading": "わたしのいえはえきのちかくにあります。",
-    "exampleZh": "我家在车站附近。"
+    "exampleZh": "我家在车站附近。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AE%B6%E3%80%90%E3%81%84%E3%81%88%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-092",
@@ -1593,7 +1817,9 @@
     "category": "地点",
     "example": "部屋をきれいに掃除しました。",
     "exampleReading": "へやをきれいにそうじしました。",
-    "exampleZh": "我把房间打扫干净了。"
+    "exampleZh": "我把房间打扫干净了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%83%A8%E5%B1%8B%E3%80%90%E3%81%B8%E3%82%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-094",
@@ -1605,7 +1831,9 @@
     "category": "地点",
     "example": "玄関で靴を脱いでください。",
     "exampleReading": "げんかんでくつをぬいでください。",
-    "exampleZh": "请在玄关脱鞋。"
+    "exampleZh": "请在玄关脱鞋。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%8E%84%E9%96%A2%E3%80%90%E3%81%92%E3%82%93%E3%81%8B%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-095",
@@ -1617,7 +1845,9 @@
     "category": "地点",
     "example": "庭にきれいな花が咲いています。",
     "exampleReading": "にわにきれいなはながさいています。",
-    "exampleZh": "院子里开着漂亮的花。"
+    "exampleZh": "院子里开着漂亮的花。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BA%AD%E3%80%90%E3%81%AB%E3%82%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-096",
@@ -1629,7 +1859,9 @@
     "category": "地点",
     "example": "母は台所で晩ご飯を作っています。",
     "exampleReading": "はははだいどころでばんごはんをつくっています。",
-    "exampleZh": "妈妈正在厨房做晚饭。"
+    "exampleZh": "妈妈正在厨房做晚饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8F%B0%E6%89%80%E3%80%90%E3%81%A0%E3%81%84%E3%81%A9%E3%81%93%E3%82%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-097",
@@ -1653,7 +1885,9 @@
     "category": "地点",
     "example": "お風呂に入ってから寝ます。",
     "exampleReading": "おふろにはいってからねます。",
-    "exampleZh": "我洗完澡再睡觉。"
+    "exampleZh": "我洗完澡再睡觉。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E9%A2%A8%E5%91%82%E3%80%90%E3%81%8A%E3%81%B5%E3%82%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-099",
@@ -1665,7 +1899,9 @@
     "category": "地点",
     "example": "父は東京の会社で働いています。",
     "exampleReading": "ちちはとうきょうのかいしゃではたらいています。",
-    "exampleZh": "父亲在东京的公司工作。"
+    "exampleZh": "父亲在东京的公司工作。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BC%9A%E7%A4%BE%E3%80%90%E3%81%8B%E3%81%84%E3%81%97%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-100",
@@ -1677,7 +1913,9 @@
     "category": "地点",
     "example": "銀行でお金を下ろしました。",
     "exampleReading": "ぎんこうでおかねをおろしました。",
-    "exampleZh": "我在银行取了钱。"
+    "exampleZh": "我在银行取了钱。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%8A%80%E8%A1%8C%E3%80%90%E3%81%8E%E3%82%93%E3%81%93%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-101",
@@ -1689,7 +1927,9 @@
     "category": "地点",
     "example": "郵便局から荷物を送りました。",
     "exampleReading": "ゆうびんきょくからにもつをおくりました。",
-    "exampleZh": "我从邮局寄出了包裹。"
+    "exampleZh": "我从邮局寄出了包裹。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%83%B5%E4%BE%BF%E5%B1%80%E3%80%90%E3%82%86%E3%81%86%E3%81%B3%E3%82%93%E3%81%8D%E3%82%87%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-102",
@@ -1701,7 +1941,9 @@
     "category": "地点",
     "example": "風邪をひいたので、病院へ行きます。",
     "exampleReading": "かぜをひいたので、びょういんへいきます。",
-    "exampleZh": "因为感冒了，所以去医院。"
+    "exampleZh": "因为感冒了，所以去医院。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%97%85%E9%99%A2%E3%80%90%E3%81%B3%E3%82%87%E3%81%86%E3%81%84%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-103",
@@ -1713,7 +1955,9 @@
     "category": "地点",
     "example": "図書館で日本語の本を借りました。",
     "exampleReading": "としょかんでにほんごのほんをかりました。",
-    "exampleZh": "我在图书馆借了日语书。"
+    "exampleZh": "我在图书馆借了日语书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%80%90%E3%81%A8%E3%81%97%E3%82%87%E3%81%8B%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-104",
@@ -1725,7 +1969,9 @@
     "category": "地点",
     "example": "天気がいいので、公園を散歩しましょう。",
     "exampleReading": "てんきがいいので、こうえんをさんぽしましょう。",
-    "exampleZh": "天气很好，我们去公园散步吧。"
+    "exampleZh": "天气很好，我们去公园散步吧。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%AC%E5%9C%92%E3%80%90%E3%81%93%E3%81%86%E3%81%88%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-105",
@@ -1773,7 +2019,9 @@
     "category": "地点",
     "example": "喫茶店でコーヒーを飲みながら話しました。",
     "exampleReading": "きっさてんでこーひーをのみながらはなしました。",
-    "exampleZh": "我们在咖啡馆一边喝咖啡一边聊天。"
+    "exampleZh": "我们在咖啡馆一边喝咖啡一边聊天。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%96%AB%E8%8C%B6%E5%BA%97%E3%80%90%E3%81%8D%E3%81%A3%E3%81%95%E3%81%A6%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-109",
@@ -1797,7 +2045,9 @@
     "category": "地点",
     "example": "兄は東京の大学で勉強しています。",
     "exampleReading": "あにはとうきょうのだいがくでべんきょうしています。",
-    "exampleZh": "哥哥在东京的大学学习。"
+    "exampleZh": "哥哥在东京的大学学习。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A4%A7%E5%AD%A6%E3%80%90%E3%81%A0%E3%81%84%E3%81%8C%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-111",
@@ -1809,7 +2059,9 @@
     "category": "地点",
     "example": "教室に入る前に、ドアをノックしてください。",
     "exampleReading": "きょうしつにはいるまえに、どあをのっくしてください。",
-    "exampleZh": "进入教室前请敲门。"
+    "exampleZh": "进入教室前请敲门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%95%99%E5%AE%A4%E3%80%90%E3%81%8D%E3%82%87%E3%81%86%E3%81%97%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-112",
@@ -1821,7 +2073,9 @@
     "category": "地点",
     "example": "あなたの国では何語を話しますか。",
     "exampleReading": "あなたのくにではなにごをはなしますか。",
-    "exampleZh": "你的国家说什么语言？"
+    "exampleZh": "你的国家说什么语言？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9B%BD%E3%80%90%E3%81%8F%E3%81%AB%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-113",
@@ -1833,7 +2087,9 @@
     "category": "地点",
     "example": "この町は静かで住みやすいです。",
     "exampleReading": "このまちはしずかですみやすいです。",
-    "exampleZh": "这个城镇安静又适合居住。"
+    "exampleZh": "这个城镇安静又适合居住。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%94%BA%E3%80%90%E3%81%BE%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-114",
@@ -1845,7 +2101,9 @@
     "category": "自然",
     "example": "夏休みに海で泳ぎたいです。",
     "exampleReading": "なつやすみにうみでおよぎたいです。",
-    "exampleZh": "暑假我想在海里游泳。"
+    "exampleZh": "暑假我想在海里游泳。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B5%B7%E3%80%90%E3%81%86%E3%81%BF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-115",
@@ -1857,7 +2115,9 @@
     "category": "自然",
     "example": "週末に友達と山へ登ります。",
     "exampleReading": "しゅうまつにともだちとやまへのぼります。",
-    "exampleZh": "周末和朋友去爬山。"
+    "exampleZh": "周末和朋友去爬山。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B1%B1%E3%80%90%E3%82%84%E3%81%BE%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-116",
@@ -1869,7 +2129,9 @@
     "category": "自然",
     "example": "この川の水はとてもきれいです。",
     "exampleReading": "このかわのみずはとてもきれいです。",
-    "exampleZh": "这条河的水非常清澈。"
+    "exampleZh": "这条河的水非常清澈。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B7%9D%E3%80%90%E3%81%8B%E3%82%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-117",
@@ -1881,7 +2143,9 @@
     "category": "自然",
     "example": "今日は空が青くてきれいです。",
     "exampleReading": "きょうはそらがあおくてきれいです。",
-    "exampleZh": "今天天空湛蓝，很漂亮。"
+    "exampleZh": "今天天空湛蓝，很漂亮。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%A9%BA%E3%80%90%E3%81%9D%E3%82%89%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-118",
@@ -1893,7 +2157,9 @@
     "category": "地点",
     "example": "駅までの道を教えてください。",
     "exampleReading": "えきまでのみちをおしえてください。",
-    "exampleZh": "请告诉我去车站的路。"
+    "exampleZh": "请告诉我去车站的路。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%81%93%E3%80%90%E3%81%BF%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-119",
@@ -1905,7 +2171,9 @@
     "category": "地点",
     "example": "この橋を渡ると、駅があります。",
     "exampleReading": "このはしをわたると、えきがあります。",
-    "exampleZh": "过了这座桥就有车站。"
+    "exampleZh": "过了这座桥就有车站。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%A9%8B%E3%80%90%E3%81%AF%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-120",
@@ -1929,7 +2197,9 @@
     "category": "地点",
     "example": "出口は右側にあります。",
     "exampleReading": "でぐちはみぎがわにあります。",
-    "exampleZh": "出口在右侧。"
+    "exampleZh": "出口在右侧。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%87%BA%E5%8F%A3%E3%80%90%E3%81%A7%E3%81%90%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-122",
@@ -1941,7 +2211,9 @@
     "category": "交通",
     "example": "週末は車で買い物に行きます。",
     "exampleReading": "しゅうまつはくるまでかいものにいきます。",
-    "exampleZh": "周末我开车去购物。"
+    "exampleZh": "周末我开车去购物。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%BB%8A%E3%80%90%E3%81%8F%E3%82%8B%E3%81%BE%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-123",
@@ -1953,7 +2225,9 @@
     "category": "交通",
     "example": "駅まで自転車で行きます。",
     "exampleReading": "えきまでじてんしゃでいきます。",
-    "exampleZh": "我骑自行车去车站。"
+    "exampleZh": "我骑自行车去车站。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%87%AA%E8%BB%A2%E8%BB%8A%E3%80%90%E3%81%98%E3%81%A6%E3%82%93%E3%81%97%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-124",
@@ -1989,7 +2263,9 @@
     "category": "交通",
     "example": "明日の朝、飛行機で大阪へ行きます。",
     "exampleReading": "あしたのあさ、ひこうきでおおさかへいきます。",
-    "exampleZh": "明天早上我坐飞机去大阪。"
+    "exampleZh": "明天早上我坐飞机去大阪。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A3%9B%E8%A1%8C%E6%A9%9F%E3%80%90%E3%81%B2%E3%81%93%E3%81%86%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-127",
@@ -2001,7 +2277,9 @@
     "category": "交通",
     "example": "船に乗って島へ行きました。",
     "exampleReading": "ふねにのってしまへいきました。",
-    "exampleZh": "我坐船去了岛上。"
+    "exampleZh": "我坐船去了岛上。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%88%B9%E3%80%90%E3%81%B5%E3%81%AD%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-128",
@@ -2013,7 +2291,9 @@
     "category": "交通",
     "example": "地下鉄で新宿まで行けます。",
     "exampleReading": "ちかてつでしんじゅくまでいけます。",
-    "exampleZh": "可以坐地铁到新宿。"
+    "exampleZh": "可以坐地铁到新宿。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%9C%B0%E4%B8%8B%E9%89%84%E3%80%90%E3%81%A1%E3%81%8B%E3%81%A6%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-129",
@@ -2025,7 +2305,9 @@
     "category": "饮食",
     "example": "朝はご飯と味噌汁を食べます。",
     "exampleReading": "あさはごはんとみそしるをたべます。",
-    "exampleZh": "早上我吃米饭和味噌汤。"
+    "exampleZh": "早上我吃米饭和味噌汤。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%94%E9%A3%AF%E3%80%90%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-130",
@@ -2037,7 +2319,9 @@
     "category": "饮食",
     "example": "朝ご飯はいつも七時ごろ食べます。",
     "exampleReading": "あさごはんはいつもしちじごろたべます。",
-    "exampleZh": "我通常七点左右吃早饭。"
+    "exampleZh": "我通常七点左右吃早饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%9D%E3%81%94%E9%A3%AF%E3%80%90%E3%81%82%E3%81%95%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-131",
@@ -2049,7 +2333,9 @@
     "category": "饮食",
     "example": "昼ご飯を一緒に食べませんか。",
     "exampleReading": "ひるごはんをいっしょにたべませんか。",
-    "exampleZh": "要不要一起吃午饭？"
+    "exampleZh": "要不要一起吃午饭？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%BC%E3%81%94%E9%A3%AF%E3%80%90%E3%81%B2%E3%82%8B%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-132",
@@ -2061,7 +2347,9 @@
     "category": "饮食",
     "example": "今日は家族と晩ご飯を食べます。",
     "exampleReading": "きょうはかぞくとばんごはんをたべます。",
-    "exampleZh": "今天我和家人一起吃晚饭。"
+    "exampleZh": "今天我和家人一起吃晚饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%99%A9%E3%81%94%E9%A3%AF%E3%80%90%E3%81%B0%E3%82%93%E3%81%94%E3%81%AF%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-133",
@@ -2085,7 +2373,9 @@
     "category": "饮食",
     "example": "卵を二つ使って、朝ご飯を作りました。",
     "exampleReading": "たまごをふたつつかって、あさごはんをつくりました。",
-    "exampleZh": "我用了两个鸡蛋做早饭。"
+    "exampleZh": "我用了两个鸡蛋做早饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8D%B5%E3%80%90%E3%81%9F%E3%81%BE%E3%81%94%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-135",
@@ -2097,7 +2387,9 @@
     "category": "饮食",
     "example": "今日は肉より魚が食べたいです。",
     "exampleReading": "きょうはにくよりさかながたべたいです。",
-    "exampleZh": "今天比起肉，我更想吃鱼。"
+    "exampleZh": "今天比起肉，我更想吃鱼。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%82%89%E3%80%90%E3%81%AB%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-136",
@@ -2109,7 +2401,9 @@
     "category": "饮食",
     "example": "この店は新鮮な魚がおいしいです。",
     "exampleReading": "このみせはしんせんなさかながおいしいです。",
-    "exampleZh": "这家店的鱼很新鲜、很好吃。"
+    "exampleZh": "这家店的鱼很新鲜、很好吃。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%AD%9A%E3%80%90%E3%81%95%E3%81%8B%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-137",
@@ -2121,7 +2415,9 @@
     "category": "饮食",
     "example": "毎日、野菜をたくさん食べるようにしています。",
     "exampleReading": "まいにち、やさいをたくさんたべるようにしています。",
-    "exampleZh": "我尽量每天多吃蔬菜。"
+    "exampleZh": "我尽量每天多吃蔬菜。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%87%8E%E8%8F%9C%E3%80%90%E3%82%84%E3%81%95%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-138",
@@ -2133,7 +2429,9 @@
     "category": "饮食",
     "example": "スーパーで果物を買ってきました。",
     "exampleReading": "すーぱーでくだものをかってきました。",
-    "exampleZh": "我从超市买了水果回来。"
+    "exampleZh": "我从超市买了水果回来。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9E%9C%E7%89%A9%E3%80%90%E3%81%8F%E3%81%A0%E3%82%82%E3%81%AE%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-139",
@@ -2205,7 +2503,9 @@
     "category": "饮食",
     "example": "この店は国産の米を使っています。",
     "exampleReading": "このみせはこくさんのこめをつかっています。",
-    "exampleZh": "这家店使用国产大米。"
+    "exampleZh": "这家店使用国产大米。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%B1%B3%E3%80%90%E3%81%93%E3%82%81%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-145",
@@ -2217,7 +2517,9 @@
     "category": "饮食",
     "example": "毎朝、牛乳を一杯飲みます。",
     "exampleReading": "まいあさ、ぎゅうにゅうをいっぱいのみます。",
-    "exampleZh": "我每天早上喝一杯牛奶。"
+    "exampleZh": "我每天早上喝一杯牛奶。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%89%9B%E4%B9%B3%E3%80%90%E3%81%8E%E3%82%85%E3%81%86%E3%81%AB%E3%82%85%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-146",
@@ -2229,7 +2531,9 @@
     "category": "饮食",
     "example": "食事のあとで温かいお茶を飲みます。",
     "exampleReading": "しょくじのあとであたたかいおちゃをのみます。",
-    "exampleZh": "饭后我喝热茶。"
+    "exampleZh": "饭后我喝热茶。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E8%8C%B6%E3%80%90%E3%81%8A%E3%81%A1%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-147",
@@ -2241,7 +2545,9 @@
     "category": "饮食",
     "example": "午後は紅茶を飲みながら本を読みます。",
     "exampleReading": "ごごはこうちゃをのみながらほんをよみます。",
-    "exampleZh": "下午我一边喝红茶一边读书。"
+    "exampleZh": "下午我一边喝红茶一边读书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%B4%85%E8%8C%B6%E3%80%90%E3%81%93%E3%81%86%E3%81%A1%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-148",
@@ -2277,7 +2583,9 @@
     "category": "饮食",
     "example": "スープに塩を少し入れてください。",
     "exampleReading": "すーぷにしおをすこしいれてください。",
-    "exampleZh": "请在汤里加一点盐。"
+    "exampleZh": "请在汤里加一点盐。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A1%A9%E3%80%90%E3%81%97%E3%81%8A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-151",
@@ -2289,7 +2597,9 @@
     "category": "饮食",
     "example": "コーヒーに砂糖を入れますか。",
     "exampleReading": "こーひーにさとうをいれますか。",
-    "exampleZh": "你要在咖啡里加糖吗？"
+    "exampleZh": "你要在咖啡里加糖吗？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%A0%82%E7%B3%96%E3%80%90%E3%81%95%E3%81%A8%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-152",
@@ -2301,7 +2611,9 @@
     "category": "饮食",
     "example": "刺身には醤油をつけて食べます。",
     "exampleReading": "さしみにはしょうゆをつけてたべます。",
-    "exampleZh": "吃生鱼片时蘸酱油。"
+    "exampleZh": "吃生鱼片时蘸酱油。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%86%A4%E6%B2%B9%E3%80%90%E3%81%97%E3%82%87%E3%81%86%E3%82%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-153",
@@ -2313,7 +2625,9 @@
     "category": "饮食",
     "example": "寒い日は味噌汁を飲むと温まります。",
     "exampleReading": "さむいひはみそしるをのむとあたたまります。",
-    "exampleZh": "天气冷时喝味噌汤会暖和起来。"
+    "exampleZh": "天气冷时喝味噌汤会暖和起来。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%91%B3%E5%99%8C%E6%B1%81%E3%80%90%E3%81%BF%E3%81%9D%E3%81%97%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-154",
@@ -2325,7 +2639,9 @@
     "category": "日用品",
     "example": "雨が降りそうなので、傘を持って行きます。",
     "exampleReading": "あめがふりそうなので、かさをもっていきます。",
-    "exampleZh": "看起来要下雨了，所以我带上雨伞。"
+    "exampleZh": "看起来要下雨了，所以我带上雨伞。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%82%98%E3%80%90%E3%81%8B%E3%81%95%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-155",
@@ -2337,7 +2653,9 @@
     "category": "日用品",
     "example": "新しい靴を買いました。",
     "exampleReading": "あたらしいくつをかいました。",
-    "exampleZh": "我买了新鞋。"
+    "exampleZh": "我买了新鞋。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9D%B4%E3%80%90%E3%81%8F%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-156",
@@ -2349,7 +2667,9 @@
     "category": "日用品",
     "example": "この靴下は少し大きいです。",
     "exampleReading": "このくつしたはすこしおおきいです。",
-    "exampleZh": "这双袜子有点大。"
+    "exampleZh": "这双袜子有点大。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9D%B4%E4%B8%8B%E3%80%90%E3%81%8F%E3%81%A4%E3%81%97%E3%81%9F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-157",
@@ -2361,7 +2681,9 @@
     "category": "日用品",
     "example": "明日は仕事なので、きれいな服を着ます。",
     "exampleReading": "あしたはしごとなので、きれいなふくをきます。",
-    "exampleZh": "明天要上班，所以我要穿得整洁一些。"
+    "exampleZh": "明天要上班，所以我要穿得整洁一些。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%8D%E3%80%90%E3%81%B5%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-158",
@@ -2373,7 +2695,9 @@
     "category": "日用品",
     "example": "外は日差しが強いので、帽子をかぶります。",
     "exampleReading": "そとはひざしがつよいので、ぼうしをかぶります。",
-    "exampleZh": "外面阳光很强，所以我要戴帽子。"
+    "exampleZh": "外面阳光很强，所以我要戴帽子。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B8%BD%E5%AD%90%E3%80%90%E3%81%BC%E3%81%86%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-159",
@@ -2385,7 +2709,9 @@
     "category": "日用品",
     "example": "本を読むときは眼鏡をかけます。",
     "exampleReading": "ほんをよむときはめがねをかけます。",
-    "exampleZh": "读书的时候我戴眼镜。"
+    "exampleZh": "读书的时候我戴眼镜。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%9C%BC%E9%8F%A1%E3%80%90%E3%82%81%E3%81%8C%E3%81%AD%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-160",
@@ -2397,7 +2723,9 @@
     "category": "日用品",
     "example": "この時計は父にもらいました。",
     "exampleReading": "このとけいはちちにもらいました。",
-    "exampleZh": "这块手表是父亲送给我的。"
+    "exampleZh": "这块手表是父亲送给我的。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%99%82%E8%A8%88%E3%80%90%E3%81%A8%E3%81%91%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-161",
@@ -2409,7 +2737,9 @@
     "category": "电子产品",
     "example": "すみません、電話を貸してもらえますか。",
     "exampleReading": "すみません、でんわをかしてもらえますか。",
-    "exampleZh": "不好意思，可以借我用一下电话吗？"
+    "exampleZh": "不好意思，可以借我用一下电话吗？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%BB%E8%A9%B1%E3%80%90%E3%81%A7%E3%82%93%E3%82%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-162",
@@ -2421,7 +2751,9 @@
     "category": "电子产品",
     "example": "携帯を家に忘れてしまいました。",
     "exampleReading": "けいたいをいえにわすれてしまいました。",
-    "exampleZh": "我把手机忘在家里了。"
+    "exampleZh": "我把手机忘在家里了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%90%BA%E5%B8%AF%E3%80%90%E3%81%91%E3%81%84%E3%81%9F%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-163",
@@ -2481,7 +2813,9 @@
     "category": "家具",
     "example": "机の上に本とノートがあります。",
     "exampleReading": "つくえのうえにほんとのーとがあります。",
-    "exampleZh": "书桌上有书和笔记本。"
+    "exampleZh": "书桌上有书和笔记本。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%BA%E3%80%90%E3%81%A4%E3%81%8F%E3%81%88%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-168",
@@ -2493,7 +2827,9 @@
     "category": "家具",
     "example": "どうぞ、この椅子に座ってください。",
     "exampleReading": "どうぞ、このいすにすわってください。",
-    "exampleZh": "请坐这把椅子。"
+    "exampleZh": "请坐这把椅子。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%A4%85%E5%AD%90%E3%80%90%E3%81%84%E3%81%99%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-169",
@@ -2517,7 +2853,9 @@
     "category": "家具",
     "example": "窓を開けると、涼しい風が入ってきます。",
     "exampleReading": "まどをあけると、すずしいかぜがはいってきます。",
-    "exampleZh": "打开窗户，凉爽的风就吹进来了。"
+    "exampleZh": "打开窗户，凉爽的风就吹进来了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%AA%93%E3%80%90%E3%81%BE%E3%81%A9%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-171",
@@ -2529,7 +2867,9 @@
     "category": "日用品",
     "example": "家の鍵をなくしてしまいました。",
     "exampleReading": "いえのかぎをなくしてしまいました。",
-    "exampleZh": "我把家里的钥匙弄丢了。"
+    "exampleZh": "我把家里的钥匙弄丢了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%8D%B5%E3%80%90%E3%81%8B%E3%81%8E%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-172",
@@ -2553,7 +2893,9 @@
     "category": "日用品",
     "example": "財布を電車の中に忘れました。",
     "exampleReading": "さいふをでんしゃのなかにわすれました。",
-    "exampleZh": "我把钱包忘在电车里了。"
+    "exampleZh": "我把钱包忘在电车里了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B2%A1%E5%B8%83%E3%80%90%E3%81%95%E3%81%84%E3%81%B5%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-174",
@@ -2565,7 +2907,9 @@
     "category": "文具",
     "example": "鉛筆で名前を書いてください。",
     "exampleReading": "えんぴつでなまえをかいてください。",
-    "exampleZh": "请用铅笔写名字。"
+    "exampleZh": "请用铅笔写名字。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%89%9B%E7%AD%86%E3%80%90%E3%81%88%E3%82%93%E3%81%B4%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-175",
@@ -2589,7 +2933,9 @@
     "category": "文具",
     "example": "間違えたところを消しゴムで消しました。",
     "exampleReading": "まちがえたところをけしごむでけしました。",
-    "exampleZh": "我用橡皮擦掉了写错的地方。"
+    "exampleZh": "我用橡皮擦掉了写错的地方。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B6%88%E3%81%97%E3%82%B4%E3%83%A0%E3%80%90%E3%81%91%E3%81%97%E3%81%94%E3%82%80%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-177",
@@ -2601,7 +2947,9 @@
     "category": "文具",
     "example": "友達に手紙を書きました。",
     "exampleReading": "ともだちにてがみをかきました。",
-    "exampleZh": "我给朋友写了一封信。"
+    "exampleZh": "我给朋友写了一封信。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%89%8B%E7%B4%99%E3%80%90%E3%81%A6%E3%81%8C%E3%81%BF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-178",
@@ -2613,7 +2961,9 @@
     "category": "文具",
     "example": "分からない言葉を辞書で調べます。",
     "exampleReading": "わからないことばをじしょでしらべます。",
-    "exampleZh": "我用词典查不懂的词。"
+    "exampleZh": "我用词典查不懂的词。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%BE%9E%E6%9B%B8%E3%80%90%E3%81%98%E3%81%97%E3%82%87%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-179",
@@ -2625,7 +2975,9 @@
     "category": "身体",
     "example": "今日は体の調子がいいです。",
     "exampleReading": "きょうはからだのちょうしがいいです。",
-    "exampleZh": "今天身体状态很好。"
+    "exampleZh": "今天身体状态很好。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BD%93%E3%80%90%E3%81%8B%E3%82%89%E3%81%A0%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-180",
@@ -2637,7 +2989,9 @@
     "category": "身体",
     "example": "朝から頭が少し痛いです。",
     "exampleReading": "あさからあたまがすこしいたいです。",
-    "exampleZh": "从早上开始头就有点疼。"
+    "exampleZh": "从早上开始头就有点疼。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A0%AD%E3%80%90%E3%81%82%E3%81%9F%E3%81%BE%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-181",
@@ -2649,7 +3003,9 @@
     "category": "身体",
     "example": "朝、顔を洗ってから出かけます。",
     "exampleReading": "あさ、かおをあらってからでかけます。",
-    "exampleZh": "早上洗完脸再出门。"
+    "exampleZh": "早上洗完脸再出门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A1%94%E3%80%90%E3%81%8B%E3%81%8A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-182",
@@ -2661,7 +3017,9 @@
     "category": "身体",
     "example": "パソコンを長く使うと目が疲れます。",
     "exampleReading": "ぱそこんをながくつかうとめがつかれます。",
-    "exampleZh": "长时间使用电脑眼睛会疲劳。"
+    "exampleZh": "长时间使用电脑眼睛会疲劳。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%9B%AE%E3%80%90%E3%82%81%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-183",
@@ -2673,7 +3031,9 @@
     "category": "身体",
     "example": "大きな音で耳が痛くなりました。",
     "exampleReading": "おおきなおとでみみがいたくなりました。",
-    "exampleZh": "声音太大，耳朵都疼了。"
+    "exampleZh": "声音太大，耳朵都疼了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%80%B3%E3%80%90%E3%81%BF%E3%81%BF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-184",
@@ -2685,7 +3045,9 @@
     "category": "身体",
     "example": "食べるときは口を大きく開けてください。",
     "exampleReading": "たべるときはくちをおおきくあけてください。",
-    "exampleZh": "吃东西时请把嘴张大。"
+    "exampleZh": "吃东西时请把嘴张大。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8F%A3%E3%80%90%E3%81%8F%E3%81%A1%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-185",
@@ -2697,7 +3059,9 @@
     "category": "身体",
     "example": "風邪をひいて、鼻がつまっています。",
     "exampleReading": "かぜをひいて、はながつまっています。",
-    "exampleZh": "我感冒了，鼻子堵住了。"
+    "exampleZh": "我感冒了，鼻子堵住了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%BC%BB%E3%80%90%E3%81%AF%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-186",
@@ -2709,7 +3073,9 @@
     "category": "身体",
     "example": "食事の前に手を洗いましょう。",
     "exampleReading": "しょくじのまえにてをあらいましょう。",
-    "exampleZh": "吃饭前洗洗手吧。"
+    "exampleZh": "吃饭前洗洗手吧。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%89%8B%E3%80%90%E3%81%A6%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-187",
@@ -2721,7 +3087,9 @@
     "category": "身体",
     "example": "たくさん歩いたので、足が疲れました。",
     "exampleReading": "たくさんあるいたので、あしがつかれました。",
-    "exampleZh": "因为走了很多路，所以腿累了。"
+    "exampleZh": "因为走了很多路，所以腿累了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B6%B3%E3%80%90%E3%81%82%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-188",
@@ -2733,7 +3101,9 @@
     "category": "身体",
     "example": "指で画面を押してください。",
     "exampleReading": "ゆびでがめんをおしてください。",
-    "exampleZh": "请用手指按屏幕。"
+    "exampleZh": "请用手指按屏幕。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%8C%87%E3%80%90%E3%82%86%E3%81%B3%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-189",
@@ -2745,7 +3115,9 @@
     "category": "身体",
     "example": "毎朝、歯を磨いてから朝ご飯を食べます。",
     "exampleReading": "まいあさ、はをみがいてからあさごはんをたべます。",
-    "exampleZh": "每天早上刷完牙再吃早饭。"
+    "exampleZh": "每天早上刷完牙再吃早饭。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AD%AF%E3%80%90%E3%81%AF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-190",
@@ -2757,7 +3129,9 @@
     "category": "身体",
     "example": "昨日、美容院で髪を切りました。",
     "exampleReading": "きのう、びよういんでかみをきりました。",
-    "exampleZh": "昨天我在美容院剪了头发。"
+    "exampleZh": "昨天我在美容院剪了头发。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%AB%AA%E3%80%90%E3%81%8B%E3%81%BF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-191",
@@ -2769,7 +3143,9 @@
     "category": "身体",
     "example": "お腹がすいたので、何か食べたいです。",
     "exampleReading": "おなかがすいたので、なにかたべたいです。",
-    "exampleZh": "我肚子饿了，想吃点东西。"
+    "exampleZh": "我肚子饿了，想吃点东西。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E3%81%8A%E8%85%B9%E3%80%90%E3%81%8A%E3%81%AA%E3%81%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-192",
@@ -2781,7 +3157,9 @@
     "category": "天气",
     "example": "朝から雨が降っています。",
     "exampleReading": "あさからあめがふっています。",
-    "exampleZh": "从早上开始一直在下雨。"
+    "exampleZh": "从早上开始一直在下雨。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%A8%E3%80%90%E3%81%82%E3%82%81%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-193",
@@ -2793,7 +3171,9 @@
     "category": "天气",
     "example": "冬になると、この町にも雪が降ります。",
     "exampleReading": "ふゆになると、このまちにもゆきがふります。",
-    "exampleZh": "一到冬天，这个城镇也会下雪。"
+    "exampleZh": "一到冬天，这个城镇也会下雪。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%AA%E3%80%90%E3%82%86%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-194",
@@ -2805,7 +3185,9 @@
     "category": "天气",
     "example": "今日は風が強いので、帽子が飛びそうです。",
     "exampleReading": "きょうはかぜがつよいので、ぼうしがとびそうです。",
-    "exampleZh": "今天风很大，帽子好像都要被吹走了。"
+    "exampleZh": "今天风很大，帽子好像都要被吹走了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%A2%A8%E3%80%90%E3%81%8B%E3%81%9C%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-195",
@@ -2817,7 +3199,9 @@
     "category": "天气",
     "example": "空に白い雲が浮かんでいます。",
     "exampleReading": "そらにしろいくもがうかんでいます。",
-    "exampleZh": "天空中飘着白云。"
+    "exampleZh": "天空中飘着白云。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%B2%E3%80%90%E3%81%8F%E3%82%82%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-196",
@@ -2829,7 +3213,9 @@
     "category": "天气",
     "example": "明日は晴れの予報です。",
     "exampleReading": "あしたははれのよほうです。",
-    "exampleZh": "天气预报说明天晴天。"
+    "exampleZh": "天气预报说明天晴天。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%99%B4%E3%82%8C%E3%80%90%E3%81%AF%E3%82%8C%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-197",
@@ -2841,7 +3227,9 @@
     "category": "季节",
     "example": "春になると、桜が咲きます。",
     "exampleReading": "はるになると、さくらがさきます。",
-    "exampleZh": "一到春天，樱花就会开放。"
+    "exampleZh": "一到春天，樱花就会开放。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%A5%E3%80%90%E3%81%AF%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-198",
@@ -2853,7 +3241,9 @@
     "category": "季节",
     "example": "夏は海で泳ぐのが好きです。",
     "exampleReading": "なつはうみでおよぐのがすきです。",
-    "exampleZh": "我喜欢夏天在海里游泳。"
+    "exampleZh": "我喜欢夏天在海里游泳。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%A4%8F%E3%80%90%E3%81%AA%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-199",
@@ -2865,7 +3255,9 @@
     "category": "季节",
     "example": "秋は涼しくて、散歩にちょうどいいです。",
     "exampleReading": "あきはすずしくて、さんぽにちょうどいいです。",
-    "exampleZh": "秋天天气凉爽，正适合散步。"
+    "exampleZh": "秋天天气凉爽，正适合散步。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%A7%8B%E3%80%90%E3%81%82%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-200",
@@ -2877,7 +3269,9 @@
     "category": "季节",
     "example": "冬は暖かいコートが必要です。",
     "exampleReading": "ふゆはあたたかいこーとがひつようです。",
-    "exampleZh": "冬天需要暖和的大衣。"
+    "exampleZh": "冬天需要暖和的大衣。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%86%AC%E3%80%90%E3%81%B5%E3%82%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-201",
@@ -2889,7 +3283,9 @@
     "category": "自然",
     "example": "今夜は月がとてもきれいです。",
     "exampleReading": "こんやはつきがとてもきれいです。",
-    "exampleZh": "今晚的月亮非常漂亮。"
+    "exampleZh": "今晚的月亮非常漂亮。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9C%88%E3%80%90%E3%81%A4%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-202",
@@ -2901,7 +3297,9 @@
     "category": "自然",
     "example": "山の上から星がよく見えます。",
     "exampleReading": "やまのうえからほしがよくみえます。",
-    "exampleZh": "从山上可以清楚地看到星星。"
+    "exampleZh": "从山上可以清楚地看到星星。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%98%9F%E3%80%90%E3%81%BB%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-203",
@@ -2913,7 +3311,9 @@
     "category": "动物",
     "example": "近所の犬は毎朝元気に走っています。",
     "exampleReading": "きんじょのいぬはまいあさげんきにはしっています。",
-    "exampleZh": "附近的狗每天早上都精神十足地奔跑。"
+    "exampleZh": "附近的狗每天早上都精神十足地奔跑。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%8A%AC%E3%80%90%E3%81%84%E3%81%AC%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-204",
@@ -2961,7 +3361,9 @@
     "category": "动词",
     "example": "今日は疲れたので、早く寝ます。",
     "exampleReading": "きょうはつかれたので、はやくねます。",
-    "exampleZh": "今天很累，所以早点睡。"
+    "exampleZh": "今天很累，所以早点睡。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AF%9D%E3%82%8B%E3%80%90%E3%81%AD%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-208",
@@ -2973,7 +3375,9 @@
     "category": "动词",
     "example": "毎朝六時に起きて、散歩します。",
     "exampleReading": "まいあさろくじにおきて、さんぽします。",
-    "exampleZh": "我每天早上六点起床，然后散步。"
+    "exampleZh": "我每天早上六点起床，然后散步。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B5%B7%E3%81%8D%E3%82%8B%E3%80%90%E3%81%8A%E3%81%8D%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-209",
@@ -2985,7 +3389,9 @@
     "category": "动词",
     "example": "兄は東京の会社で働いています。",
     "exampleReading": "あにはとうきょうのかいしゃではたらいています。",
-    "exampleZh": "哥哥在东京的公司工作。"
+    "exampleZh": "哥哥在东京的公司工作。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%83%8D%E3%81%8F%E3%80%90%E3%81%AF%E3%81%9F%E3%82%89%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-210",
@@ -2997,7 +3403,9 @@
     "category": "动词",
     "example": "熱があるので、今日は学校を休みます。",
     "exampleReading": "ねつがあるので、きょうはがっこうをやすみます。",
-    "exampleZh": "因为发烧，今天向学校请假。"
+    "exampleZh": "因为发烧，今天向学校请假。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BC%91%E3%82%80%E3%80%90%E3%82%84%E3%81%99%E3%82%80%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-211",
@@ -3009,7 +3417,9 @@
     "category": "动词",
     "example": "仕事が終わったら、まっすぐ家に帰ります。",
     "exampleReading": "しごとがおわったら、まっすぐいえにかえります。",
-    "exampleZh": "工作结束后，我直接回家。"
+    "exampleZh": "工作结束后，我直接回家。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%B8%B0%E3%82%8B%E3%80%90%E3%81%8B%E3%81%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-212",
@@ -3021,7 +3431,9 @@
     "category": "动词",
     "example": "毎朝七時に家を出ます。",
     "exampleReading": "まいあさしちじにいえをでます。",
-    "exampleZh": "我每天早上七点出门。"
+    "exampleZh": "我每天早上七点出门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%87%BA%E3%82%8B%E3%80%90%E3%81%A7%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-213",
@@ -3033,7 +3445,9 @@
     "category": "动词",
     "example": "部屋に入る前に、ノックしてください。",
     "exampleReading": "へやにはいるまえに、のっくしてください。",
-    "exampleZh": "进房间前请敲门。"
+    "exampleZh": "进房间前请敲门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%85%A5%E3%82%8B%E3%80%90%E3%81%AF%E3%81%84%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-214",
@@ -3045,7 +3459,9 @@
     "category": "动词",
     "example": "週末に家族のためにカレーを作ります。",
     "exampleReading": "しゅうまつにかぞくのためにかれーをつくります。",
-    "exampleZh": "周末我为家人做咖喱。"
+    "exampleZh": "周末我为家人做咖喱。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BD%9C%E3%82%8B%E3%80%90%E3%81%A4%E3%81%8F%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-215",
@@ -3057,7 +3473,9 @@
     "category": "动词",
     "example": "電車の中で本を読んでいます。",
     "exampleReading": "でんしゃのなかでほんをよんでいます。",
-    "exampleZh": "我正在电车里读书。"
+    "exampleZh": "我正在电车里读书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%AA%AD%E3%82%80%E3%80%90%E3%82%88%E3%82%80%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-216",
@@ -3069,7 +3487,9 @@
     "category": "动词",
     "example": "ノートに新しい単語を書いてください。",
     "exampleReading": "のーとにあたらしいたんごをかいてください。",
-    "exampleZh": "请在笔记本上写下新单词。"
+    "exampleZh": "请在笔记本上写下新单词。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9B%B8%E3%81%8F%E3%80%90%E3%81%8B%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-217",
@@ -3081,7 +3501,9 @@
     "category": "动词",
     "example": "駅で友達を三十分待ちました。",
     "exampleReading": "えきでともだちをさんじゅっぷんまちました。",
-    "exampleZh": "我在车站等了朋友三十分钟。"
+    "exampleZh": "我在车站等了朋友三十分钟。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BE%85%E3%81%A4%E3%80%90%E3%81%BE%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-218",
@@ -3093,7 +3515,9 @@
     "category": "动词",
     "example": "明日、駅で友達に会います。",
     "exampleReading": "あした、えきでともだちにあいます。",
-    "exampleZh": "明天我在车站和朋友见面。"
+    "exampleZh": "明天我在车站和朋友见面。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BC%9A%E3%81%86%E3%80%90%E3%81%82%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-219",
@@ -3105,7 +3529,9 @@
     "category": "动词",
     "example": "この説明がよく分かりません。",
     "exampleReading": "このせつめいがよくわかりません。",
-    "exampleZh": "我不太明白这个说明。"
+    "exampleZh": "我不太明白这个说明。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%88%86%E3%81%8B%E3%82%8B%E3%80%90%E3%82%8F%E3%81%8B%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-220",
@@ -3117,7 +3543,9 @@
     "category": "动词",
     "example": "田中さんの電話番号を知っていますか。",
     "exampleReading": "たなかさんのでんわばんごうをしっていますか。",
-    "exampleZh": "你知道田中先生的电话号码吗？"
+    "exampleZh": "你知道田中先生的电话号码吗？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%9F%A5%E3%82%8B%E3%80%90%E3%81%97%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-221",
@@ -3129,7 +3557,9 @@
     "category": "动词",
     "example": "先生が文法を分かりやすく教えてくれました。",
     "exampleReading": "せんせいがぶんぽうをわかりやすくおしえてくれました。",
-    "exampleZh": "老师清楚易懂地给我讲解了语法。"
+    "exampleZh": "老师清楚易懂地给我讲解了语法。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%95%99%E3%81%88%E3%82%8B%E3%80%90%E3%81%8A%E3%81%97%E3%81%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-222",
@@ -3141,7 +3571,9 @@
     "category": "动词",
     "example": "週に二回、先生に日本語を習っています。",
     "exampleReading": "しゅうににかい、せんせいににほんごをならっています。",
-    "exampleZh": "我每周跟老师学两次日语。"
+    "exampleZh": "我每周跟老师学两次日语。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%BF%92%E3%81%86%E3%80%90%E3%81%AA%E3%82%89%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-223",
@@ -3153,7 +3585,9 @@
     "category": "动词",
     "example": "新しい漢字をノートに書いて覚えます。",
     "exampleReading": "あたらしいかんじをのーとにかいておぼえます。",
-    "exampleZh": "我把新汉字写在笔记本上记住。"
+    "exampleZh": "我把新汉字写在笔记本上记住。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%A6%9A%E3%81%88%E3%82%8B%E3%80%90%E3%81%8A%E3%81%BC%E3%81%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-224",
@@ -3165,7 +3599,9 @@
     "category": "动词",
     "example": "大切な約束を忘れないでください。",
     "exampleReading": "たいせつなやくそくをわすれないでください。",
-    "exampleZh": "请不要忘记重要的约定。"
+    "exampleZh": "请不要忘记重要的约定。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BF%98%E3%82%8C%E3%82%8B%E3%80%90%E3%82%8F%E3%81%99%E3%82%8C%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-225",
@@ -3177,7 +3613,9 @@
     "category": "动词",
     "example": "週末に次の旅行について考えます。",
     "exampleReading": "しゅうまつにつぎのりょこうについてかんがえます。",
-    "exampleZh": "周末我会考虑下一次旅行的事。"
+    "exampleZh": "周末我会考虑下一次旅行的事。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%80%83%E3%81%88%E3%82%8B%E3%80%90%E3%81%8B%E3%82%93%E3%81%8C%E3%81%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-226",
@@ -3189,7 +3627,9 @@
     "category": "动词",
     "example": "このアプリの使い方を教えてください。",
     "exampleReading": "このあぷりのつかいかたをおしえてください。",
-    "exampleZh": "请告诉我这个应用程序的使用方法。"
+    "exampleZh": "请告诉我这个应用程序的使用方法。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%BD%BF%E3%81%86%E3%80%90%E3%81%A4%E3%81%8B%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-227",
@@ -3201,7 +3641,9 @@
     "category": "动词",
     "example": "寒いので、窓を閉めてもいいですか。",
     "exampleReading": "さむいので、まどをしめてもいいですか。",
-    "exampleZh": "天气很冷，可以关上窗户吗？"
+    "exampleZh": "天气很冷，可以关上窗户吗？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%96%8B%E3%81%91%E3%82%8B%E3%80%90%E3%81%82%E3%81%91%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-228",
@@ -3213,7 +3655,9 @@
     "category": "动词",
     "example": "出かける前に、部屋のドアを閉めます。",
     "exampleReading": "でかけるまえに、へやのどあをしめます。",
-    "exampleZh": "出门前我会关上房间的门。"
+    "exampleZh": "出门前我会关上房间的门。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%96%89%E3%82%81%E3%82%8B%E3%80%90%E3%81%97%E3%82%81%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-229",
@@ -3237,7 +3681,9 @@
     "category": "动词",
     "example": "部屋を出るとき、電気を消してください。",
     "exampleReading": "へやをでるとき、でんきをけしてください。",
-    "exampleZh": "离开房间时请关灯。"
+    "exampleZh": "离开房间时请关灯。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B6%88%E3%81%99%E3%80%90%E3%81%91%E3%81%99%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-231",
@@ -3249,7 +3695,9 @@
     "category": "动词",
     "example": "ここに立って、写真を撮りましょう。",
     "exampleReading": "ここにたって、しゃしんをとりましょう。",
-    "exampleZh": "站在这里拍张照片吧。"
+    "exampleZh": "站在这里拍张照片吧。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%AB%8B%E3%81%A4%E3%80%90%E3%81%9F%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-232",
@@ -3261,7 +3709,9 @@
     "category": "动词",
     "example": "疲れたので、少し座ってもいいですか。",
     "exampleReading": "つかれたので、すこしすわってもいいですか。",
-    "exampleZh": "我有点累，可以坐一会儿吗？"
+    "exampleZh": "我有点累，可以坐一会儿吗？",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BA%A7%E3%82%8B%E3%80%90%E3%81%99%E3%82%8F%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-233",
@@ -3273,7 +3723,9 @@
     "category": "动词",
     "example": "駅まで歩いて行きます。",
     "exampleReading": "えきまであるいていきます。",
-    "exampleZh": "我步行去车站。"
+    "exampleZh": "我步行去车站。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AD%A9%E3%81%8F%E3%80%90%E3%81%82%E3%82%8B%E3%81%8F%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-234",
@@ -3285,7 +3737,9 @@
     "category": "动词",
     "example": "毎朝、公園で三十分走ります。",
     "exampleReading": "まいあさ、こうえんでさんじゅっぷんはしります。",
-    "exampleZh": "我每天早上在公园跑三十分钟。"
+    "exampleZh": "我每天早上在公园跑三十分钟。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B5%B0%E3%82%8B%E3%80%90%E3%81%AF%E3%81%97%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-235",
@@ -3297,7 +3751,9 @@
     "category": "动词",
     "example": "夏はプールで泳ぎます。",
     "exampleReading": "なつはぷーるでおよぎます。",
-    "exampleZh": "夏天我在游泳池游泳。"
+    "exampleZh": "夏天我在游泳池游泳。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B3%B3%E3%81%90%E3%80%90%E3%81%8A%E3%82%88%E3%81%90%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-236",
@@ -3309,7 +3765,9 @@
     "category": "动词",
     "example": "日曜日は友達と公園で遊びました。",
     "exampleReading": "にちようびはともだちとこうえんであそびました。",
-    "exampleZh": "星期日我和朋友在公园玩了。"
+    "exampleZh": "星期日我和朋友在公园玩了。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%81%8A%E3%81%B6%E3%80%90%E3%81%82%E3%81%9D%E3%81%B6%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-237",
@@ -3321,7 +3779,9 @@
     "category": "动词",
     "example": "お風呂に入りながら歌を歌います。",
     "exampleReading": "おふろにはいりながらうたをうたいます。",
-    "exampleZh": "我一边洗澡一边唱歌。"
+    "exampleZh": "我一边洗澡一边唱歌。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%AD%8C%E3%81%86%E3%80%90%E3%81%86%E3%81%9F%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-238",
@@ -3333,7 +3793,9 @@
     "category": "动词",
     "example": "祭りでみんなと一緒に踊りました。",
     "exampleReading": "まつりでみんなといっしょにおどりました。",
-    "exampleZh": "我在祭典上和大家一起跳舞。"
+    "exampleZh": "我在祭典上和大家一起跳舞。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%B8%8A%E3%82%8B%E3%80%90%E3%81%8A%E3%81%A9%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-239",
@@ -3345,7 +3807,9 @@
     "category": "动词",
     "example": "毎朝、電車に乗って会社へ行きます。",
     "exampleReading": "まいあさ、でんしゃにのってかいしゃへいきます。",
-    "exampleZh": "我每天早上坐电车去公司。"
+    "exampleZh": "我每天早上坐电车去公司。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E4%B9%97%E3%82%8B%E3%80%90%E3%81%AE%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-240",
@@ -3357,7 +3821,9 @@
     "category": "动词",
     "example": "次の駅で電車を降ります。",
     "exampleReading": "つぎのえきででんしゃをおります。",
-    "exampleZh": "我在下一站下车。"
+    "exampleZh": "我在下一站下车。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%99%8D%E3%82%8A%E3%82%8B%E3%80%90%E3%81%8A%E3%82%8A%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-241",
@@ -3369,7 +3835,9 @@
     "category": "动词",
     "example": "重い荷物を持ってくれて、ありがとう。",
     "exampleReading": "おもいにもつをもってくれて、ありがとう。",
-    "exampleZh": "谢谢你帮我拿这么重的行李。"
+    "exampleZh": "谢谢你帮我拿这么重的行李。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%8C%81%E3%81%A4%E3%80%90%E3%82%82%E3%81%A4%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-242",
@@ -3381,7 +3849,9 @@
     "category": "动词",
     "example": "母に誕生日のプレゼントを送りました。",
     "exampleReading": "ははにたんじょうびのぷれぜんとをおくりました。",
-    "exampleZh": "我给妈妈寄了生日礼物。"
+    "exampleZh": "我给妈妈寄了生日礼物。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%80%81%E3%82%8B%E3%80%90%E3%81%8A%E3%81%8F%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-243",
@@ -3429,7 +3899,9 @@
     "category": "动词",
     "example": "図書館で日本語の本を借りました。",
     "exampleReading": "としょかんでにほんごのほんをかりました。",
-    "exampleZh": "我在图书馆借了日语书。"
+    "exampleZh": "我在图书馆借了日语书。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%80%9F%E3%82%8A%E3%82%8B%E3%80%90%E3%81%8B%E3%82%8A%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-247",
@@ -3441,7 +3913,9 @@
     "category": "动词",
     "example": "借りた本は来週返します。",
     "exampleReading": "かりたほんはらいしゅうかえします。",
-    "exampleZh": "借来的书下周归还。"
+    "exampleZh": "借来的书下周归还。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%BF%94%E3%81%99%E3%80%90%E3%81%8B%E3%81%88%E3%81%99%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-248",
@@ -3453,7 +3927,9 @@
     "category": "动词",
     "example": "食事の前に、野菜をよく洗います。",
     "exampleReading": "しょくじのまえに、やさいをよくあらいます。",
-    "exampleZh": "吃饭前我会把蔬菜仔细洗干净。"
+    "exampleZh": "吃饭前我会把蔬菜仔细洗干净。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B4%97%E3%81%86%E3%80%90%E3%81%82%E3%82%89%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-249",
@@ -3477,7 +3953,9 @@
     "category": "形容词",
     "example": "今日は天気が悪いので、家にいます。",
     "exampleReading": "きょうはてんきがわるいので、いえにいます。",
-    "exampleZh": "今天天气不好，所以我待在家里。"
+    "exampleZh": "今天天气不好，所以我待在家里。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%82%AA%E3%81%84%E3%80%90%E3%82%8F%E3%82%8B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-251",
@@ -3489,7 +3967,9 @@
     "category": "形容词",
     "example": "今日は暑いですね。冷たい水を飲みましょう。",
     "exampleReading": "きょうはあついですね。つめたいみずをのみましょう。",
-    "exampleZh": "今天真热啊。喝点冰水吧。"
+    "exampleZh": "今天真热啊。喝点冰水吧。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9A%91%E3%81%84%E3%80%90%E3%81%82%E3%81%A4%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-252",
@@ -3501,7 +3981,9 @@
     "category": "形容词",
     "example": "外は寒いので、コートを着てください。",
     "exampleReading": "そとはさむいので、こーとをきてください。",
-    "exampleZh": "外面很冷，请穿上大衣。"
+    "exampleZh": "外面很冷，请穿上大衣。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AF%92%E3%81%84%E3%80%90%E3%81%95%E3%82%80%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-253",
@@ -3513,7 +3995,9 @@
     "category": "形容词",
     "example": "今日は暖かいので、散歩に行きたいです。",
     "exampleReading": "きょうはあたたかいので、さんぽにいきたいです。",
-    "exampleZh": "今天很暖和，我想去散步。"
+    "exampleZh": "今天很暖和，我想去散步。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%9A%96%E3%81%8B%E3%81%84%E3%80%90%E3%81%82%E3%81%9F%E3%81%9F%E3%81%8B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-254",
@@ -3525,7 +4009,9 @@
     "category": "形容词",
     "example": "朝は涼しくて、気持ちがいいです。",
     "exampleReading": "あさはすずしくて、きもちがいいです。",
-    "exampleZh": "早晨很凉爽，让人感觉很舒服。"
+    "exampleZh": "早晨很凉爽，让人感觉很舒服。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%B6%BC%E3%81%97%E3%81%84%E3%80%90%E3%81%99%E3%81%9A%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-255",
@@ -3537,7 +4023,9 @@
     "category": "形容词",
     "example": "暑い日は冷たいお茶がおいしいです。",
     "exampleReading": "あついひはつめたいおちゃがおいしいです。",
-    "exampleZh": "天气热的时候，冰茶很好喝。"
+    "exampleZh": "天气热的时候，冰茶很好喝。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%86%B7%E3%81%9F%E3%81%84%E3%80%90%E3%81%A4%E3%82%81%E3%81%9F%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-256",
@@ -3549,7 +4037,9 @@
     "category": "形容词",
     "example": "今週は仕事が忙しくて、休む時間がありません。",
     "exampleReading": "こんしゅうはしごとがいそがしくて、やすむじかんがありません。",
-    "exampleZh": "这周工作很忙，没有休息时间。"
+    "exampleZh": "这周工作很忙，没有休息时间。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%BF%99%E3%81%97%E3%81%84%E3%80%90%E3%81%84%E3%81%9D%E3%81%8C%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-257",
@@ -3561,7 +4051,9 @@
     "category": "形容词",
     "example": "友達と旅行するのはとても楽しいです。",
     "exampleReading": "ともだちとりょこうするのはとてもたのしいです。",
-    "exampleZh": "和朋友一起旅行非常开心。"
+    "exampleZh": "和朋友一起旅行非常开心。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%A5%BD%E3%81%97%E3%81%84%E3%80%90%E3%81%9F%E3%81%AE%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-258",
@@ -3573,7 +4065,9 @@
     "category": "形容词",
     "example": "田中さんは親切で優しい人です。",
     "exampleReading": "たなかさんはしんせつでやさしいひとです。",
-    "exampleZh": "田中先生是个亲切又温柔的人。"
+    "exampleZh": "田中先生是个亲切又温柔的人。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%84%AA%E3%81%97%E3%81%84%E3%80%90%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-259",
@@ -3585,7 +4079,9 @@
     "category": "形容词",
     "example": "この漢字は難しいので、何度も練習します。",
     "exampleReading": "このかんじはむずかしいので、なんどもれんしゅうします。",
-    "exampleZh": "这个汉字很难，所以我要反复练习。"
+    "exampleZh": "这个汉字很难，所以我要反复练习。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%9B%A3%E3%81%97%E3%81%84%E3%80%90%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-260",
@@ -3597,7 +4093,9 @@
     "category": "形容词",
     "example": "このスーパーは野菜が安いです。",
     "exampleReading": "このすーぱーはやさいがやすいです。",
-    "exampleZh": "这家超市的蔬菜很便宜。"
+    "exampleZh": "这家超市的蔬菜很便宜。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%AE%89%E3%81%84%E3%80%90%E3%82%84%E3%81%99%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-261",
@@ -3609,7 +4107,9 @@
     "category": "形容词",
     "example": "このレストランは少し高いですが、おいしいです。",
     "exampleReading": "このれすとらんはすこしたかいですが、おいしいです。",
-    "exampleZh": "这家餐厅有点贵，但是很好吃。"
+    "exampleZh": "这家餐厅有点贵，但是很好吃。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%AB%98%E3%81%84%E3%80%90%E3%81%9F%E3%81%8B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-262",
@@ -3621,7 +4121,9 @@
     "category": "形容词",
     "example": "祖父の家には古い時計があります。",
     "exampleReading": "そふのいえにはふるいとけいがあります。",
-    "exampleZh": "祖父家里有一只旧钟。"
+    "exampleZh": "祖父家里有一只旧钟。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E5%8F%A4%E3%81%84%E3%80%90%E3%81%B5%E3%82%8B%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-263",
@@ -3633,7 +4135,9 @@
     "category": "形容词",
     "example": "今日はいつもより早く起きました。",
     "exampleReading": "きょうはいつもよりはやくおきました。",
-    "exampleZh": "今天我比平时起得早。"
+    "exampleZh": "今天我比平时起得早。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E6%97%A9%E3%81%84%E3%80%90%E3%81%AF%E3%82%84%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-264",
@@ -3645,7 +4149,9 @@
     "category": "形容词",
     "example": "このバスは来るのが遅いです。",
     "exampleReading": "このばすはくるのがおそいです。",
-    "exampleZh": "这辆公交车来得很晚。"
+    "exampleZh": "这辆公交车来得很晚。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E9%81%85%E3%81%84%E3%80%90%E3%81%8A%E3%81%9D%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-265",
@@ -3669,7 +4175,9 @@
     "category": "形容词",
     "example": "私は甘いコーヒーが好きです。",
     "exampleReading": "わたしはあまいこーひーがすきです。",
-    "exampleZh": "我喜欢甜咖啡。"
+    "exampleZh": "我喜欢甜咖啡。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E7%94%98%E3%81%84%E3%80%90%E3%81%82%E3%81%BE%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-267",
@@ -3681,6 +4189,8 @@
     "category": "形容词",
     "example": "このカレーは辛いので、水をください。",
     "exampleReading": "このかれーはからいので、みずをください。",
-    "exampleZh": "这份咖喱很辣，请给我水。"
+    "exampleZh": "这份咖喱很辣，请给我水。",
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/master/lib/mp3/%E8%BE%9B%E3%81%84%E3%80%90%E3%81%8B%E3%82%89%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   }
 ]
