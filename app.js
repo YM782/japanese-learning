@@ -267,7 +267,7 @@ function playWordAudio(word) {
   audio.addEventListener("error", fallback, { once: true });
   audio.addEventListener("ended", () => {
     if (currentAudio === audio) currentAudio = null;
-    setText("voiceStatus", "真人 MP3 播放完成。例句使用设备日语语音。");
+    setText("voiceStatus", "真人 MP3 播放完成。");
   }, { once: true });
   setText("voiceStatus", "正在播放真人录音 MP3（" + sourceLabel + "）。");
   audio.play().catch(fallback);
