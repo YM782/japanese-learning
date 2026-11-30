@@ -147,6 +147,11 @@ function stopPlayback() {
     playbackAudio = null;
   }
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  if (activeRecognition) {
+    const recognition = activeRecognition;
+    activeRecognition = null;
+    try { recognition.stop(); } catch {}
+  }
 }
 function speakJapanese(text) {
   return new Promise((resolve) => {
@@ -246,6 +251,7 @@ function editDistance(a, b) {
   return row[b.length];
 }
 function startShadowing(line, feedback) {
+  stopPlayback();
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!Recognition) {
     feedback.textContent = "当前浏览器不支持日语语音识别。建议使用最新版 Chrome，并允许麦克风权限。";
