@@ -38,6 +38,15 @@
     <section class="toolbar">
       <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="搜索日语、平假名或中文…" autocomplete="off"></label>
       <label class="select-wrap"><span>学习级别</span><select id="levelSelect"><option value="all">全部级别</option><option value="N5">N5 基础</option><option value="N4">N4 进阶</option><option value="extra">拓展词汇</option></select></label>
+      <label class="select-wrap"><span>主题分类</span><select id="categorySelect">
+        <option value="all">全部主题</option>
+        <option>人物</option><option>家庭</option><option>职业</option><option>疑问</option>
+        <option>数字</option><option>时间</option><option>地点</option><option>自然</option>
+        <option>交通</option><option>饮食</option><option>日用品</option><option>电子产品</option>
+        <option>家具</option><option>文具</option><option>身体</option><option>天气</option>
+        <option>季节</option><option>动物</option><option>动词</option><option>形容词</option>
+        <option>学习</option><option>旅行</option><option>文化</option><option>生活</option><option>自定义</option>
+      </select></label>
     </section>
 
     <nav class="status-tabs" aria-label="词汇筛选">
@@ -132,6 +141,13 @@
         <label>平假名<input name="reading" required maxlength="60" placeholder="例如：ぶんか"></label>
         <label>中文释义<input name="meaning" required maxlength="100" placeholder="例如：文化"></label>
         <label>级别<select name="level"><option value="N5">N5</option><option value="N4">N4</option><option value="extra" selected>拓展</option></select></label>
+        <label>主题分类<select name="category">
+          <option value="自定义" selected>自定义</option><option>人物</option><option>家庭</option><option>职业</option>
+          <option>疑问</option><option>数字</option><option>时间</option><option>地点</option><option>自然</option>
+          <option>交通</option><option>饮食</option><option>日用品</option><option>电子产品</option><option>家具</option>
+          <option>文具</option><option>身体</option><option>天气</option><option>季节</option><option>动物</option>
+          <option>动词</option><option>形容词</option><option>学习</option><option>旅行</option><option>文化</option><option>生活</option>
+        </select></label>
         <label>词性<input name="pos" maxlength="40" placeholder="例如：名词"></label>
         <label>日语例句<input name="example" maxlength="120" placeholder="例如：日本の文化が好きです。"></label>
         <label>例句平假名<input name="exampleReading" maxlength="160" placeholder="にほんのぶんかがすきです。"></label>
