@@ -318,6 +318,9 @@
 | あげる | あげる | N5 | [LL-Q5287 (jpn)-I JethroBT-あげる.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-I_JethroBT-%E3%81%82%E3%81%92%E3%82%8B.wav) | I JethroBT | CC BY 4.0 |
 | くれる | くれる | N5 | [LL-Q5287 (jpn)-Fukujinzuke-くれる.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F%E3%82%8C%E3%82%8B.wav) | Fukujinzuke | CC BY 4.0 |
 | いい | いい | N5 | [LL-Q5287 (jpn)-Fukujinzuke-いい.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%84.wav) | Fukujinzuke | CC BY 4.0 |
+| コーヒー | こーひー | N5 | [LL-Q5287 (jpn)-Fukujinzuke-コーヒー.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC.wav) | Fukujinzuke | CC BY 4.0 |
+| タクシー | たくしー | N5 | [LL-Q5287 (jpn)-Fukujinzuke-タクシー.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC.wav) | Fukujinzuke | CC BY 4.0 |
+| いちご | いちご | N5 | [LL-Q5287 (jpn)-Fukujinzuke-いちご.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%A1%E3%81%94.wav) | Fukujinzuke | CC BY 4.0 |
 
 ## 日常生活短语真人 MP3
 
