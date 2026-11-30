@@ -32,7 +32,7 @@ button { cursor: pointer; }
 .hero-stamp { width: 108px; height: 88px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #d9cfc0; border-radius: 50%; color: var(--red); font-family: "Noto Serif JP", serif; transform: rotate(-8deg); }
 .hero-stamp span:first-child { font-size: 36px; }
 .hero-stamp span:last-child { font-size: 13px; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 10px 0 26px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 10px 0 26px; }
 .stat-card { min-height: 100px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255,253,248,.76); }
 .stat-card span, .stat-card small { display: block; color: var(--muted); font-size: 11px; }
 .stat-card strong { display: block; margin: 5px 0 2px; font-size: 27px; font-weight: 750; }
@@ -129,4 +129,17 @@ button { cursor: pointer; }
   .quiz-options { grid-template-columns: 1fr; }
   .scene-footer { align-items: stretch; flex-direction: column; }
   .site-footer { padding: 18px 14px; flex-direction: column; }
+}
+
+/* Second-stage learning tools */
+.review-button { margin-top: 5px; border-top: 1px dashed var(--line); }
+.review-button.active { border-color: #e2c4bd; background: #fff1ed; color: var(--red-dark); }
+.mistake-pill { background: #fff0ec; color: var(--red-dark); }
+.scene-list-empty { padding: 12px 9px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.daily-stat strong { color: var(--green); }
+@media (max-width: 900px) {
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
