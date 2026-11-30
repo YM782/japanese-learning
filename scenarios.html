@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="日语生活场景训练：家庭、工作、出行、餐饮和日本社会生活对话，附平假名、中文翻译、听力测试和跟读练习。">
+  <title>日语生活场景训练｜Japanese Life Practice</title>
+  <link rel="stylesheet" href="./scenarios.css">
+  <script src="./scenarios.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="返回日语发音卡片首页">
+      <span class="brand-mark">日</span>
+      <span><strong>ことばカード</strong><small>JAPANESE LIFE PRACTICE</small></span>
+    </a>
+    <nav class="top-nav">
+      <a href="./">词汇卡片</a>
+      <a class="active" href="./scenarios.html">生活场景训练</a>
+      <a href="https://github.com/YM782/japanese-learning" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">REAL JAPANESE · N5 — N4</p>
+        <h1>把日语真正用进生活里</h1>
+        <p class="hero-copy">从家里的一句早安，到公司、车站、便利店、银行和医院。听一句、读一句、理解一句，再试着自己说出来。</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>話</span><span>そう</span></div>
+    </section>
+
+    <section class="stats" aria-label="训练进度">
+      <article class="stat-card"><span>场景总数</span><strong id="statScenes">—</strong><small>覆盖五类生活主题</small></article>
+      <article class="stat-card"><span>对话句子</span><strong id="statLines">—</strong><small>逐句平假名与中文</small></article>
+      <article class="stat-card"><span>已完成场景</span><strong id="statCompleted">0</strong><small>保存在当前浏览器</small></article>
+      <article class="stat-card"><span>完成比例</span><strong id="statPercent">0%</strong><small>持续练习，逐步掌握</small></article>
+    </section>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <section class="side-section">
+          <p class="side-label">STEP 01 · CHOOSE A TOPIC</p>
+          <h2>生活主题</h2>
+          <div id="categoryTabs" class="category-tabs" aria-label="选择生活主题"></div>
+        </section>
+        <section class="side-section scene-side-section">
+          <p class="side-label">STEP 02 · CHOOSE A SCENE</p>
+          <h2>训练场景</h2>
+          <div id="sceneList" class="scene-list"></div>
+        </section>
+        <div class="side-note">
+          <strong>建议练习方法</strong>
+          <ol>
+            <li>先听日语，不急着看中文</li>
+            <li>看平假名，理解句子</li>
+            <li>跟读一遍，再录音识别</li>
+            <li>完成最后的听力小测</li>
+          </ol>
+        </div>
+      </aside>
+
+      <section id="sceneContent" class="scene-content" aria-live="polite">
+        <div class="loading-state">正在加载生活场景……</div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>ことばカード · 日语生活训练</span>
+    <span>带有真人录音标记的句子使用开放授权 MP3；其他句子使用设备日语语音。</span>
+    <a href="https://github.com/YM782/japanese-learning/blob/main/AUDIO_CREDITS.md" target="_blank" rel="noreferrer">音频署名与许可 ↗</a>
+  </footer>
+</body>
+</html>
