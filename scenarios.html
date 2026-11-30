@@ -39,10 +39,17 @@
       <article class="stat-card"><span>完成比例</span><strong id="statPercent">0%</strong><small>持续练习，逐步掌握</small></article>
       <article class="stat-card daily-stat"><span>今日目标</span><strong id="statToday">0/3</strong><small>每天完成三个场景</small></article>
       <article class="stat-card"><span>连续学习</span><strong id="statStreak">0天</strong><small>按本地日期自动统计</small></article>
+      <article class="stat-card due-stat"><span>待复习卡片</span><strong id="statDue">0</strong><small>词汇与语法的到期数量</small></article>
     </section>
 
     <div class="workspace">
       <aside class="sidebar">
+        <section class="review-entry">
+          <button type="button" id="reviewQueueButton" class="review-queue-button">
+            <span><strong>🧠 开始间隔复习</strong><small>词汇 + 语法 · 新卡与到期卡</small></span>
+            <b id="reviewDueCount">0</b>
+          </button>
+        </section>
         <section class="side-section">
           <p class="side-label">STEP 01 · CHOOSE A TOPIC</p>
           <h2>生活主题</h2>
@@ -60,7 +67,8 @@
             <li>看平假名，理解句子</li>
             <li>跟读一遍，再录音识别</li>
             <li>完成最后的听力小测</li>
-            <li>答错的题目会自动进入错题复习</li>
+            <li>答错的题目会自动进入错题复习
+            <li>词汇和语法按 10分钟、1天、3天、7天等间隔复习</li></li>
           </ol>
         </div>
       </aside>
