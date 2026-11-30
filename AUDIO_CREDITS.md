@@ -1,6 +1,9 @@
 # 真人日语发音 MP3 来源与许可
 
-本网站词汇卡片中的部分单词真人发音链接，来自 **Japanese vocabulary pronunciation audio** 项目。
+本网站的真人录音来自多个开放授权来源，按词条和短语分别标注录音者、来源页与许可：
+
+1. **Tofugu / WaniKani**：Japanese vocabulary pronunciation audio，CC BY-SA 4.0。
+2. **Wikimedia Commons · Lingua Libre**：日本语母语者贡献的单词与短语录音。Fukujinzuke、I JethroBT 的相关文件采用 CC BY 4.0；葵心、Higa4 的下列文件采用 CC0 1.0。每条录音的具体许可以对应 Commons 文件页为准。
 
 - **录音资料名称：** Japanese vocabulary pronunciation audio
 - **来源项目：** [tofugu/japanese-vocabulary-pronunciation-audio](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio)
@@ -10,7 +13,7 @@
 - **本网站使用方式：** 直接链接到来源仓库中的 MP3 文件；没有剪辑、变速或重新录制这些音频。
 - **声音说明：** 来源项目 README 说明录音混合了东京口音的日本男性专业配音，以及关西口音的日本女性业余录音；并非所有词条都由同一位录音者录制。
 
-使用、转载或再分发这些音频时，请保留上述署名、来源链接和 CC BY-SA 4.0 许可说明。许可仅针对来源项目提供的音频，不代表 Tofugu 或 WaniKani 为本学习网站背书。
+使用 Tofugu / WaniKani 录音时，请按 CC BY-SA 4.0 保留署名、来源链接并遵守相同方式共享要求；使用 CC BY 4.0 录音时，请保留录音者署名、来源链接和许可链接；CC0 录音可按 CC0 条款使用。许可仅适用于对应录音，不代表任何录音者或项目为本学习网站背书。
 
 ## 已接入的词条
 
@@ -281,3 +284,56 @@
 | いる | いる | N5 | [居る【いる】.mp3](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%B1%85%E3%82%8B%E3%80%90%E3%81%84%E3%82%8B%E3%80%91.mp3) |
 | つける | つける | N5 | [点ける【つける】.mp3](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%82%B9%E3%81%91%E3%82%8B%E3%80%90%E3%81%A4%E3%81%91%E3%82%8B%E3%80%91.mp3) |
 | おいしい | おいしい | N5 | [美味しい【おいしい】.mp3](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%90%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E3%80%91.mp3) |
+
+## 新增的 Wikimedia Commons 真人词汇录音
+
+以下录音为 Lingua Libre 贡献者上传的独立词汇发音。MP3 是 Wikimedia Commons 从原始 WAV 转码生成的版本；网站直接播放对应 MP3 转码文件。
+
+| 日语 | 平假名 | 级别 | 原始录音来源页 | 录音者 | 许可 |
+|---|---|---|---|---|---|
+| あなた | あなた | N5 | [LL-Q5287 (jpn)-Fukujinzuke-あなた.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%81%AA%E3%81%9F.wav) | Fukujinzuke | CC BY 4.0 |
+| おじいさん | おじいさん | N5 | [LL-Q5287 (jpn)-Fukujinzuke-おじいさん.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%98%E3%81%84%E3%81%95%E3%82%93.wav) | Fukujinzuke | CC BY 4.0 |
+| どこ | どこ | N5 | [LL-Q5287 (jpn)-Fukujinzuke-どこ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%93.wav) | Fukujinzuke | CC BY 4.0 |
+| いつ | いつ | N5 | [LL-Q5287 (jpn)-Fukujinzuke-いつ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%A4.wav) | Fukujinzuke | CC BY 4.0 |
+| どう | どう | N5 | [LL-Q5287 (jpn)-Fukujinzuke-どう.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%86.wav) | Fukujinzuke | CC BY 4.0 |
+| ゼロ | ぜろ | N5 | [LL-Q5287 (jpn)-Fukujinzuke-ゼロ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BC%E3%83%AD.wav) | Fukujinzuke | CC BY 4.0 |
+| 三月 | さんがつ | N5 | [LL-Q5287 (jpn)-葵心-三月.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E4%B8%89%E6%9C%88.wav) | 葵心 | CC0 1.0 |
+| 七月 | しちがつ | N5 | [LL-Q5287 (jpn)-Fukujinzuke-七月.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E4%B8%83%E6%9C%88.wav) | Fukujinzuke | CC BY 4.0 |
+| 十二月 | じゅうにがつ | N5 | [LL-Q5287 (jpn)-葵心-十二月.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E5%8D%81%E4%BA%8C%E6%9C%88.wav) | 葵心 | CC0 1.0 |
+| うち | うち | N5 | [LL-Q5287 (jpn)-Fukujinzuke-うち.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%86%E3%81%A1.wav) | Fukujinzuke | CC BY 4.0 |
+| コンビニ | こんびに | N5 | [LL-Q5287 (jpn)-葵心-コンビニ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B.wav) | 葵心 | CC0 1.0 |
+| レストラン | れすとらん | N5 | [LL-Q5287 (jpn)-Fukujinzuke-レストラン.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.wav) | Fukujinzuke | CC BY 4.0 |
+| ホテル | ほてる | N5 | [LL-Q5287 (jpn)-Higa4-ホテル.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav) | Higa4 | CC0 1.0 |
+| バス | ばす | N5 | [LL-Q5287 (jpn)-Fukujinzuke-バス.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%82%B9.wav) | Fukujinzuke | CC BY 4.0 |
+| りんご | りんご | N5 | [LL-Q5287 (jpn)-Fukujinzuke-りんご.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8A%E3%82%93%E3%81%94.wav) | Fukujinzuke | CC BY 4.0 |
+| バナナ | ばなな | N5 | [LL-Q5287 (jpn)-Fukujinzuke-バナナ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%83%8A%E3%83%8A.wav) | Fukujinzuke | CC BY 4.0 |
+| トマト | とまと | N5 | [LL-Q5287 (jpn)-Fukujinzuke-トマト.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav) | Fukujinzuke | CC BY 4.0 |
+| パソコン | ぱそこん | N5 | [LL-Q5287 (jpn)-Fukujinzuke-パソコン.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav) | Fukujinzuke | CC BY 4.0 |
+| カメラ | かめら | N5 | [LL-Q5287 (jpn)-Fukujinzuke-カメラ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%AB%E3%83%A1%E3%83%A9.wav) | Fukujinzuke | CC BY 4.0 |
+| ラジオ | らじお | N5 | [LL-Q5287 (jpn)-Fukujinzuke-ラジオ.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%A9%E3%82%B8%E3%82%AA.wav) | Fukujinzuke | CC BY 4.0 |
+| ドア | どあ | N5 | [LL-Q5287 (jpn)-Fukujinzuke-ドア.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%89%E3%82%A2.wav) | Fukujinzuke | CC BY 4.0 |
+| 鞄 | かばん | N5 | [LL-Q5287 (jpn)-Fukujinzuke-かばん.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8B%E3%81%B0%E3%82%93.wav) | Fukujinzuke | CC BY 4.0 |
+| ペン | ぺん | N5 | [LL-Q5287 (jpn)-Fukujinzuke-ペン.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%9A%E3%83%B3.wav) | Fukujinzuke | CC BY 4.0 |
+| する | する | N5 | [LL-Q5287 (jpn)-Fukujinzuke-する.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%82%8B.wav) | Fukujinzuke | CC BY 4.0 |
+| あげる | あげる | N5 | [LL-Q5287 (jpn)-I JethroBT-あげる.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-I_JethroBT-%E3%81%82%E3%81%92%E3%82%8B.wav) | I JethroBT | CC BY 4.0 |
+| くれる | くれる | N5 | [LL-Q5287 (jpn)-Fukujinzuke-くれる.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F%E3%82%8C%E3%82%8B.wav) | Fukujinzuke | CC BY 4.0 |
+| いい | いい | N5 | [LL-Q5287 (jpn)-Fukujinzuke-いい.wav](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%84.wav) | Fukujinzuke | CC BY 4.0 |
+
+## 日常生活短语真人 MP3
+
+以下短语录音与网站「日常生活表达」区域逐条对应。当前示例均为完整短语录音，不是将单词音频拼接而成。
+
+| 日语短语 | 读音 | 主题 | 来源页 | 录音者 | 许可 |
+|---|---|---|---|---|---|
+| おはようございます | おはようございます | 问候 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
+| こんにちは | こんにちは | 问候 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF.wav) | Fukujinzuke | CC BY 4.0 |
+| ありがとうございます | ありがとうございます | 礼貌表达 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
+| すみません | すみません | 礼貌表达 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav) | Fukujinzuke | CC BY 4.0 |
+| いただきます | いただきます | 餐饮 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
+| コーヒーを入れます | こーひーをいれます | 饮食／家务 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
+
+## 例句真人音频
+
+| 例句 | 来源页 | 录音者 | 许可 |
+|---|---|---|---|
+| コーヒーを入れます。 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
