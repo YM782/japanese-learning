@@ -642,18 +642,6 @@
           "rubyHtml": "こちらの<ruby>書類<rt>しょるい</rt></ruby>にご<ruby>記入<rt>きにゅう</rt></ruby>ください。"
         },
         {
-          "role": "银行职员",
-          "japanese": "ありがとうございます。こちらの書類にご記入ください。",
-          "reading": "ありがとうございます。こちらのしょるいにごきにゅうください。",
-          "meaning": "谢谢。请填写这份文件。",
-          "rubyHtml": "ありがとうございます。こちらの<ruby>書類<rt>しょるい</rt></ruby>にご<ruby>記入<rt>きにゅう</rt></ruby>ください。",
-          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
-          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
-          "audioSpeaker": "Fukujinzuke",
-          "audioLicense": "CC BY 4.0",
-          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
-        },
-        {
           "role": "你",
           "japanese": "分かりました。ここに住所を書けばいいですか。",
           "reading": "わかりました。ここにじゅうしょをかけばいいですか。",
