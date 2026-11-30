@@ -52,11 +52,8 @@
     "exampleReading": "まいあさ、がっこうへいきます。",
     "exampleZh": "我每天早上去学校。",
     "category": "地点",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Ja-gakk%C5%8D.oga/Ja-gakk%C5%8D.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-gakk%C5%8D.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%AD%A6%E6%A0%A1%E3%80%90%E3%81%8C%E3%81%A3%E3%81%93%E3%81%86%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "nihon",
@@ -111,11 +108,8 @@
     "exampleReading": "まいばん、ほんをよみます。",
     "exampleZh": "我每天晚上读书。",
     "category": "文具",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/Ja-WaniKaniTofuguMale-hon.oga/Ja-WaniKaniTofuguMale-hon.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-hon.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%9C%AC%E3%80%90%E3%81%BB%E3%82%93%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "mizu",
@@ -352,11 +346,8 @@
     "exampleReading": "きょうはしごとがありません。",
     "exampleZh": "我今天没有工作。",
     "category": "职业",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Ja-shigoto.ogg/Ja-shigoto.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-shigoto.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E4%BB%95%E4%BA%8B%E3%80%90%E3%81%97%E3%81%94%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "densha",
@@ -383,11 +374,8 @@
     "exampleReading": "えきでともだちをまちます。",
     "exampleZh": "我在车站等朋友。",
     "category": "交通",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/Ja-WaniKaniTofuguMale-eki.ogg/Ja-WaniKaniTofuguMale-eki.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-eki.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A7%85%E3%80%90%E3%81%88%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "tenki",
@@ -400,11 +388,8 @@
     "exampleReading": "きょうはてんきがいいです。",
     "exampleZh": "今天天气很好。",
     "category": "天气",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/Ja-WaniKaniTofuguMale-tenki.oga/Ja-WaniKaniTofuguMale-tenki.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-tenki.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%A9%E6%B0%97%E3%80%90%E3%81%A6%E3%82%93%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "nihongo",
@@ -597,11 +582,8 @@
     "example": "あの人は私の先生です。",
     "exampleReading": "あのひとはわたしのせんせいです。",
     "exampleZh": "那个人是我的老师。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Ja-hito.ogg/Ja-hito.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-hito.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E4%BA%BA%E3%80%90%E3%81%B2%E3%81%A8%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-003",
@@ -628,11 +610,8 @@
     "example": "あの女の人は医者です。",
     "exampleReading": "あのおんなのひとはいしゃです。",
     "exampleZh": "那位女士是医生。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Ja-on%27na.oga/Ja-on%27na.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-on%27na.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A5%B3%E3%80%90%E3%81%8A%E3%82%93%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-005",
@@ -1717,11 +1696,8 @@
     "example": "夜は家で日本語を勉強します。",
     "exampleReading": "よるはいえでにほんごをべんきょうします。",
     "exampleZh": "晚上在家学习日语。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Ja-WaniKaniTofuguMale-yoru.ogg/Ja-WaniKaniTofuguMale-yoru.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-yoru.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%A4%9C%E3%80%90%E3%82%88%E3%82%8B%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-085",
@@ -1816,11 +1792,8 @@
     "example": "今日は家でゆっくり休みます。",
     "exampleReading": "きょうはいえでゆっくりやすみます。",
     "exampleZh": "今天我在家好好休息。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Ja-WaniKaniTofuguMale-ie.oga/Ja-WaniKaniTofuguMale-ie.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-ie.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E5%AE%B6%E3%80%90%E3%81%84%E3%81%88%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-092",
@@ -2129,11 +2102,8 @@
     "example": "夏休みに海で泳ぎたいです。",
     "exampleReading": "なつやすみにうみでおよぎたいです。",
     "exampleZh": "暑假我想在海里游泳。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Ja-WaniKaniTofuguMale-umi.ogg/Ja-WaniKaniTofuguMale-umi.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-umi.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%B5%B7%E3%80%90%E3%81%86%E3%81%BF%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-115",
@@ -2174,11 +2144,8 @@
     "example": "今日は空が青くてきれいです。",
     "exampleReading": "きょうはそらがあおくてきれいです。",
     "exampleZh": "今天天空湛蓝，很漂亮。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/41/Ja-WaniKaniTofuguMale-sora.oga/Ja-WaniKaniTofuguMale-sora.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-sora.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%A9%BA%E3%80%90%E3%81%9D%E3%82%89%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-118",
@@ -2435,11 +2402,8 @@
     "example": "魚が好きで、よく食べます。",
     "exampleReading": "さかながすきで、よくたべます。",
     "exampleZh": "我喜欢鱼，经常吃。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a3/Ja-WaniKaniTofuguMale-sakana.oga/Ja-WaniKaniTofuguMale-sakana.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-sakana.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%AD%9A%E3%80%90%E3%81%95%E3%81%8B%E3%81%AA%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-137",
@@ -2568,11 +2532,8 @@
     "example": "食事のあとでお茶を飲みます。",
     "exampleReading": "しょくじのあとでおちゃをのみます。",
     "exampleZh": "吃完饭后我喝茶。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Ja-WaniKaniTofuguMale-ocha.oga/Ja-WaniKaniTofuguMale-ocha.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-ocha.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E3%81%8A%E8%8C%B6%E3%80%90%E3%81%8A%E3%81%A1%E3%82%83%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-147",
@@ -2749,11 +2710,8 @@
     "example": "本を読むときは眼鏡をかけます。",
     "exampleReading": "ほんをよむときはめがねをかけます。",
     "exampleZh": "读书的时候我戴眼镜。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f3/Ja-megane.ogg/Ja-megane.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-megane.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%9C%BC%E9%8F%A1%E3%80%90%E3%82%81%E3%81%8C%E3%81%AD%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-160",
@@ -3046,11 +3004,8 @@
     "example": "朝、顔を洗ってから出かけます。",
     "exampleReading": "あさ、かおをあらってからでかけます。",
     "exampleZh": "早上洗完脸再出门。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Ja-WaniKaniTofuguMale-kao.oga/Ja-WaniKaniTofuguMale-kao.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-kao.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%A1%94%E3%80%90%E3%81%8B%E3%81%8A%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-182",
@@ -3217,11 +3172,8 @@
     "example": "冬になると、この町にも雪が降ります。",
     "exampleReading": "ふゆになると、このまちにもゆきがふります。",
     "exampleZh": "一到冬天，这个城镇也会下雪。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Ja-WaniKaniTofuguMale-yuki.ogg/Ja-WaniKaniTofuguMale-yuki.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-yuki.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%9B%AA%E3%80%90%E3%82%86%E3%81%8D%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-194",
@@ -3346,11 +3298,8 @@
     "example": "山の上から星がよく見えます。",
     "exampleReading": "やまのうえからほしがよくみえます。",
     "exampleZh": "从山上可以清楚地看到星星。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Ja-hoshi.ogg/Ja-hoshi.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-hoshi.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E6%98%9F%E3%80%90%E3%81%BB%E3%81%97%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-203",
@@ -3363,11 +3312,8 @@
     "example": "近所の犬は毎朝元気に走っています。",
     "exampleReading": "きんじょのいぬはまいあさげんきにはしっています。",
     "exampleZh": "附近的狗每天早上都精神十足地奔跑。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Ja-WaniKaniTofuguMale-inu.oga/Ja-WaniKaniTofuguMale-inu.oga.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-WaniKaniTofuguMale-inu.oga",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E7%8A%AC%E3%80%90%E3%81%84%E3%81%AC%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-204",
@@ -4134,11 +4080,8 @@
     "example": "この漢字は難しいので、何度も練習します。",
     "exampleReading": "このかんじはむずかしいので、なんどもれんしゅうします。",
     "exampleZh": "这个汉字很难，所以我要反复练习。",
-    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Ja-muzukashii.ogg/Ja-muzukashii.ogg.mp3",
-    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0",
-    "audioPage": "https://commons.wikimedia.org/wiki/File:Ja-muzukashii.ogg",
-    "audioSource": "Tofugu and WaniKani via Wikimedia Commons",
-    "audioLicense": "CC BY-SA 4.0"
+    "audioUrl": "https://raw.githubusercontent.com/tofugu/japanese-vocabulary-pronunciation-audio/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3/%E9%9B%A3%E3%81%97%E3%81%84%E3%80%90%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84%E3%80%91.mp3",
+    "audioAttribution": "Tofugu and WaniKani — CC BY-SA 4.0"
   },
   {
     "id": "n5-core-260",
