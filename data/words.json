@@ -569,7 +569,14 @@
     "category": "人物",
     "example": "あなたの名前を教えてください。",
     "exampleReading": "あなたのなまえをおしえてください。",
-    "exampleZh": "请告诉我你的名字。"
+    "exampleZh": "请告诉我你的名字。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%81%AA%E3%81%9F.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%81%AA%E3%81%9F.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%81%AA%E3%81%9F.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-あなた.wav"
   },
   {
     "id": "n5-core-002",
@@ -749,7 +756,14 @@
     "category": "家庭",
     "example": "おじいさんは毎朝公園を歩きます。",
     "exampleReading": "おじいさんはまいあさこうえんをあるきます。",
-    "exampleZh": "爷爷每天早上在公园散步。"
+    "exampleZh": "爷爷每天早上在公园散步。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/07/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%98%E3%81%84%E3%81%95%E3%82%93.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%98%E3%81%84%E3%81%95%E3%82%93.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8A%E3%81%98%E3%81%84%E3%81%95%E3%82%93.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-おじいさん.wav"
   },
   {
     "id": "n5-core-015",
@@ -856,7 +870,14 @@
     "category": "疑问",
     "example": "駅はどこですか。",
     "exampleReading": "えきはどこですか。",
-    "exampleZh": "车站在哪里？"
+    "exampleZh": "车站在哪里？",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%93.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%93.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%93.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-どこ.wav"
   },
   {
     "id": "n5-core-023",
@@ -882,7 +903,14 @@
     "category": "疑问",
     "example": "日本へはいつ行きますか。",
     "exampleReading": "にほんへはいついきますか。",
-    "exampleZh": "你什么时候去日本？"
+    "exampleZh": "你什么时候去日本？",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/81/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%A4.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%A4.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%A4.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-いつ.wav"
   },
   {
     "id": "n5-core-025",
@@ -894,7 +922,14 @@
     "category": "疑问",
     "example": "日本の生活はどうですか。",
     "exampleReading": "にほんのせいかつはどうですか。",
-    "exampleZh": "日本的生活怎么样？"
+    "exampleZh": "日本的生活怎么样？",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%86.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%86.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%A9%E3%81%86.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-どう.wav"
   },
   {
     "id": "n5-core-026",
@@ -974,7 +1009,14 @@
     "category": "数字",
     "example": "電話番号の最初はゼロです。",
     "exampleReading": "でんわばんごうのさいしょはぜろです。",
-    "exampleZh": "电话号码的开头是零。"
+    "exampleZh": "电话号码的开头是零。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BC%E3%83%AD.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BC%E3%83%AD.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%BC%E3%83%AD.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-ゼロ.wav"
   },
   {
     "id": "n5-core-032",
@@ -1444,7 +1486,14 @@
     "category": "时间",
     "example": "三月に友達が卒業します。",
     "exampleReading": "さんがつにともだちがそつぎょうします。",
-    "exampleZh": "朋友三月毕业。"
+    "exampleZh": "朋友三月毕业。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E4%B8%89%E6%9C%88.wav/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E4%B8%89%E6%9C%88.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E4%B8%89%E6%9C%88.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "葵心",
+    "audioLicense": "CC0 1.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-葵心-三月.wav"
   },
   {
     "id": "n5-core-066",
@@ -1498,7 +1547,14 @@
     "category": "时间",
     "example": "七月から夏休みです。",
     "exampleReading": "しちがつからなつやすみです。",
-    "exampleZh": "从七月开始放暑假。"
+    "exampleZh": "从七月开始放暑假。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/LL-Q5287_(jpn)-Fukujinzuke-%E4%B8%83%E6%9C%88.wav/LL-Q5287_(jpn)-Fukujinzuke-%E4%B8%83%E6%9C%88.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E4%B8%83%E6%9C%88.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-七月.wav"
   },
   {
     "id": "n5-core-070",
@@ -1560,7 +1616,14 @@
     "category": "时间",
     "example": "十二月は仕事が忙しいです。",
     "exampleReading": "じゅうにがつはしごとがいそがしいです。",
-    "exampleZh": "十二月工作很忙。"
+    "exampleZh": "十二月工作很忙。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ac/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E5%8D%81%E4%BA%8C%E6%9C%88.wav/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E5%8D%81%E4%BA%8C%E6%9C%88.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E5%8D%81%E4%BA%8C%E6%9C%88.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "葵心",
+    "audioLicense": "CC0 1.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-葵心-十二月.wav"
   },
   {
     "id": "n5-core-075",
@@ -1808,7 +1871,14 @@
     "category": "地点",
     "example": "今日はうちで映画を見ます。",
     "exampleReading": "きょうはうちでえいがをみます。",
-    "exampleZh": "我今天在家看电影。"
+    "exampleZh": "我今天在家看电影。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%86%E3%81%A1.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%86%E3%81%A1.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%86%E3%81%A1.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-うち.wav"
   },
   {
     "id": "n5-core-093",
@@ -1998,7 +2068,14 @@
     "category": "地点",
     "example": "帰りにコンビニで水を買います。",
     "exampleReading": "かえりにこんびにでみずをかいます。",
-    "exampleZh": "回去时我会在便利店买水。"
+    "exampleZh": "回去时我会在便利店买水。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B.wav/LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E8%91%B5%E5%BF%83-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "葵心",
+    "audioLicense": "CC0 1.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-葵心-コンビニ.wav"
   },
   {
     "id": "n5-core-107",
@@ -2010,7 +2087,14 @@
     "category": "地点",
     "example": "近くのレストランで昼ご飯を食べましょう。",
     "exampleReading": "ちかくのれすとらんでひるごはんをたべましょう。",
-    "exampleZh": "我们去附近的餐厅吃午饭吧。"
+    "exampleZh": "我们去附近的餐厅吃午饭吧。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-レストラン.wav"
   },
   {
     "id": "n5-core-108",
@@ -2036,7 +2120,14 @@
     "category": "地点",
     "example": "駅の近くのホテルに泊まりました。",
     "exampleReading": "えきのちかくのほてるにとまりました。",
-    "exampleZh": "我住在车站附近的酒店。"
+    "exampleZh": "我住在车站附近的酒店。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/LL-Q5287_(jpn)-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav/LL-Q5287_(jpn)-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Higa4-%E3%83%9B%E3%83%86%E3%83%AB.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Higa4",
+    "audioLicense": "CC0 1.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Higa4-ホテル.wav"
   },
   {
     "id": "n5-core-110",
@@ -2243,7 +2334,14 @@
     "category": "交通",
     "example": "毎朝、バスで学校へ行きます。",
     "exampleReading": "まいあさ、ばすでがっこうへいきます。",
-    "exampleZh": "我每天早上坐公交车去学校。"
+    "exampleZh": "我每天早上坐公交车去学校。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%82%B9.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%82%B9.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%82%B9.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-バス.wav"
   },
   {
     "id": "n5-core-125",
@@ -2447,7 +2545,14 @@
     "category": "饮食",
     "example": "りんごを一つください。",
     "exampleReading": "りんごをひとつください。",
-    "exampleZh": "请给我一个苹果。"
+    "exampleZh": "请给我一个苹果。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8A%E3%82%93%E3%81%94.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8A%E3%82%93%E3%81%94.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%8A%E3%82%93%E3%81%94.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-りんご.wav"
   },
   {
     "id": "n5-core-140",
@@ -2471,7 +2576,14 @@
     "category": "饮食",
     "example": "朝、バナナを一本食べました。",
     "exampleReading": "あさ、ばななをいっぽんたべました。",
-    "exampleZh": "早上我吃了一根香蕉。"
+    "exampleZh": "早上我吃了一根香蕉。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%83%8A%E3%83%8A.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%83%8A%E3%83%8A.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%90%E3%83%8A%E3%83%8A.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-バナナ.wav"
   },
   {
     "id": "n5-core-142",
@@ -2495,7 +2607,14 @@
     "category": "饮食",
     "example": "サラダにトマトを入れます。",
     "exampleReading": "さらだにとまとをいれます。",
-    "exampleZh": "我在沙拉里放西红柿。"
+    "exampleZh": "我在沙拉里放西红柿。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%88%E3%83%9E%E3%83%88.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-トマト.wav"
   },
   {
     "id": "n5-core-144",
@@ -2561,9 +2680,12 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "朝はコーヒーを一杯飲みます。",
-    "exampleReading": "あさはこーひーをいっぱいのみます。",
-    "exampleZh": "早上我喝一杯咖啡。"
+    "example": "コーヒーを入れます。",
+    "exampleReading": "こーひーをいれます。",
+    "exampleZh": "我来泡咖啡。",
+    "exampleAudioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav.mp3",
+    "exampleAudioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav",
+    "exampleAudioSourceLabel": "Wikimedia Commons · Lingua Libre"
   },
   {
     "id": "n5-core-149",
@@ -2769,7 +2891,14 @@
     "category": "电子产品",
     "example": "仕事で毎日パソコンを使います。",
     "exampleReading": "しごとでまいにちぱそこんをつかいます。",
-    "exampleZh": "工作中我每天都用电脑。"
+    "exampleZh": "工作中我每天都用电脑。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-パソコン.wav"
   },
   {
     "id": "n5-core-164",
@@ -2781,7 +2910,14 @@
     "category": "电子产品",
     "example": "旅行にカメラを持って行きます。",
     "exampleReading": "りょこうにかめらをもっていきます。",
-    "exampleZh": "旅行时我会带上相机。"
+    "exampleZh": "旅行时我会带上相机。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%AB%E3%83%A1%E3%83%A9.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%82%AB%E3%83%A1%E3%83%A9.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%AB%E3%83%A1%E3%83%A9.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-カメラ.wav"
   },
   {
     "id": "n5-core-165",
@@ -2805,7 +2941,14 @@
     "category": "电子产品",
     "example": "朝、ラジオでニュースを聞きます。",
     "exampleReading": "あさ、らじおでにゅーすをききます。",
-    "exampleZh": "早上我通过收音机听新闻。"
+    "exampleZh": "早上我通过收音机听新闻。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%A9%E3%82%B8%E3%82%AA.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%A9%E3%82%B8%E3%82%AA.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%A9%E3%82%B8%E3%82%AA.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-ラジオ.wav"
   },
   {
     "id": "n5-core-167",
@@ -2845,7 +2988,14 @@
     "category": "家具",
     "example": "部屋のドアを閉めてください。",
     "exampleReading": "へやのどあをしめてください。",
-    "exampleZh": "请把房间的门关上。"
+    "exampleZh": "请把房间的门关上。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%89%E3%82%A2.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%89%E3%82%A2.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%89%E3%82%A2.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-ドア.wav"
   },
   {
     "id": "n5-core-170",
@@ -2885,7 +3035,14 @@
     "category": "日用品",
     "example": "この鞄は軽くて使いやすいです。",
     "exampleReading": "このかばんはかるくてつかいやすいです。",
-    "exampleZh": "这个包很轻，也很好用。"
+    "exampleZh": "这个包很轻，也很好用。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8B%E3%81%B0%E3%82%93.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8B%E3%81%B0%E3%82%93.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8B%E3%81%B0%E3%82%93.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-かばん.wav"
   },
   {
     "id": "n5-core-173",
@@ -2925,7 +3082,14 @@
     "category": "文具",
     "example": "黒いペンを一本貸してください。",
     "exampleReading": "くろいぺんをいっぽんかしてください。",
-    "exampleZh": "请借我一支黑色的笔。"
+    "exampleZh": "请借我一支黑色的笔。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%9A%E3%83%B3.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%83%9A%E3%83%B3.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%83%9A%E3%83%B3.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-ペン.wav"
   },
   {
     "id": "n5-core-176",
@@ -3355,7 +3519,14 @@
     "category": "动词",
     "example": "週末は家で料理をします。",
     "exampleReading": "しゅうまつはいえでりょうりをします。",
-    "exampleZh": "周末我在家做饭。"
+    "exampleZh": "周末我在家做饭。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%82%8B.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%82%8B.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%82%8B.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-する.wav"
   },
   {
     "id": "n5-core-207",
@@ -3882,7 +4053,14 @@
     "category": "动词",
     "example": "妹にかわいいノートをあげました。",
     "exampleReading": "いもうとにかわいいのーとをあげました。",
-    "exampleZh": "我送给妹妹一本可爱的笔记本。"
+    "exampleZh": "我送给妹妹一本可爱的笔记本。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/LL-Q5287_(jpn)-I_JethroBT-%E3%81%82%E3%81%92%E3%82%8B.wav/LL-Q5287_(jpn)-I_JethroBT-%E3%81%82%E3%81%92%E3%82%8B.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-I_JethroBT-%E3%81%82%E3%81%92%E3%82%8B.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "I JethroBT",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-I JethroBT-あげる.wav"
   },
   {
     "id": "n5-core-245",
@@ -3894,7 +4072,14 @@
     "category": "动词",
     "example": "友達が駅まで車で送ってくれました。",
     "exampleReading": "ともだちがえきまでくるまでおくってくれました。",
-    "exampleZh": "朋友开车送我到了车站。"
+    "exampleZh": "朋友开车送我到了车站。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F%E3%82%8C%E3%82%8B.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F%E3%82%8C%E3%82%8B.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%8F%E3%82%8C%E3%82%8B.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-くれる.wav"
   },
   {
     "id": "n5-core-246",
@@ -3948,7 +4133,14 @@
     "category": "形容词",
     "example": "この本はとてもいいです。",
     "exampleReading": "このほんはとてもいいです。",
-    "exampleZh": "这本书非常好。"
+    "exampleZh": "这本书非常好。",
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%84.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%84.wav.mp3",
+    "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%84%E3%81%84.wav",
+    "audioSource": "Wikimedia Commons / Lingua Libre",
+    "audioSourceLabel": "Wikimedia Commons · Lingua Libre",
+    "audioSpeaker": "Fukujinzuke",
+    "audioLicense": "CC BY 4.0",
+    "audioOriginalFile": "LL-Q5287 (jpn)-Fukujinzuke-いい.wav"
   },
   {
     "id": "n5-core-250",
