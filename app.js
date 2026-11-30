@@ -1,0 +1,308 @@
+const $ = (id) => document.getElementById(id);
+const KEYS = {
+  custom: "jp_cards_custom_v1",
+  progress: "jp_cards_progress_v1"
+};
+
+function readStore(key, fallback) {
+  try {
+    const value = localStorage.getItem(key);
+    return value ? JSON.parse(value) : fallback;
+  } catch (error) {
+    return fallback;
+  }
+}
+function writeStore(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); }
+  catch (error) { console.warn("Unable to save local study data", error); }
+}
+
+let baseWords = [];
+let customWords = readStore(KEYS.custom, []);
+let progress = readStore(KEYS.progress, { known: [], favorites: [] });
+let levelFilter = "all";
+let statusFilter = "all";
+let searchTerm = "";
+let visibleWords = [];
+let currentId = null;
+
+function allWords() {
+  return baseWords.concat(customWords);
+}
+function isKnown(id) {
+  return progress.known.includes(id);
+}
+function isFavorite(id) {
+  return progress.favorites.includes(id);
+}
+function levelName(level) {
+  if (level === "extra") return "拓展";
+  return level || "自定义";
+}
+function filteredWords() {
+  let list = allWords();
+  if (levelFilter !== "all") list = list.filter((word) => word.level === levelFilter);
+  if (statusFilter === "known") list = list.filter((word) => isKnown(word.id));
+  if (statusFilter === "unknown") list = list.filter((word) => !isKnown(word.id));
+  if (statusFilter === "favorites") list = list.filter((word) => isFavorite(word.id));
+  if (searchTerm) {
+    const q = searchTerm.toLocaleLowerCase();
+    list = list.filter((word) => [
+      word.word, word.reading, word.meaning, word.pos,
+      word.example, word.exampleReading, word.exampleZh
+    ].join(" ").toLocaleLowerCase().includes(q));
+  }
+  return list;
+}
+function saveProgress() {
+  writeStore(KEYS.progress, progress);
+}
+function updateStats() {
+  const words = allWords();
+  const knownCount = words.filter((word) => isKnown(word.id)).length;
+  const favoriteCount = words.filter((word) => isFavorite(word.id)).length;
+  const percent = words.length ? Math.round(knownCount / words.length * 100) : 0;
+  $("statTotal").textContent = words.length;
+  $("statKnown").textContent = knownCount;
+  $("statFavorites").textContent = favoriteCount;
+  $("statPercent").textContent = percent + "%";
+  $("statProgressText").textContent = percent === 100 ? "全部掌握，太棒了！" : "一步一步积累";
+}
+function updateDeckProgress() {
+  const knownCount = visibleWords.filter((word) => isKnown(word.id)).length;
+  const total = visibleWords.length;
+  $("deckProgress").style.width = (total ? knownCount / total * 100 : 0) + "%";
+  $("progressLabel").textContent = knownCount + " / " + total + " 已掌握";
+}
+function setText(id, value) {
+  $(id).textContent = value || "";
+}
+function renderCard() {
+  const word = visibleWords.find((item) => item.id === currentId);
+  if (!word) {
+    $("emptyState").hidden = false;
+    $("flashcard").hidden = true;
+    $("currentCounter").textContent = "没有匹配的词汇";
+    $("listCount").textContent = "0 个词汇";
+    $("wordList").replaceChildren();
+    return;
+  }
+  $("emptyState").hidden = true;
+  $("flashcard").hidden = false;
+  $("cardInner").classList.remove("is-flipped");
+  const index = visibleWords.findIndex((item) => item.id === currentId);
+  setText("currentCounter", (index + 1) + " / " + visibleWords.length);
+  setText("levelBadge", levelName(word.level));
+  setText("wordMain", word.word);
+  setText("wordReading", word.reading);
+  setText("wordMeaning", word.meaning);
+  setText("wordPos", word.pos || "词汇");
+  setText("exampleJapanese", word.example || "暂无例句");
+  setText("exampleReading", word.exampleReading || "");
+  setText("exampleChinese", word.exampleZh || "");
+  $("favoriteButton").classList.toggle("is-active", isFavorite(word.id));
+  $("favoriteButton").textContent = isFavorite(word.id) ? "★ 已收藏" : "☆ 收藏";
+  $("knownButton").classList.toggle("is-active", isKnown(word.id));
+  $("knownButton").textContent = isKnown(word.id) ? "✓ 已掌握" : "✓ 我掌握了";
+  updateDeckProgress();
+}
+function renderWordList() {
+  const container = $("wordList");
+  container.replaceChildren();
+  $("listCount").textContent = visibleWords.length + " 个词汇";
+  visibleWords.forEach((word) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "word-row";
+    const main = document.createElement("span");
+    main.className = "word-row-main";
+    main.textContent = word.word;
+    const reading = document.createElement("span");
+    reading.className = "word-row-reading";
+    reading.textContent = word.reading;
+    main.appendChild(reading);
+    const meaning = document.createElement("span");
+    meaning.className = "word-row-meaning";
+    meaning.textContent = word.meaning;
+    const level = document.createElement("span");
+    level.className = "word-row-level";
+    level.textContent = levelName(word.level);
+    const state = document.createElement("span");
+    state.className = "word-row-status";
+    state.textContent = isKnown(word.id) ? "✓" : (isFavorite(word.id) ? "★" : "");
+    button.append(main, meaning, level, state);
+    button.addEventListener("click", () => {
+      currentId = word.id;
+      render();
+      $("flashcard").scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    container.appendChild(button);
+  });
+}
+function render() {
+  visibleWords = filteredWords();
+  if (!visibleWords.some((word) => word.id === currentId)) {
+    currentId = visibleWords.length ? visibleWords[0].id : null;
+  }
+  updateStats();
+  renderCard();
+  renderWordList();
+}
+function moveCard(direction) {
+  if (!visibleWords.length) return;
+  let index = visibleWords.findIndex((word) => word.id === currentId);
+  index = (index + direction + visibleWords.length) % visibleWords.length;
+  currentId = visibleWords[index].id;
+  renderCard();
+}
+function flipCard() {
+  if (visibleWords.length) $("cardInner").classList.toggle("is-flipped");
+}
+function playJapanese(text) {
+  if (!text) return;
+  if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+    setText("voiceStatus", "当前浏览器不支持语音朗读。请使用最新版 Chrome 或 Edge。");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = "ja-JP";
+  utterance.rate = 0.86;
+  utterance.pitch = 1;
+  const voices = window.speechSynthesis.getVoices();
+  const japaneseVoice = voices.find((voice) => voice.lang && voice.lang.toLowerCase().startsWith("ja"));
+  if (japaneseVoice) {
+    utterance.voice = japaneseVoice;
+    setText("voiceStatus", "当前日语语音：" + japaneseVoice.name);
+  } else {
+    setText("voiceStatus", "没有检测到日语语音。浏览器仍会尝试朗读；如发音不正确，请在 Windows 安装日语语音包。");
+  }
+  window.speechSynthesis.speak(utterance);
+}
+function toggleItem(listName, id) {
+  const list = progress[listName];
+  progress[listName] = list.includes(id) ? list.filter((item) => item !== id) : list.concat(id);
+  saveProgress();
+  render();
+}
+function bindEvents() {
+  $("searchInput").addEventListener("input", (event) => {
+    searchTerm = event.target.value.trim();
+    render();
+  });
+  $("levelSelect").addEventListener("change", (event) => {
+    levelFilter = event.target.value;
+    render();
+  });
+  document.querySelectorAll("[data-status]").forEach((button) => {
+    button.addEventListener("click", () => {
+      statusFilter = button.dataset.status;
+      document.querySelectorAll("[data-status]").forEach((item) => item.classList.toggle("active", item === button));
+      render();
+    });
+  });
+  $("prevButton").addEventListener("click", () => moveCard(-1));
+  $("nextButton").addEventListener("click", () => moveCard(1));
+  $("flipButton").addEventListener("click", flipCard);
+  $("backFlipButton").addEventListener("click", flipCard);
+  $("flashcard").addEventListener("click", (event) => {
+    if (event.target.closest("button")) return;
+    flipCard();
+  });
+  $("speakWord").addEventListener("click", () => {
+    const word = visibleWords.find((item) => item.id === currentId);
+    if (word) playJapanese(word.reading);
+  });
+  $("speakExample").addEventListener("click", () => {
+    const word = visibleWords.find((item) => item.id === currentId);
+    if (word && word.example) playJapanese(word.example);
+  });
+  $("favoriteButton").addEventListener("click", () => {
+    if (currentId) toggleItem("favorites", currentId);
+  });
+  $("knownButton").addEventListener("click", () => {
+    if (currentId) toggleItem("known", currentId);
+  });
+  $("addForm").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const form = new FormData(event.currentTarget);
+    const word = {
+      id: "custom-" + Date.now(),
+      word: String(form.get("word") || "").trim(),
+      reading: String(form.get("reading") || "").trim(),
+      meaning: String(form.get("meaning") || "").trim(),
+      level: String(form.get("level") || "extra"),
+      pos: String(form.get("pos") || "词汇").trim(),
+      example: String(form.get("example") || "").trim(),
+      exampleReading: String(form.get("exampleReading") || "").trim(),
+      exampleZh: String(form.get("exampleZh") || "").trim()
+    };
+    if (!word.word || !word.reading || !word.meaning) return;
+    const duplicate = allWords().some((item) => item.word === word.word && item.reading === word.reading);
+    if (duplicate) {
+      alert("这个单词已经在词库中了。");
+      return;
+    }
+    customWords.push(word);
+    writeStore(KEYS.custom, customWords);
+    event.currentTarget.reset();
+    levelFilter = "all";
+    statusFilter = "all";
+    $("levelSelect").value = "all";
+    document.querySelectorAll("[data-status]").forEach((item) => item.classList.toggle("active", item.dataset.status === "all"));
+    $("searchInput").value = "";
+    searchTerm = "";
+    currentId = word.id;
+    render();
+    $("flashcard").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+  $("exportButton").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(customWords, null, 2)], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "japanese-custom-words.json";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  });
+  document.addEventListener("keydown", (event) => {
+    const tag = document.activeElement && document.activeElement.tagName;
+    if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+    if (event.code === "ArrowRight") moveCard(1);
+    if (event.code === "ArrowLeft") moveCard(-1);
+    if (event.code === "Space") {
+      event.preventDefault();
+      flipCard();
+    }
+  });
+}
+function updateVoiceStatus() {
+  if (!("speechSynthesis" in window)) {
+    setText("voiceStatus", "当前浏览器不支持语音朗读，请使用最新版 Chrome 或 Edge。");
+    return;
+  }
+  const voices = window.speechSynthesis.getVoices();
+  const japaneseVoices = voices.filter((voice) => voice.lang && voice.lang.toLowerCase().startsWith("ja"));
+  if (japaneseVoices.length) {
+    setText("voiceStatus", "已检测到日语语音：" + japaneseVoices[0].name + "。点击喇叭即可播放。");
+  } else {
+    setText("voiceStatus", "尚未检测到日语语音。可在 Windows 设置中安装日语语音，或检查浏览器语音支持。");
+  }
+}
+async function init() {
+  try {
+    const response = await fetch("./data/words.json");
+    if (!response.ok) throw new Error("Vocabulary data could not be loaded");
+    baseWords = await response.json();
+  } catch (error) {
+    baseWords = [];
+    setText("voiceStatus", "词库加载失败，请刷新页面或检查网络连接。");
+  }
+  bindEvents();
+  updateVoiceStatus();
+  if ("speechSynthesis" in window) window.speechSynthesis.onvoiceschanged = updateVoiceStatus;
+  render();
+}
+init();
