@@ -1,5 +1,6 @@
 const $ = (id) => document.getElementById(id);
 const STORAGE_KEY = "jp_life_scenarios_progress_v1";
+const DAILY_GOAL = 3;
 let studyData = null;
 let activeCategory = "family";
 let activeSceneId = null;
@@ -9,17 +10,50 @@ let playbackToken = 0;
 let activeRecognition = null;
 let progress = readProgress();
 
+function todayKey(date = new Date()) {
+  return date.getFullYear() + "-" + String(date.getMonth() + 1).padStart(2, "0") + "-" + String(date.getDate()).padStart(2, "0");
+}
 function readProgress() {
   try {
     const value = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-    return { completed: Array.isArray(value.completed) ? value.completed : [] };
+    return {
+      completed: Array.isArray(value.completed) ? value.completed : [],
+      mistakes: Array.isArray(value.mistakes) ? value.mistakes : [],
+      activityDates: Array.isArray(value.activityDates) ? value.activityDates : [],
+      todayCompletions: value.todayCompletions && typeof value.todayCompletions === "object" ? value.todayCompletions : {}
+    };
   } catch {
-    return { completed: [] };
+    return { completed: [], mistakes: [], activityDates: [], todayCompletions: {} };
   }
 }
 function saveProgress() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progress)); }
   catch (error) { console.warn("Unable to save scenario progress", error); }
+}
+function recordActivity() {
+  const today = todayKey();
+  if (!progress.activityDates.includes(today)) progress.activityDates.push(today);
+}
+function recordTodayCompletion(sceneId, done) {
+  const today = todayKey();
+  const ids = new Set(progress.todayCompletions[today] || []);
+  if (done) ids.add(sceneId);
+  else ids.delete(sceneId);
+  progress.todayCompletions[today] = Array.from(ids);
+}
+function getTodayCount() {
+  return new Set(progress.todayCompletions[todayKey()] || []).size;
+}
+function getStreak() {
+  const dates = new Set(progress.activityDates);
+  const cursor = new Date();
+  if (!dates.has(todayKey(cursor))) cursor.setDate(cursor.getDate() - 1);
+  let streak = 0;
+  while (dates.has(todayKey(cursor))) {
+    streak++;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return streak;
 }
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (char) => ({
@@ -30,6 +64,7 @@ function currentScene() {
   return studyData.scenes.find((scene) => scene.id === activeSceneId) || null;
 }
 function filteredScenes() {
+  if (activeCategory === "mistakes") return studyData.scenes.filter((scene) => progress.mistakes.includes(scene.id));
   return studyData.scenes.filter((scene) => activeCategory === "all" || scene.category === activeCategory);
 }
 function updateStats() {
@@ -40,17 +75,22 @@ function updateStats() {
   $("statLines").textContent = totalLines;
   $("statCompleted").textContent = completed;
   $("statPercent").textContent = totalScenes ? Math.round(completed / totalScenes * 100) + "%" : "0%";
+  $("statToday").textContent = Math.min(getTodayCount(), DAILY_GOAL) + "/" + DAILY_GOAL;
+  $("statStreak").textContent = getStreak() + "天";
 }
 function renderCategories() {
   const container = $("categoryTabs");
-  container.innerHTML = studyData.categories.map((category) => {
+  const categoriesHtml = studyData.categories.map((category) => {
     const count = studyData.scenes.filter((scene) => scene.category === category.id).length;
-    return `<button class="category-button ${activeCategory === category.id ? "active" : ""}" type="button" data-category="${escapeHtml(category.id)}">
-      <span class="category-icon">${escapeHtml(category.icon)}</span>
-      <span>${escapeHtml(category.label)}</span>
-      <span class="scene-count">${count}</span>
-    </button>`;
+    return '<button class="category-button ' + (activeCategory === category.id ? "active" : "") + '" type="button" data-category="' + escapeHtml(category.id) + '">' +
+      '<span class="category-icon">' + escapeHtml(category.icon) + '</span>' +
+      '<span>' + escapeHtml(category.label) + '</span>' +
+      '<span class="scene-count">' + count + '</span></button>';
   }).join("");
+  const mistakeCount = progress.mistakes.filter((id) => studyData.scenes.some((scene) => scene.id === id)).length;
+  const reviewHtml = '<button class="category-button review-button ' + (activeCategory === "mistakes" ? "active" : "") + '" type="button" data-category="mistakes">' +
+    '<span class="category-icon">🧠</span><span>错题复习</span><span class="scene-count">' + mistakeCount + '</span></button>';
+  container.innerHTML = categoriesHtml + reviewHtml;
   container.querySelectorAll("[data-category]").forEach((button) => {
     button.addEventListener("click", () => {
       activeCategory = button.dataset.category;
@@ -64,12 +104,17 @@ function renderCategories() {
 function renderSceneList() {
   const container = $("sceneList");
   const scenes = filteredScenes();
+  if (!scenes.length) {
+    container.innerHTML = activeCategory === "mistakes"
+      ? '<div class="scene-list-empty">目前没有待复习错题。答错听力题后，这里会自动收集。</div>'
+      : '<div class="scene-list-empty">这个主题暂时没有课程。</div>';
+    return;
+  }
   container.innerHTML = scenes.map((scene) => {
     const done = progress.completed.includes(scene.id);
-    return `<button type="button" class="scene-button ${activeSceneId === scene.id ? "active" : ""}" data-scene="${escapeHtml(scene.id)}">
-      <span class="scene-title">${escapeHtml(scene.title)}</span>
-      <span class="done-mark">${done ? "✓" : ""}</span>
-    </button>`;
+    return '<button type="button" class="scene-button ' + (activeSceneId === scene.id ? "active" : "") + '" data-scene="' + escapeHtml(scene.id) + '">' +
+      '<span class="scene-title">' + escapeHtml(scene.title) + '</span>' +
+      '<span class="done-mark">' + (done ? "✓" : "") + '</span></button>';
   }).join("");
   container.querySelectorAll("[data-scene]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -83,60 +128,67 @@ function renderScene() {
   const scene = currentScene();
   const container = $("sceneContent");
   if (!scene) {
-    container.innerHTML = '<div class="empty-state">这个主题暂时没有场景。</div>';
+    container.innerHTML = '<div class="empty-state">' +
+      (activeCategory === "mistakes" ? "错题本暂时是空的。继续完成听力测试，答错的题目会自动出现在这里。" : "这个主题暂时没有场景。") +
+      '<p><button type="button" class="next-button" id="backToTopics">返回生活主题</button></p></div>';
+    const back = $("backToTopics");
+    if (back) back.addEventListener("click", () => {
+      activeCategory = "family";
+      activeSceneId = studyData.scenes[0]?.id || null;
+      renderCategories(); renderSceneList(); renderScene();
+    });
     return;
   }
   const done = progress.completed.includes(scene.id);
   const lines = scene.lines.map((line, index) => {
     const japanese = line.rubyHtml || escapeHtml(line.japanese);
     const nativeAudio = Boolean(line.audioUrl);
-    return `<article class="dialogue-line">
-      <div class="speaker">${escapeHtml(line.role)}</div>
-      <div class="line-main">
-        <div class="line-japanese" lang="ja">${japanese}</div>
-        <div class="line-reading">${escapeHtml(line.reading)}</div>
-        <p class="line-meaning ${translationsHidden ? "is-hidden" : ""}" id="meaning-${index}">${escapeHtml(line.meaning)}</p>
-        <div class="line-actions">
-          <button type="button" class="line-button ${nativeAudio ? "native" : ""}" data-play-line="${index}">${nativeAudio ? "🔊 真人 MP3" : "🔊 听日语"}</button>
-          <button type="button" class="line-button" data-shadow-line="${index}">🎙 跟读这句</button>
-        </div>
-        <div class="line-feedback" id="feedback-${index}" aria-live="polite">${nativeAudio ? "开放授权真人录音 · " + escapeHtml(line.audioLicense || "许可信息见音频署名") : "设备日语语音 · 非真人录音"}</div>
-      </div>
-    </article>`;
+    return '<article class="dialogue-line">' +
+      '<div class="speaker">' + escapeHtml(line.role) + '</div>' +
+      '<div class="line-main">' +
+        '<div class="line-japanese" lang="ja">' + japanese + '</div>' +
+        '<div class="line-reading">' + escapeHtml(line.reading) + '</div>' +
+        '<p class="line-meaning ' + (translationsHidden ? "is-hidden" : "") + '" id="meaning-' + index + '">' + escapeHtml(line.meaning) + '</p>' +
+        '<div class="line-actions">' +
+          '<button type="button" class="line-button ' + (nativeAudio ? "native" : "") + '" data-play-line="' + index + '">' + (nativeAudio ? "🔊 真人 MP3" : "🔊 听日语") + '</button>' +
+          '<button type="button" class="line-button" data-shadow-line="' + index + '">🎙 跟读这句</button>' +
+        '</div>' +
+        '<div class="line-feedback" id="feedback-' + index + '" aria-live="polite">' + (nativeAudio ? "开放授权真人录音 · " + escapeHtml(line.audioLicense || "许可信息见音频署名") : "设备日语语音 · 非真人录音") + '</div>' +
+      '</div></article>';
   }).join("");
   const quiz = scene.quiz;
-  const quizLine = scene.lines[quiz.lineIndex];
-  container.innerHTML = `
-    <div class="scene-hero">
-      <div class="scene-meta">
-        <span class="scene-pill">${escapeHtml(scene.categoryLabel)}</span>
-        <span class="scene-pill level">${escapeHtml(scene.level)}</span>
-        <span class="scene-pill">${scene.lines.length} 句对话</span>
-        ${done ? '<span class="scene-pill level">已完成 ✓</span>' : ""}
-      </div>
-      <h2>${escapeHtml(scene.title)}</h2>
-      <p class="scene-goal">${escapeHtml(scene.goal)}</p>
-    </div>
-    <div class="scene-toolbar">
-      <button type="button" class="tool-button" data-action="play-all">▶ 播放整段对话</button>
-      <button type="button" class="tool-button" data-action="stop">■ 停止播放</button>
-      <button type="button" class="tool-button" data-action="toggle-translation">${translationsHidden ? "显示中文翻译" : "隐藏中文翻译"}</button>
-    </div>
-    <div class="dialogue-list">${lines}</div>
-    <div class="tip-panel"><strong>日语使用提示</strong>${escapeHtml(scene.tip)}</div>
-    <section class="quiz-panel">
-      <div class="quiz-heading"><h3>听力小测</h3><span class="scene-pill">LISTENING CHECK</span></div>
-      <p class="quiz-question">${escapeHtml(quiz.question)}</p>
-      <button type="button" class="quiz-play" data-action="play-quiz">🔊 播放题目句子</button>
-      <div class="quiz-options">
-        ${quiz.options.map((option, index) => `<button type="button" class="quiz-option" data-answer="${index}">${String.fromCharCode(65 + index)}. ${escapeHtml(option)}</button>`).join("")}
-      </div>
-      <p class="quiz-feedback" id="quizFeedback" aria-live="polite">先听题，再选择你认为正确的中文意思。</p>
-    </section>
-    <div class="scene-footer">
-      <button type="button" class="complete-button ${done ? "done" : ""}" data-action="complete">${done ? "✓ 已完成（点击取消）" : "✓ 标记本场景为已完成"}</button>
-      <button type="button" class="next-button" data-action="next">下一个场景 →</button>
-    </div>`;
+  container.innerHTML =
+    '<div class="scene-hero">' +
+      '<div class="scene-meta">' +
+        '<span class="scene-pill">' + escapeHtml(scene.categoryLabel) + '</span>' +
+        '<span class="scene-pill level">' + escapeHtml(scene.level) + '</span>' +
+        '<span class="scene-pill">' + scene.lines.length + ' 句对话</span>' +
+        (progress.mistakes.includes(scene.id) ? '<span class="scene-pill mistake-pill">待复习</span>' : "") +
+        (done ? '<span class="scene-pill level">已完成 ✓</span>' : "") +
+      '</div>' +
+      '<h2>' + escapeHtml(scene.title) + '</h2>' +
+      '<p class="scene-goal">' + escapeHtml(scene.goal) + '</p>' +
+    '</div>' +
+    '<div class="scene-toolbar">' +
+      '<button type="button" class="tool-button" data-action="play-all">▶ 播放整段对话</button>' +
+      '<button type="button" class="tool-button" data-action="stop">■ 停止播放</button>' +
+      '<button type="button" class="tool-button" data-action="toggle-translation">' + (translationsHidden ? "显示中文翻译" : "隐藏中文翻译") + '</button>' +
+    '</div>' +
+    '<div class="dialogue-list">' + lines + '</div>' +
+    '<div class="tip-panel"><strong>日语使用提示</strong>' + escapeHtml(scene.tip) + '</div>' +
+    '<section class="quiz-panel">' +
+      '<div class="quiz-heading"><h3>听力小测</h3><span class="scene-pill">LISTENING CHECK</span></div>' +
+      '<p class="quiz-question">' + escapeHtml(quiz.question) + '</p>' +
+      '<button type="button" class="quiz-play" data-action="play-quiz">🔊 播放题目句子</button>' +
+      '<div class="quiz-options">' +
+        quiz.options.map((option, index) => '<button type="button" class="quiz-option" data-answer="' + index + '">' + String.fromCharCode(65 + index) + '. ' + escapeHtml(option) + '</button>').join("") +
+      '</div>' +
+      '<p class="quiz-feedback" id="quizFeedback" aria-live="polite">先听题，再选择你认为正确的中文意思。</p>' +
+    '</section>' +
+    '<div class="scene-footer">' +
+      '<button type="button" class="complete-button ' + (done ? "done" : "") + '" data-action="complete">' + (done ? "✓ 已完成（点击取消）" : "✓ 标记本场景为已完成") + '</button>' +
+      '<button type="button" class="next-button" data-action="next">下一个场景 →</button>' +
+    '</div>';
   bindSceneEvents(scene);
 }
 function stopPlayback() {
@@ -257,10 +309,6 @@ function startShadowing(line, feedback) {
     feedback.textContent = "当前浏览器不支持日语语音识别。建议使用最新版 Chrome，并允许麦克风权限。";
     return;
   }
-  if (activeRecognition) {
-    try { activeRecognition.stop(); } catch {}
-    activeRecognition = null;
-  }
   const recognition = new Recognition();
   activeRecognition = recognition;
   recognition.lang = "ja-JP";
@@ -301,15 +349,23 @@ function bindSceneEvents(scene) {
       const selected = Number(button.dataset.answer);
       const quiz = scene.quiz;
       const feedback = $("quizFeedback");
+      const wasMistake = progress.mistakes.includes(scene.id);
+      const isCorrect = selected === quiz.answerIndex;
+      if (isCorrect) progress.mistakes = progress.mistakes.filter((id) => id !== scene.id);
+      else if (!progress.mistakes.includes(scene.id)) progress.mistakes.push(scene.id);
+      recordActivity();
+      saveProgress();
+      updateStats();
+      renderCategories();
       $("sceneContent").querySelectorAll("[data-answer]").forEach((option) => {
         option.disabled = true;
         const value = Number(option.dataset.answer);
         if (value === quiz.answerIndex) option.classList.add("correct");
         if (value === selected && value !== quiz.answerIndex) option.classList.add("incorrect");
       });
-      feedback.textContent = selected === quiz.answerIndex
-        ? "回答正确！" + quiz.explanation
-        : "再记一下正确答案。正确选项是「" + quiz.options[quiz.answerIndex] + "」。" + quiz.explanation;
+      feedback.textContent = isCorrect
+        ? "回答正确！" + (wasMistake ? "这道题已从错题本移除。" : "") + quiz.explanation
+        : "已加入错题本。正确答案是「" + quiz.options[quiz.answerIndex] + "」。" + quiz.explanation;
     });
   });
   $("sceneContent").querySelectorAll("[data-action]").forEach((button) => {
@@ -324,17 +380,22 @@ function bindSceneEvents(scene) {
       }
       if (action === "play-quiz") playLine(scene.lines[scene.quiz.lineIndex]);
       if (action === "complete") {
-        if (progress.completed.includes(scene.id)) progress.completed = progress.completed.filter((id) => id !== scene.id);
-        else progress.completed.push(scene.id);
+        const done = !progress.completed.includes(scene.id);
+        if (done) progress.completed.push(scene.id);
+        else progress.completed = progress.completed.filter((id) => id !== scene.id);
+        recordTodayCompletion(scene.id, done);
+        recordActivity();
         saveProgress();
         updateStats();
+        renderCategories();
         renderSceneList();
         renderScene();
       }
       if (action === "next") {
         const scenes = filteredScenes();
         const index = scenes.findIndex((item) => item.id === scene.id);
-        activeSceneId = scenes[(index + 1) % scenes.length]?.id || scene.id;
+        const nextScene = index >= 0 ? scenes[(index + 1) % scenes.length] : scenes[0];
+        activeSceneId = nextScene?.id || null;
         renderSceneList();
         renderScene();
         $("sceneContent").scrollIntoView({behavior:"smooth", block:"start"});
