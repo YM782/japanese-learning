@@ -1798,7 +1798,7 @@
       ],
       "grammar": [
         {
-          "id": "ni-tsuite",
+          "id": "life-ni-tsuite",
           "pattern": "〜について",
           "level": "N3",
           "explanation": "以某个主题为中心进行说明、提问或讨论。",
@@ -2047,7 +2047,7 @@
           "audioKind": "device-voice"
         },
         {
-          "id": "shikikin",
+          "id": "life-shikikin",
           "word": "敷金",
           "reading": "しききん",
           "meaning": "押金；敷金",
@@ -2058,7 +2058,7 @@
           "audioKind": "device-voice"
         },
         {
-          "id": "reikin",
+          "id": "life-reikin",
           "word": "礼金",
           "reading": "れいきん",
           "meaning": "礼金",
