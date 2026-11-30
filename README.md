@@ -18,6 +18,7 @@
 | `01-kana-and-pronunciation/` | 五十音、清音、濁音、半濁音、拗音、促音、長音與發音 |
 | `02-vocabulary/` | 高頻詞彙、主題詞彙、單字卡與複習表 |
 | `03-grammar-n5/` | N5 語法、助詞、句型與動詞變化 |
+| `data/study-items.json` | 18个生活场景的重点词汇、语法与间隔复习卡片 |
 | `04-grammar-n4/` | N4 語法、複合句型與進階表達 |
 | `05-textbook-notes/` | 《新標準日本語》各課筆記 |
 | `06-listening-and-speaking/` | 聽力、跟讀、日常會話與角色扮演 |
