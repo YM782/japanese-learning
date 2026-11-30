@@ -2323,9 +2323,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「傘」という言葉を覚えます。",
-    "exampleReading": "「かさ」ということばをおぼえます。",
-    "exampleZh": "我记住“傘”这个词。"
+    "example": "雨が降りそうなので、傘を持って行きます。",
+    "exampleReading": "あめがふりそうなので、かさをもっていきます。",
+    "exampleZh": "看起来要下雨了，所以我带上雨伞。"
   },
   {
     "id": "n5-core-155",
@@ -2335,9 +2335,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「靴」という言葉を覚えます。",
-    "exampleReading": "「くつ」ということばをおぼえます。",
-    "exampleZh": "我记住“靴”这个词。"
+    "example": "新しい靴を買いました。",
+    "exampleReading": "あたらしいくつをかいました。",
+    "exampleZh": "我买了新鞋。"
   },
   {
     "id": "n5-core-156",
@@ -2347,9 +2347,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「靴下」という言葉を覚えます。",
-    "exampleReading": "「くつした」ということばをおぼえます。",
-    "exampleZh": "我记住“靴下”这个词。"
+    "example": "この靴下は少し大きいです。",
+    "exampleReading": "このくつしたはすこしおおきいです。",
+    "exampleZh": "这双袜子有点大。"
   },
   {
     "id": "n5-core-157",
@@ -2359,9 +2359,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「服」という言葉を覚えます。",
-    "exampleReading": "「ふく」ということばをおぼえます。",
-    "exampleZh": "我记住“服”这个词。"
+    "example": "明日は仕事なので、きれいな服を着ます。",
+    "exampleReading": "あしたはしごとなので、きれいなふくをきます。",
+    "exampleZh": "明天要上班，所以我要穿得整洁一些。"
   },
   {
     "id": "n5-core-158",
@@ -2371,9 +2371,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「帽子」という言葉を覚えます。",
-    "exampleReading": "「ぼうし」ということばをおぼえます。",
-    "exampleZh": "我记住“帽子”这个词。"
+    "example": "外は日差しが強いので、帽子をかぶります。",
+    "exampleReading": "そとはひざしがつよいので、ぼうしをかぶります。",
+    "exampleZh": "外面阳光很强，所以我要戴帽子。"
   },
   {
     "id": "n5-core-159",
@@ -2383,9 +2383,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「眼鏡」という言葉を覚えます。",
-    "exampleReading": "「めがね」ということばをおぼえます。",
-    "exampleZh": "我记住“眼鏡”这个词。"
+    "example": "本を読むときは眼鏡をかけます。",
+    "exampleReading": "ほんをよむときはめがねをかけます。",
+    "exampleZh": "读书的时候我戴眼镜。"
   },
   {
     "id": "n5-core-160",
@@ -2395,9 +2395,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「時計」という言葉を覚えます。",
-    "exampleReading": "「とけい」ということばをおぼえます。",
-    "exampleZh": "我记住“時計”这个词。"
+    "example": "この時計は父にもらいました。",
+    "exampleReading": "このとけいはちちにもらいました。",
+    "exampleZh": "这块手表是父亲送给我的。"
   },
   {
     "id": "n5-core-161",
@@ -2407,9 +2407,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「電話」という言葉を覚えます。",
-    "exampleReading": "「でんわ」ということばをおぼえます。",
-    "exampleZh": "我记住“電話”这个词。"
+    "example": "すみません、電話を貸してもらえますか。",
+    "exampleReading": "すみません、でんわをかしてもらえますか。",
+    "exampleZh": "不好意思，可以借我用一下电话吗？"
   },
   {
     "id": "n5-core-162",
@@ -2419,9 +2419,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「携帯」という言葉を覚えます。",
-    "exampleReading": "「けいたい」ということばをおぼえます。",
-    "exampleZh": "我记住“携帯”这个词。"
+    "example": "携帯を家に忘れてしまいました。",
+    "exampleReading": "けいたいをいえにわすれてしまいました。",
+    "exampleZh": "我把手机忘在家里了。"
   },
   {
     "id": "n5-core-163",
@@ -2431,9 +2431,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「パソコン」という言葉を覚えます。",
-    "exampleReading": "「ぱそこん」ということばをおぼえます。",
-    "exampleZh": "我记住“パソコン”这个词。"
+    "example": "仕事で毎日パソコンを使います。",
+    "exampleReading": "しごとでまいにちぱそこんをつかいます。",
+    "exampleZh": "工作中我每天都用电脑。"
   },
   {
     "id": "n5-core-164",
@@ -2443,9 +2443,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「カメラ」という言葉を覚えます。",
-    "exampleReading": "「かめら」ということばをおぼえます。",
-    "exampleZh": "我记住“カメラ”这个词。"
+    "example": "旅行にカメラを持って行きます。",
+    "exampleReading": "りょこうにかめらをもっていきます。",
+    "exampleZh": "旅行时我会带上相机。"
   },
   {
     "id": "n5-core-165",
@@ -2455,9 +2455,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「テレビ」という言葉を覚えます。",
-    "exampleReading": "「てれび」ということばをおぼえます。",
-    "exampleZh": "我记住“テレビ”这个词。"
+    "example": "夜はテレビを見ながら晩ご飯を食べます。",
+    "exampleReading": "よるはてれびをみながらばんごはんをたべます。",
+    "exampleZh": "晚上我一边看电视一边吃晚饭。"
   },
   {
     "id": "n5-core-166",
@@ -2467,9 +2467,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "电子产品",
-    "example": "「ラジオ」という言葉を覚えます。",
-    "exampleReading": "「らじお」ということばをおぼえます。",
-    "exampleZh": "我记住“ラジオ”这个词。"
+    "example": "朝、ラジオでニュースを聞きます。",
+    "exampleReading": "あさ、らじおでにゅーすをききます。",
+    "exampleZh": "早上我通过收音机听新闻。"
   },
   {
     "id": "n5-core-167",
@@ -2479,9 +2479,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家具",
-    "example": "「机」という言葉を覚えます。",
-    "exampleReading": "「つくえ」ということばをおぼえます。",
-    "exampleZh": "我记住“机”这个词。"
+    "example": "机の上に本とノートがあります。",
+    "exampleReading": "つくえのうえにほんとのーとがあります。",
+    "exampleZh": "书桌上有书和笔记本。"
   },
   {
     "id": "n5-core-168",
@@ -2491,9 +2491,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家具",
-    "example": "「椅子」という言葉を覚えます。",
-    "exampleReading": "「いす」ということばをおぼえます。",
-    "exampleZh": "我记住“椅子”这个词。"
+    "example": "どうぞ、この椅子に座ってください。",
+    "exampleReading": "どうぞ、このいすにすわってください。",
+    "exampleZh": "请坐这把椅子。"
   },
   {
     "id": "n5-core-169",
@@ -2503,9 +2503,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家具",
-    "example": "「ドア」という言葉を覚えます。",
-    "exampleReading": "「どあ」ということばをおぼえます。",
-    "exampleZh": "我记住“ドア”这个词。"
+    "example": "部屋のドアを閉めてください。",
+    "exampleReading": "へやのどあをしめてください。",
+    "exampleZh": "请把房间的门关上。"
   },
   {
     "id": "n5-core-170",
@@ -2515,9 +2515,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家具",
-    "example": "「窓」という言葉を覚えます。",
-    "exampleReading": "「まど」ということばをおぼえます。",
-    "exampleZh": "我记住“窓”这个词。"
+    "example": "窓を開けると、涼しい風が入ってきます。",
+    "exampleReading": "まどをあけると、すずしいかぜがはいってきます。",
+    "exampleZh": "打开窗户，凉爽的风就吹进来了。"
   },
   {
     "id": "n5-core-171",
@@ -2527,9 +2527,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「鍵」という言葉を覚えます。",
-    "exampleReading": "「かぎ」ということばをおぼえます。",
-    "exampleZh": "我记住“鍵”这个词。"
+    "example": "家の鍵をなくしてしまいました。",
+    "exampleReading": "いえのかぎをなくしてしまいました。",
+    "exampleZh": "我把家里的钥匙弄丢了。"
   },
   {
     "id": "n5-core-172",
@@ -2539,9 +2539,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「鞄」という言葉を覚えます。",
-    "exampleReading": "「かばん」ということばをおぼえます。",
-    "exampleZh": "我记住“鞄”这个词。"
+    "example": "この鞄は軽くて使いやすいです。",
+    "exampleReading": "このかばんはかるくてつかいやすいです。",
+    "exampleZh": "这个包很轻，也很好用。"
   },
   {
     "id": "n5-core-173",
@@ -2551,9 +2551,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "日用品",
-    "example": "「財布」という言葉を覚えます。",
-    "exampleReading": "「さいふ」ということばをおぼえます。",
-    "exampleZh": "我记住“財布”这个词。"
+    "example": "財布を電車の中に忘れました。",
+    "exampleReading": "さいふをでんしゃのなかにわすれました。",
+    "exampleZh": "我把钱包忘在电车里了。"
   },
   {
     "id": "n5-core-174",
@@ -2563,9 +2563,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "文具",
-    "example": "「鉛筆」という言葉を覚えます。",
-    "exampleReading": "「えんぴつ」ということばをおぼえます。",
-    "exampleZh": "我记住“鉛筆”这个词。"
+    "example": "鉛筆で名前を書いてください。",
+    "exampleReading": "えんぴつでなまえをかいてください。",
+    "exampleZh": "请用铅笔写名字。"
   },
   {
     "id": "n5-core-175",
@@ -2575,9 +2575,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "文具",
-    "example": "「ペン」という言葉を覚えます。",
-    "exampleReading": "「ぺん」ということばをおぼえます。",
-    "exampleZh": "我记住“ペン”这个词。"
+    "example": "黒いペンを一本貸してください。",
+    "exampleReading": "くろいぺんをいっぽんかしてください。",
+    "exampleZh": "请借我一支黑色的笔。"
   },
   {
     "id": "n5-core-176",
@@ -2587,9 +2587,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "文具",
-    "example": "「消しゴム」という言葉を覚えます。",
-    "exampleReading": "「けしごむ」ということばをおぼえます。",
-    "exampleZh": "我记住“消しゴム”这个词。"
+    "example": "間違えたところを消しゴムで消しました。",
+    "exampleReading": "まちがえたところをけしごむでけしました。",
+    "exampleZh": "我用橡皮擦掉了写错的地方。"
   },
   {
     "id": "n5-core-177",
@@ -2599,9 +2599,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "文具",
-    "example": "「手紙」という言葉を覚えます。",
-    "exampleReading": "「てがみ」ということばをおぼえます。",
-    "exampleZh": "我记住“手紙”这个词。"
+    "example": "友達に手紙を書きました。",
+    "exampleReading": "ともだちにてがみをかきました。",
+    "exampleZh": "我给朋友写了一封信。"
   },
   {
     "id": "n5-core-178",
@@ -2611,9 +2611,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "文具",
-    "example": "「辞書」という言葉を覚えます。",
-    "exampleReading": "「じしょ」ということばをおぼえます。",
-    "exampleZh": "我记住“辞書”这个词。"
+    "example": "分からない言葉を辞書で調べます。",
+    "exampleReading": "わからないことばをじしょでしらべます。",
+    "exampleZh": "我用词典查不懂的词。"
   },
   {
     "id": "n5-core-179",
