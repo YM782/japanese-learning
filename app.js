@@ -327,6 +327,13 @@ function bindEvents() {
   });
 }
 function updateVoiceStatus() {
+  const activeWord = visibleWords.find((word) => word.id === currentId);
+  if (activeWord) {
+    setText("voiceStatus", activeWord.audioUrl
+      ? "当前词条有真人 MP3 录音；例句使用设备日语语音。"
+      : "当前词条没有匹配的真人 MP3，单词和例句将使用设备日语语音。");
+    return;
+  }
   if (!("speechSynthesis" in window)) {
     setText("voiceStatus", "当前浏览器不支持语音朗读，请使用最新版 Chrome 或 Edge。");
     return;
