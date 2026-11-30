@@ -2023,9 +2023,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「ご飯」という言葉を覚えます。",
-    "exampleReading": "「ごはん」ということばをおぼえます。",
-    "exampleZh": "我记住“ご飯”这个词。"
+    "example": "朝はご飯と味噌汁を食べます。",
+    "exampleReading": "あさはごはんとみそしるをたべます。",
+    "exampleZh": "早上我吃米饭和味噌汤。"
   },
   {
     "id": "n5-core-130",
@@ -2035,9 +2035,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「朝ご飯」という言葉を覚えます。",
-    "exampleReading": "「あさごはん」ということばをおぼえます。",
-    "exampleZh": "我记住“朝ご飯”这个词。"
+    "example": "朝ご飯はいつも七時ごろ食べます。",
+    "exampleReading": "あさごはんはいつもしちじごろたべます。",
+    "exampleZh": "我通常七点左右吃早饭。"
   },
   {
     "id": "n5-core-131",
@@ -2047,9 +2047,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「昼ご飯」という言葉を覚えます。",
-    "exampleReading": "「ひるごはん」ということばをおぼえます。",
-    "exampleZh": "我记住“昼ご飯”这个词。"
+    "example": "昼ご飯を一緒に食べませんか。",
+    "exampleReading": "ひるごはんをいっしょにたべませんか。",
+    "exampleZh": "要不要一起吃午饭？"
   },
   {
     "id": "n5-core-132",
@@ -2059,9 +2059,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「晩ご飯」という言葉を覚えます。",
-    "exampleReading": "「ばんごはん」ということばをおぼえます。",
-    "exampleZh": "我记住“晩ご飯”这个词。"
+    "example": "今日は家族と晩ご飯を食べます。",
+    "exampleReading": "きょうはかぞくとばんごはんをたべます。",
+    "exampleZh": "今天我和家人一起吃晚饭。"
   },
   {
     "id": "n5-core-133",
@@ -2071,9 +2071,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「パン」という言葉を覚えます。",
-    "exampleReading": "「ぱん」ということばをおぼえます。",
-    "exampleZh": "我记住“パン”这个词。"
+    "example": "朝はパンと牛乳にします。",
+    "exampleReading": "あさはぱんとぎゅうにゅうにします。",
+    "exampleZh": "早饭我吃面包、喝牛奶。"
   },
   {
     "id": "n5-core-134",
@@ -2083,9 +2083,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「卵」という言葉を覚えます。",
-    "exampleReading": "「たまご」ということばをおぼえます。",
-    "exampleZh": "我记住“卵”这个词。"
+    "example": "卵を二つ使って、朝ご飯を作りました。",
+    "exampleReading": "たまごをふたつつかって、あさごはんをつくりました。",
+    "exampleZh": "我用了两个鸡蛋做早饭。"
   },
   {
     "id": "n5-core-135",
@@ -2095,9 +2095,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「肉」という言葉を覚えます。",
-    "exampleReading": "「にく」ということばをおぼえます。",
-    "exampleZh": "我记住“肉”这个词。"
+    "example": "今日は肉より魚が食べたいです。",
+    "exampleReading": "きょうはにくよりさかながたべたいです。",
+    "exampleZh": "今天比起肉，我更想吃鱼。"
   },
   {
     "id": "n5-core-136",
@@ -2107,9 +2107,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「魚」という言葉を覚えます。",
-    "exampleReading": "「さかな」ということばをおぼえます。",
-    "exampleZh": "我记住“魚”这个词。"
+    "example": "この店は新鮮な魚がおいしいです。",
+    "exampleReading": "このみせはしんせんなさかながおいしいです。",
+    "exampleZh": "这家店的鱼很新鲜、很好吃。"
   },
   {
     "id": "n5-core-137",
@@ -2119,9 +2119,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「野菜」という言葉を覚えます。",
-    "exampleReading": "「やさい」ということばをおぼえます。",
-    "exampleZh": "我记住“野菜”这个词。"
+    "example": "毎日、野菜をたくさん食べるようにしています。",
+    "exampleReading": "まいにち、やさいをたくさんたべるようにしています。",
+    "exampleZh": "我尽量每天多吃蔬菜。"
   },
   {
     "id": "n5-core-138",
@@ -2131,9 +2131,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「果物」という言葉を覚えます。",
-    "exampleReading": "「くだもの」ということばをおぼえます。",
-    "exampleZh": "我记住“果物”这个词。"
+    "example": "スーパーで果物を買ってきました。",
+    "exampleReading": "すーぱーでくだものをかってきました。",
+    "exampleZh": "我从超市买了水果回来。"
   },
   {
     "id": "n5-core-139",
@@ -2143,9 +2143,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「りんご」という言葉を覚えます。",
-    "exampleReading": "「りんご」ということばをおぼえます。",
-    "exampleZh": "我记住“りんご”这个词。"
+    "example": "朝食にりんごを一つ食べました。",
+    "exampleReading": "ちょうしょくにりんごをひとつたべました。",
+    "exampleZh": "早餐我吃了一个苹果。"
   },
   {
     "id": "n5-core-140",
@@ -2155,9 +2155,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「みかん」という言葉を覚えます。",
-    "exampleReading": "「みかん」ということばをおぼえます。",
-    "exampleZh": "我记住“みかん”这个词。"
+    "example": "冬になると、みかんをよく食べます。",
+    "exampleReading": "ふゆになると、みかんをよくたべます。",
+    "exampleZh": "一到冬天，我就经常吃橘子。"
   },
   {
     "id": "n5-core-141",
@@ -2167,9 +2167,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「バナナ」という言葉を覚えます。",
-    "exampleReading": "「ばなな」ということばをおぼえます。",
-    "exampleZh": "我记住“バナナ”这个词。"
+    "example": "子供はバナナが大好きです。",
+    "exampleReading": "こどもはばなながだいすきです。",
+    "exampleZh": "孩子非常喜欢香蕉。"
   },
   {
     "id": "n5-core-142",
@@ -2179,9 +2179,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「いちご」という言葉を覚えます。",
-    "exampleReading": "「いちご」ということばをおぼえます。",
-    "exampleZh": "我记住“いちご”这个词。"
+    "example": "いちごに砂糖を少しかけました。",
+    "exampleReading": "いちごにさとうをすこしかけました。",
+    "exampleZh": "我在草莓上撒了一点糖。"
   },
   {
     "id": "n5-core-143",
@@ -2191,9 +2191,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「トマト」という言葉を覚えます。",
-    "exampleReading": "「とまと」ということばをおぼえます。",
-    "exampleZh": "我记住“トマト”这个词。"
+    "example": "サラダにトマトを入れます。",
+    "exampleReading": "さらだにとまとをいれます。",
+    "exampleZh": "我在沙拉里放西红柿。"
   },
   {
     "id": "n5-core-144",
@@ -2203,9 +2203,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「米」という言葉を覚えます。",
-    "exampleReading": "「こめ」ということばをおぼえます。",
-    "exampleZh": "我记住“米”这个词。"
+    "example": "この店は国産の米を使っています。",
+    "exampleReading": "このみせはこくさんのこめをつかっています。",
+    "exampleZh": "这家店使用国产大米。"
   },
   {
     "id": "n5-core-145",
@@ -2215,9 +2215,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「牛乳」という言葉を覚えます。",
-    "exampleReading": "「ぎゅうにゅう」ということばをおぼえます。",
-    "exampleZh": "我记住“牛乳”这个词。"
+    "example": "毎朝、牛乳を一杯飲みます。",
+    "exampleReading": "まいあさ、ぎゅうにゅうをいっぱいのみます。",
+    "exampleZh": "我每天早上喝一杯牛奶。"
   },
   {
     "id": "n5-core-146",
@@ -2227,9 +2227,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「お茶」という言葉を覚えます。",
-    "exampleReading": "「おちゃ」ということばをおぼえます。",
-    "exampleZh": "我记住“お茶”这个词。"
+    "example": "食事のあとで温かいお茶を飲みます。",
+    "exampleReading": "しょくじのあとであたたかいおちゃをのみます。",
+    "exampleZh": "饭后我喝热茶。"
   },
   {
     "id": "n5-core-147",
@@ -2239,9 +2239,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「紅茶」という言葉を覚えます。",
-    "exampleReading": "「こうちゃ」ということばをおぼえます。",
-    "exampleZh": "我记住“紅茶”这个词。"
+    "example": "午後は紅茶を飲みながら本を読みます。",
+    "exampleReading": "ごごはこうちゃをのみながらほんをよみます。",
+    "exampleZh": "下午我一边喝红茶一边读书。"
   },
   {
     "id": "n5-core-148",
@@ -2251,9 +2251,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「コーヒー」という言葉を覚えます。",
-    "exampleReading": "「こーひー」ということばをおぼえます。",
-    "exampleZh": "我记住“コーヒー”这个词。"
+    "example": "朝、コーヒーを一杯お願いします。",
+    "exampleReading": "あさ、こーひーをいっぱいおねがいします。",
+    "exampleZh": "早上请给我一杯咖啡。"
   },
   {
     "id": "n5-core-149",
@@ -2263,9 +2263,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「ジュース」という言葉を覚えます。",
-    "exampleReading": "「じゅーす」ということばをおぼえます。",
-    "exampleZh": "我记住“ジュース”这个词。"
+    "example": "暑い日は冷たいジュースが飲みたくなります。",
+    "exampleReading": "あついひはつめたいじゅーすがのみたくなります。",
+    "exampleZh": "天气热的时候就想喝冰果汁。"
   },
   {
     "id": "n5-core-150",
@@ -2275,9 +2275,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「塩」という言葉を覚えます。",
-    "exampleReading": "「しお」ということばをおぼえます。",
-    "exampleZh": "我记住“塩”这个词。"
+    "example": "スープに塩を少し入れてください。",
+    "exampleReading": "すーぷにしおをすこしいれてください。",
+    "exampleZh": "请在汤里加一点盐。"
   },
   {
     "id": "n5-core-151",
@@ -2287,9 +2287,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「砂糖」という言葉を覚えます。",
-    "exampleReading": "「さとう」ということばをおぼえます。",
-    "exampleZh": "我记住“砂糖”这个词。"
+    "example": "コーヒーに砂糖を入れますか。",
+    "exampleReading": "こーひーにさとうをいれますか。",
+    "exampleZh": "你要在咖啡里加糖吗？"
   },
   {
     "id": "n5-core-152",
@@ -2299,9 +2299,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「醤油」という言葉を覚えます。",
-    "exampleReading": "「しょうゆ」ということばをおぼえます。",
-    "exampleZh": "我记住“醤油”这个词。"
+    "example": "刺身には醤油をつけて食べます。",
+    "exampleReading": "さしみにはしょうゆをつけてたべます。",
+    "exampleZh": "吃生鱼片时蘸酱油。"
   },
   {
     "id": "n5-core-153",
@@ -2311,9 +2311,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "饮食",
-    "example": "「味噌汁」という言葉を覚えます。",
-    "exampleReading": "「みそしる」ということばをおぼえます。",
-    "exampleZh": "我记住“味噌汁”这个词。"
+    "example": "寒い日は味噌汁を飲むと温まります。",
+    "exampleReading": "さむいひはみそしるをのむとあたたまります。",
+    "exampleZh": "天气冷时喝味噌汤会暖和起来。"
   },
   {
     "id": "n5-core-154",
