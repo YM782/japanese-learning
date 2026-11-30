@@ -872,6 +872,17 @@
       "lines": [
         {
           "role": "你",
+          "japanese": "こんにちは。",
+          "reading": "こんにちは。",
+          "meaning": "您好。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "你",
           "japanese": "こんにちは。予約している田中です。",
           "reading": "こんにちは。よやくしているたなかです。",
           "meaning": "您好，我是预约了房间的田中。",
@@ -927,7 +938,7 @@
         }
       ],
       "quiz": {
-        "lineIndex": 7,
+        "lineIndex": 8,
         "question": "酒店最晚几点退房？",
         "options": [
           "上午九点",
@@ -984,6 +995,17 @@
         },
         {
           "role": "你",
+          "japanese": "ありがとうございます。",
+          "reading": "ありがとうございます。",
+          "meaning": "谢谢您。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "你",
           "japanese": "少し小さいので、Lサイズを試してもいいですか。",
           "reading": "すこしちいさいので、えるさいずをためしてもいいですか。",
           "meaning": "有点小，我可以试一下L码吗？",
@@ -1003,7 +1025,7 @@
         }
       ],
       "quiz": {
-        "lineIndex": 5,
+        "lineIndex": 6,
         "question": "你为什么想试穿L码？",
         "options": [
           "颜色不好看",
@@ -1183,10 +1205,21 @@
       "lines": [
         {
           "role": "同事A",
-          "japanese": "すみません、少し手伝ってもらえますか。",
-          "reading": "すみません、すこしてつだってもらえますか。",
-          "meaning": "不好意思，可以帮我一下吗？",
-          "rubyHtml": "すみません、<ruby>少<rt>すこ</rt></ruby>し<ruby>手伝<rt>てつだ</rt></ruby>ってもらえますか。"
+          "japanese": "すみません。",
+          "reading": "すみません。",
+          "meaning": "不好意思；劳驾。",
+          "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav/LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav.mp3",
+          "audioPage": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93.wav",
+          "audioSpeaker": "Fukujinzuke",
+          "audioLicense": "CC BY 4.0",
+          "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+        },
+        {
+          "role": "同事A",
+          "japanese": "少し手伝ってもらえますか。",
+          "reading": "すこしてつだってもらえますか。",
+          "meaning": "可以帮我一下吗？",
+          "rubyHtml": "<ruby>少<rt>すこ</rt></ruby>し<ruby>手伝<rt>てつだ</rt></ruby>ってもらえますか。"
         },
         {
           "role": "同事B",
@@ -1237,7 +1270,7 @@
         }
       ],
       "quiz": {
-        "lineIndex": 4,
+        "lineIndex": 5,
         "question": "网络问题从什么时候开始？",
         "options": [
           "昨天晚上",
