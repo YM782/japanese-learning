@@ -847,9 +847,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「ゼロ」という言葉を覚えます。",
-    "exampleReading": "「ぜろ」ということばをおぼえます。",
-    "exampleZh": "我记住“ゼロ”这个词。"
+    "example": "電話番号の最初はゼロです。",
+    "exampleReading": "でんわばんごうのさいしょはぜろです。",
+    "exampleZh": "电话号码的开头是零。"
   },
   {
     "id": "n5-core-032",
@@ -859,9 +859,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「一」という言葉を覚えます。",
-    "exampleReading": "「いち」ということばをおぼえます。",
-    "exampleZh": "我记住“一”这个词。"
+    "example": "数字の一を書いてください。",
+    "exampleReading": "すうじのいちをかいてください。",
+    "exampleZh": "请写数字一。"
   },
   {
     "id": "n5-core-033",
@@ -871,9 +871,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「二」という言葉を覚えます。",
-    "exampleReading": "「に」ということばをおぼえます。",
-    "exampleZh": "我记住“二”这个词。"
+    "example": "りんごを二つください。",
+    "exampleReading": "りんごをふたつください。",
+    "exampleZh": "请给我两个苹果。"
   },
   {
     "id": "n5-core-034",
@@ -883,9 +883,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「三」という言葉を覚えます。",
-    "exampleReading": "「さん」ということばをおぼえます。",
-    "exampleZh": "我记住“三”这个词。"
+    "example": "子供が三人います。",
+    "exampleReading": "こどもがさんにんいます。",
+    "exampleZh": "有三个孩子。"
   },
   {
     "id": "n5-core-035",
@@ -895,9 +895,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「四」という言葉を覚えます。",
-    "exampleReading": "「よん」ということばをおぼえます。",
-    "exampleZh": "我记住“四”这个词。"
+    "example": "駅まで四分ぐらいです。",
+    "exampleReading": "えきまでよんぷんぐらいです。",
+    "exampleZh": "到车站大约四分钟。"
   },
   {
     "id": "n5-core-036",
@@ -907,9 +907,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「五」という言葉を覚えます。",
-    "exampleReading": "「ご」ということばをおぼえます。",
-    "exampleZh": "我记住“五”这个词。"
+    "example": "五時に家を出ます。",
+    "exampleReading": "ごじにいえをでます。",
+    "exampleZh": "我五点出门。"
   },
   {
     "id": "n5-core-037",
@@ -919,9 +919,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「六」という言葉を覚えます。",
-    "exampleReading": "「ろく」ということばをおぼえます。",
-    "exampleZh": "我记住“六”这个词。"
+    "example": "りんごを六つ買いました。",
+    "exampleReading": "りんごをむっつかいました。",
+    "exampleZh": "我买了六个苹果。"
   },
   {
     "id": "n5-core-038",
@@ -931,9 +931,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「七」という言葉を覚えます。",
-    "exampleReading": "「なな」ということばをおぼえます。",
-    "exampleZh": "我记住“七”这个词。"
+    "example": "毎朝、七時に起きます。",
+    "exampleReading": "まいあさ、しちじにおきます。",
+    "exampleZh": "我每天早上七点起床。"
   },
   {
     "id": "n5-core-039",
@@ -943,9 +943,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「八」という言葉を覚えます。",
-    "exampleReading": "「はち」ということばをおぼえます。",
-    "exampleZh": "我记住“八”这个词。"
+    "example": "この店は八時に閉まります。",
+    "exampleReading": "このみせははちじにしまります。",
+    "exampleZh": "这家店八点关门。"
   },
   {
     "id": "n5-core-040",
@@ -955,9 +955,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「九」という言葉を覚えます。",
-    "exampleReading": "「きゅう」ということばをおぼえます。",
-    "exampleZh": "我记住“九”这个词。"
+    "example": "今日は九時から仕事です。",
+    "exampleReading": "きょうはくじからしごとです。",
+    "exampleZh": "我今天九点开始工作。"
   },
   {
     "id": "n5-core-041",
@@ -967,9 +967,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「十」という言葉を覚えます。",
-    "exampleReading": "「じゅう」ということばをおぼえます。",
-    "exampleZh": "我记住“十”这个词。"
+    "example": "十人で旅行に行きます。",
+    "exampleReading": "じゅうにんでりょこうにいきます。",
+    "exampleZh": "我们十个人一起去旅行。"
   },
   {
     "id": "n5-core-042",
@@ -979,9 +979,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「百」という言葉を覚えます。",
-    "exampleReading": "「ひゃく」ということばをおぼえます。",
-    "exampleZh": "我记住“百”这个词。"
+    "example": "この本は百円です。",
+    "exampleReading": "このほんはひゃくえんです。",
+    "exampleZh": "这本书一百日元。"
   },
   {
     "id": "n5-core-043",
@@ -991,9 +991,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「千」という言葉を覚えます。",
-    "exampleReading": "「せん」ということばをおぼえます。",
-    "exampleZh": "我记住“千”这个词。"
+    "example": "駅まで千メートルあります。",
+    "exampleReading": "えきまでせんめーとるあります。",
+    "exampleZh": "到车站有一千米。"
   },
   {
     "id": "n5-core-044",
@@ -1003,9 +1003,9 @@
     "pos": "数词",
     "level": "N5",
     "category": "数字",
-    "example": "「万」という言葉を覚えます。",
-    "exampleReading": "「まん」ということばをおぼえます。",
-    "exampleZh": "我记住“万”这个词。"
+    "example": "この町の人口は一万人です。",
+    "exampleReading": "このまちのじんこうはいちまんにんです。",
+    "exampleZh": "这个城镇有一万人口。"
   },
   {
     "id": "n5-core-045",
@@ -1015,9 +1015,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「一つ」という言葉を覚えます。",
-    "exampleReading": "「ひとつ」ということばをおぼえます。",
-    "exampleZh": "我记住“一つ”这个词。"
+    "example": "コーヒーを一つお願いします。",
+    "exampleReading": "こーひーをひとつおねがいします。",
+    "exampleZh": "请给我一杯咖啡。"
   },
   {
     "id": "n5-core-046",
@@ -1027,9 +1027,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「二つ」という言葉を覚えます。",
-    "exampleReading": "「ふたつ」ということばをおぼえます。",
-    "exampleZh": "我记住“二つ”这个词。"
+    "example": "卵を二つ買いました。",
+    "exampleReading": "たまごをふたつかいました。",
+    "exampleZh": "我买了两个鸡蛋。"
   },
   {
     "id": "n5-core-047",
@@ -1039,9 +1039,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「三つ」という言葉を覚えます。",
-    "exampleReading": "「みっつ」ということばをおぼえます。",
-    "exampleZh": "我记住“三つ”这个词。"
+    "example": "みかんを三つください。",
+    "exampleReading": "みかんをみっつください。",
+    "exampleZh": "请给我三个橘子。"
   },
   {
     "id": "n5-core-048",
@@ -1051,9 +1051,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「四つ」という言葉を覚えます。",
-    "exampleReading": "「よっつ」ということばをおぼえます。",
-    "exampleZh": "我记住“四つ”这个词。"
+    "example": "箱の中にりんごが四つあります。",
+    "exampleReading": "はこのなかにりんごがよっつあります。",
+    "exampleZh": "箱子里有四个苹果。"
   },
   {
     "id": "n5-core-049",
@@ -1063,9 +1063,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「五つ」という言葉を覚えます。",
-    "exampleReading": "「いつつ」ということばをおぼえます。",
-    "exampleZh": "我记住“五つ”这个词。"
+    "example": "机の上に本が五つあります。",
+    "exampleReading": "つくえのうえにほんがいつつあります。",
+    "exampleZh": "桌子上有五本书。"
   },
   {
     "id": "n5-core-050",
@@ -1075,9 +1075,9 @@
     "pos": "数量词",
     "level": "N5",
     "category": "数字",
-    "example": "「一人」という言葉を覚えます。",
-    "exampleReading": "「ひとり」ということばをおぼえます。",
-    "exampleZh": "我记住“一人”这个词。"
+    "example": "今日は一人で昼ご飯を食べます。",
+    "exampleReading": "きょうはひとりでひるごはんをたべます。",
+    "exampleZh": "今天我一个人吃午饭。"
   },
   {
     "id": "n5-core-051",
@@ -1087,9 +1087,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「一日」という言葉を覚えます。",
-    "exampleReading": "「ついたち」ということばをおぼえます。",
-    "exampleZh": "我记住“一日”这个词。"
+    "example": "一日は家でゆっくり休みます。",
+    "exampleReading": "ついたちはいえでゆっくりやすみます。",
+    "exampleZh": "一号我在家好好休息。"
   },
   {
     "id": "n5-core-052",
@@ -1099,9 +1099,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「二日」という言葉を覚えます。",
-    "exampleReading": "「ふつか」ということばをおぼえます。",
-    "exampleZh": "我记住“二日”这个词。"
+    "example": "二日は友達と映画を見ます。",
+    "exampleReading": "ふつかはともだちとえいがをみます。",
+    "exampleZh": "二号我和朋友看电影。"
   },
   {
     "id": "n5-core-053",
@@ -1111,9 +1111,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「三日」という言葉を覚えます。",
-    "exampleReading": "「みっか」ということばをおぼえます。",
-    "exampleZh": "我记住“三日”这个词。"
+    "example": "三日に東京へ行きます。",
+    "exampleReading": "みっかにとうきょうへいきます。",
+    "exampleZh": "三号我去东京。"
   },
   {
     "id": "n5-core-054",
@@ -1123,9 +1123,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「四日」という言葉を覚えます。",
-    "exampleReading": "「よっか」ということばをおぼえます。",
-    "exampleZh": "我记住“四日”这个词。"
+    "example": "四日は会社が休みです。",
+    "exampleReading": "よっかはかいしゃがやすみです。",
+    "exampleZh": "四号公司休息。"
   },
   {
     "id": "n5-core-055",
@@ -1135,9 +1135,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「五日」という言葉を覚えます。",
-    "exampleReading": "「いつか」ということばをおぼえます。",
-    "exampleZh": "我记住“五日”这个词。"
+    "example": "五日に荷物が届きます。",
+    "exampleReading": "いつかににもつがとどきます。",
+    "exampleZh": "五号包裹会送到。"
   },
   {
     "id": "n5-core-056",
@@ -1147,9 +1147,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「六日」という言葉を覚えます。",
-    "exampleReading": "「むいか」ということばをおぼえます。",
-    "exampleZh": "我记住“六日”这个词。"
+    "example": "六日は家族と食事をします。",
+    "exampleReading": "むいかはかぞくとしょくじをします。",
+    "exampleZh": "六号我和家人吃饭。"
   },
   {
     "id": "n5-core-057",
@@ -1159,9 +1159,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「七日」という言葉を覚えます。",
-    "exampleReading": "「なのか」ということばをおぼえます。",
-    "exampleZh": "我记住“七日”这个词。"
+    "example": "七日までに宿題を出してください。",
+    "exampleReading": "なのかまでにしゅくだいをだしてください。",
+    "exampleZh": "请在七号之前交作业。"
   },
   {
     "id": "n5-core-058",
@@ -1171,9 +1171,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「八日」という言葉を覚えます。",
-    "exampleReading": "「ようか」ということばをおぼえます。",
-    "exampleZh": "我记住“八日”这个词。"
+    "example": "八日に新しい仕事が始まります。",
+    "exampleReading": "ようかにあたらしいしごとがはじまります。",
+    "exampleZh": "八号开始新工作。"
   },
   {
     "id": "n5-core-059",
@@ -1183,9 +1183,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「九日」という言葉を覚えます。",
-    "exampleReading": "「ここのか」ということばをおぼえます。",
-    "exampleZh": "我记住“九日”这个词。"
+    "example": "九日は病院へ行きます。",
+    "exampleReading": "ここのかはびょういんへいきます。",
+    "exampleZh": "九号我去医院。"
   },
   {
     "id": "n5-core-060",
@@ -1195,9 +1195,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「十日」という言葉を覚えます。",
-    "exampleReading": "「とおか」ということばをおぼえます。",
-    "exampleZh": "我记住“十日”这个词。"
+    "example": "十日に友達が日本へ来ます。",
+    "exampleReading": "とおかにともだちがにほんへきます。",
+    "exampleZh": "十号朋友来日本。"
   },
   {
     "id": "n5-core-061",
@@ -1207,9 +1207,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「十四日」という言葉を覚えます。",
-    "exampleReading": "「じゅうよっか」ということばをおぼえます。",
-    "exampleZh": "我记住“十四日”这个词。"
+    "example": "十四日に母の誕生日があります。",
+    "exampleReading": "じゅうよっかにははのたんじょうびがあります。",
+    "exampleZh": "十四号是妈妈的生日。"
   },
   {
     "id": "n5-core-062",
@@ -1219,9 +1219,9 @@
     "pos": "日期",
     "level": "N5",
     "category": "时间",
-    "example": "「二十日」という言葉を覚えます。",
-    "exampleReading": "「はつか」ということばをおぼえます。",
-    "exampleZh": "我记住“二十日”这个词。"
+    "example": "二十日に家賃を払います。",
+    "exampleReading": "はつかにやちんをはらいます。",
+    "exampleZh": "二十号交房租。"
   },
   {
     "id": "n5-core-063",
@@ -1231,9 +1231,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「一月」という言葉を覚えます。",
-    "exampleReading": "「いちがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“一月”这个词。"
+    "example": "一月はとても寒いです。",
+    "exampleReading": "いちがつはとてもさむいです。",
+    "exampleZh": "一月非常冷。"
   },
   {
     "id": "n5-core-064",
@@ -1243,9 +1243,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「二月」という言葉を覚えます。",
-    "exampleReading": "「にがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“二月”这个词。"
+    "example": "二月に雪が降りました。",
+    "exampleReading": "にがつにゆきがふりました。",
+    "exampleZh": "二月下雪了。"
   },
   {
     "id": "n5-core-065",
@@ -1255,9 +1255,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「三月」という言葉を覚えます。",
-    "exampleReading": "「さんがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“三月”这个词。"
+    "example": "三月に友達が卒業します。",
+    "exampleReading": "さんがつにともだちがそつぎょうします。",
+    "exampleZh": "朋友三月毕业。"
   },
   {
     "id": "n5-core-066",
@@ -1267,9 +1267,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「四月」という言葉を覚えます。",
-    "exampleReading": "「しがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“四月”这个词。"
+    "example": "日本では四月に新学期が始まります。",
+    "exampleReading": "にほんではしがつにしんがっきがはじまります。",
+    "exampleZh": "在日本，新学期从四月开始。"
   },
   {
     "id": "n5-core-067",
@@ -1279,9 +1279,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「五月」という言葉を覚えます。",
-    "exampleReading": "「ごがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“五月”这个词。"
+    "example": "五月は気持ちのいい季節です。",
+    "exampleReading": "ごがつはきもちのいいきせつです。",
+    "exampleZh": "五月是令人舒适的季节。"
   },
   {
     "id": "n5-core-068",
@@ -1291,9 +1291,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「六月」という言葉を覚えます。",
-    "exampleReading": "「ろくがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“六月”这个词。"
+    "example": "六月は雨の日が多いです。",
+    "exampleReading": "ろくがつはあめのひがおおいです。",
+    "exampleZh": "六月雨天很多。"
   },
   {
     "id": "n5-core-069",
@@ -1303,9 +1303,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「七月」という言葉を覚えます。",
-    "exampleReading": "「しちがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“七月”这个词。"
+    "example": "七月から夏休みです。",
+    "exampleReading": "しちがつからなつやすみです。",
+    "exampleZh": "从七月开始放暑假。"
   },
   {
     "id": "n5-core-070",
@@ -1315,9 +1315,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「八月」という言葉を覚えます。",
-    "exampleReading": "「はちがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“八月”这个词。"
+    "example": "八月に海へ行きたいです。",
+    "exampleReading": "はちがつにうみへいきたいです。",
+    "exampleZh": "我想八月去海边。"
   },
   {
     "id": "n5-core-071",
@@ -1327,9 +1327,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「九月」という言葉を覚えます。",
-    "exampleReading": "「くがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“九月”这个词。"
+    "example": "九月になって、少し涼しくなりました。",
+    "exampleReading": "くがつになって、すこしすずしくなりました。",
+    "exampleZh": "到了九月，天气凉快了一些。"
   },
   {
     "id": "n5-core-072",
@@ -1339,9 +1339,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「十月」という言葉を覚えます。",
-    "exampleReading": "「じゅうがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“十月”这个词。"
+    "example": "十月に旅行する予定です。",
+    "exampleReading": "じゅうがつにりょこうするよていです。",
+    "exampleZh": "我计划十月去旅行。"
   },
   {
     "id": "n5-core-073",
@@ -1351,9 +1351,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「十一月」という言葉を覚えます。",
-    "exampleReading": "「じゅういちがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“十一月”这个词。"
+    "example": "十一月は日が短くなります。",
+    "exampleReading": "じゅういちがつはひがみじかくなります。",
+    "exampleZh": "十一月白天会变短。"
   },
   {
     "id": "n5-core-074",
@@ -1363,9 +1363,9 @@
     "pos": "月份",
     "level": "N5",
     "category": "时间",
-    "example": "「十二月」という言葉を覚えます。",
-    "exampleReading": "「じゅうにがつ」ということばをおぼえます。",
-    "exampleZh": "我记住“十二月”这个词。"
+    "example": "十二月は仕事が忙しいです。",
+    "exampleReading": "じゅうにがつはしごとがいそがしいです。",
+    "exampleZh": "十二月工作很忙。"
   },
   {
     "id": "n5-core-075",
@@ -1375,9 +1375,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「月曜日」という言葉を覚えます。",
-    "exampleReading": "「げつようび」ということばをおぼえます。",
-    "exampleZh": "我记住“月曜日”这个词。"
+    "example": "月曜日は朝から会議があります。",
+    "exampleReading": "げつようびはあさからかいぎがあります。",
+    "exampleZh": "星期一从早上开始有会议。"
   },
   {
     "id": "n5-core-076",
@@ -1387,9 +1387,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「火曜日」という言葉を覚えます。",
-    "exampleReading": "「かようび」ということばをおぼえます。",
-    "exampleZh": "我记住“火曜日”这个词。"
+    "example": "火曜日に日本語の授業があります。",
+    "exampleReading": "かようびににほんごのじゅぎょうがあります。",
+    "exampleZh": "星期二有日语课。"
   },
   {
     "id": "n5-core-077",
@@ -1399,9 +1399,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「水曜日」という言葉を覚えます。",
-    "exampleReading": "「すいようび」ということばをおぼえます。",
-    "exampleZh": "我记住“水曜日”这个词。"
+    "example": "水曜日は早く帰ります。",
+    "exampleReading": "すいようびははやくかえります。",
+    "exampleZh": "星期三我早点回家。"
   },
   {
     "id": "n5-core-078",
@@ -1411,9 +1411,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「木曜日」という言葉を覚えます。",
-    "exampleReading": "「もくようび」ということばをおぼえます。",
-    "exampleZh": "我记住“木曜日”这个词。"
+    "example": "木曜日に友達と昼ご飯を食べます。",
+    "exampleReading": "もくようびにともだちとひるごはんをたべます。",
+    "exampleZh": "星期四和朋友吃午饭。"
   },
   {
     "id": "n5-core-079",
@@ -1423,9 +1423,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「金曜日」という言葉を覚えます。",
-    "exampleReading": "「きんようび」ということばをおぼえます。",
-    "exampleZh": "我记住“金曜日”这个词。"
+    "example": "金曜日の夜は映画を見ます。",
+    "exampleReading": "きんようびのよるはえいがをみます。",
+    "exampleZh": "星期五晚上看电影。"
   },
   {
     "id": "n5-core-080",
@@ -1435,9 +1435,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「土曜日」という言葉を覚えます。",
-    "exampleReading": "「どようび」ということばをおぼえます。",
-    "exampleZh": "我记住“土曜日”这个词。"
+    "example": "土曜日は部屋を掃除します。",
+    "exampleReading": "どようびはへやをそうじします。",
+    "exampleZh": "星期六打扫房间。"
   },
   {
     "id": "n5-core-081",
@@ -1447,9 +1447,9 @@
     "pos": "星期",
     "level": "N5",
     "category": "时间",
-    "example": "「日曜日」という言葉を覚えます。",
-    "exampleReading": "「にちようび」ということばをおぼえます。",
-    "exampleZh": "我记住“日曜日”这个词。"
+    "example": "日曜日は家族と出かけます。",
+    "exampleReading": "にちようびはかぞくとでかけます。",
+    "exampleZh": "星期日和家人出门。"
   },
   {
     "id": "n5-core-082",
@@ -1459,9 +1459,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「朝」という言葉を覚えます。",
-    "exampleReading": "「あさ」ということばをおぼえます。",
-    "exampleZh": "我记住“朝”这个词。"
+    "example": "朝はコーヒーを飲みます。",
+    "exampleReading": "あさはこーひーをのみます。",
+    "exampleZh": "早上喝咖啡。"
   },
   {
     "id": "n5-core-083",
@@ -1471,9 +1471,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「昼」という言葉を覚えます。",
-    "exampleReading": "「ひる」ということばをおぼえます。",
-    "exampleZh": "我记住“昼”这个词。"
+    "example": "昼は会社の近くで食べます。",
+    "exampleReading": "ひるはかいしゃのちかくでたべます。",
+    "exampleZh": "中午在公司附近吃饭。"
   },
   {
     "id": "n5-core-084",
@@ -1483,9 +1483,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「夜」という言葉を覚えます。",
-    "exampleReading": "「よる」ということばをおぼえます。",
-    "exampleZh": "我记住“夜”这个词。"
+    "example": "夜は家で日本語を勉強します。",
+    "exampleReading": "よるはいえでにほんごをべんきょうします。",
+    "exampleZh": "晚上在家学习日语。"
   },
   {
     "id": "n5-core-085",
@@ -1495,9 +1495,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「夕方」という言葉を覚えます。",
-    "exampleReading": "「ゆうがた」ということばをおぼえます。",
-    "exampleZh": "我记住“夕方”这个词。"
+    "example": "夕方、スーパーで買い物をします。",
+    "exampleReading": "ゆうがた、すーぱーでかいものをします。",
+    "exampleZh": "傍晚去超市购物。"
   },
   {
     "id": "n5-core-086",
@@ -1507,9 +1507,9 @@
     "pos": "副词",
     "level": "N5",
     "category": "时间",
-    "example": "「毎朝」という言葉を覚えます。",
-    "exampleReading": "「まいあさ」ということばをおぼえます。",
-    "exampleZh": "我记住“毎朝”这个词。"
+    "example": "毎朝、顔を洗ってから朝ご飯を食べます。",
+    "exampleReading": "まいあさ、かおをあらってからあさごはんをたべます。",
+    "exampleZh": "每天早上洗脸后吃早饭。"
   },
   {
     "id": "n5-core-087",
@@ -1519,9 +1519,9 @@
     "pos": "副词",
     "level": "N5",
     "category": "时间",
-    "example": "「毎晩」という言葉を覚えます。",
-    "exampleReading": "「まいばん」ということばをおぼえます。",
-    "exampleZh": "我记住“毎晩”这个词。"
+    "example": "毎晩、寝る前に本を読みます。",
+    "exampleReading": "まいばん、ねるまえにほんをよみます。",
+    "exampleZh": "每天晚上睡前读书。"
   },
   {
     "id": "n5-core-088",
@@ -1531,9 +1531,9 @@
     "pos": "副词",
     "level": "N5",
     "category": "时间",
-    "example": "「毎日」という言葉を覚えます。",
-    "exampleReading": "「まいにち」ということばをおぼえます。",
-    "exampleZh": "我记住“毎日”这个词。"
+    "example": "毎日、日本語を少しずつ勉強しています。",
+    "exampleReading": "まいにち、にほんごをすこしずつべんきょうしています。",
+    "exampleZh": "我每天一点一点地学习日语。"
   },
   {
     "id": "n5-core-089",
@@ -1543,9 +1543,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「今」という言葉を覚えます。",
-    "exampleReading": "「いま」ということばをおぼえます。",
-    "exampleZh": "我记住“今”这个词。"
+    "example": "今、駅で友達を待っています。",
+    "exampleReading": "いま、えきでともだちをまっています。",
+    "exampleZh": "现在我正在车站等朋友。"
   },
   {
     "id": "n5-core-090",
@@ -1555,9 +1555,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "时间",
-    "example": "「今年」という言葉を覚えます。",
-    "exampleReading": "「ことし」ということばをおぼえます。",
-    "exampleZh": "我记住“今年”这个词。"
+    "example": "今年、日本語能力試験を受けます。",
+    "exampleReading": "ことし、にほんごのうりょくしけんをうけます。",
+    "exampleZh": "今年我要参加日语能力考试。"
   },
   {
     "id": "n5-core-091",
