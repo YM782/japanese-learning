@@ -487,9 +487,9 @@
     "pos": "代词",
     "level": "N5",
     "category": "人物",
-    "example": "「あなた」という言葉を覚えます。",
-    "exampleReading": "「あなた」ということばをおぼえます。",
-    "exampleZh": "我记住“あなた”这个词。"
+    "example": "あなたの名前を教えてください。",
+    "exampleReading": "あなたのなまえをおしえてください。",
+    "exampleZh": "请告诉我你的名字。"
   },
   {
     "id": "n5-core-002",
@@ -499,9 +499,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「人」という言葉を覚えます。",
-    "exampleReading": "「ひと」ということばをおぼえます。",
-    "exampleZh": "我记住“人”这个词。"
+    "example": "あの人は私の先生です。",
+    "exampleReading": "あのひとはわたしのせんせいです。",
+    "exampleZh": "那个人是我的老师。"
   },
   {
     "id": "n5-core-003",
@@ -511,9 +511,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「男」という言葉を覚えます。",
-    "exampleReading": "「おとこ」ということばをおぼえます。",
-    "exampleZh": "我记住“男”这个词。"
+    "example": "あの男の人は田中さんです。",
+    "exampleReading": "あのおとこのひとはたなかさんです。",
+    "exampleZh": "那位男士是田中先生。"
   },
   {
     "id": "n5-core-004",
@@ -523,9 +523,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「女」という言葉を覚えます。",
-    "exampleReading": "「おんな」ということばをおぼえます。",
-    "exampleZh": "我记住“女”这个词。"
+    "example": "あの女の人は医者です。",
+    "exampleReading": "あのおんなのひとはいしゃです。",
+    "exampleZh": "那位女士是医生。"
   },
   {
     "id": "n5-core-005",
@@ -535,9 +535,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「男の子」という言葉を覚えます。",
-    "exampleReading": "「おとこのこ」ということばをおぼえます。",
-    "exampleZh": "我记住“男の子”这个词。"
+    "example": "男の子が公園で遊んでいます。",
+    "exampleReading": "おとこのこがこうえんであそんでいます。",
+    "exampleZh": "男孩正在公园里玩。"
   },
   {
     "id": "n5-core-006",
@@ -547,9 +547,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「女の子」という言葉を覚えます。",
-    "exampleReading": "「おんなのこ」ということばをおぼえます。",
-    "exampleZh": "我记住“女の子”这个词。"
+    "example": "女の子は本を読んでいます。",
+    "exampleReading": "おんなのこはほんをよんでいます。",
+    "exampleZh": "女孩正在读书。"
   },
   {
     "id": "n5-core-007",
@@ -559,9 +559,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "人物",
-    "example": "「子供」という言葉を覚えます。",
-    "exampleReading": "「こども」ということばをおぼえます。",
-    "exampleZh": "我记住“子供”这个词。"
+    "example": "子供は毎日よく遊びます。",
+    "exampleReading": "こどもはまいにちよくあそびます。",
+    "exampleZh": "孩子每天都玩得很开心。"
   },
   {
     "id": "n5-core-008",
@@ -571,9 +571,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「お父さん」という言葉を覚えます。",
-    "exampleReading": "「おとうさん」ということばをおぼえます。",
-    "exampleZh": "我记住“お父さん”这个词。"
+    "example": "お父さんは会社へ行きました。",
+    "exampleReading": "おとうさんはかいしゃへいきました。",
+    "exampleZh": "爸爸去公司了。"
   },
   {
     "id": "n5-core-009",
@@ -583,9 +583,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「お母さん」という言葉を覚えます。",
-    "exampleReading": "「おかあさん」ということばをおぼえます。",
-    "exampleZh": "我记住“お母さん”这个词。"
+    "example": "お母さんは台所で料理をしています。",
+    "exampleReading": "おかあさんはだいどころでりょうりをしています。",
+    "exampleZh": "妈妈正在厨房做饭。"
   },
   {
     "id": "n5-core-010",
@@ -595,9 +595,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「お兄さん」という言葉を覚えます。",
-    "exampleReading": "「おにいさん」ということばをおぼえます。",
-    "exampleZh": "我记住“お兄さん”这个词。"
+    "example": "お兄さんは大学生です。",
+    "exampleReading": "おにいさんはだいがくせいです。",
+    "exampleZh": "哥哥是大学生。"
   },
   {
     "id": "n5-core-011",
@@ -607,9 +607,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「お姉さん」という言葉を覚えます。",
-    "exampleReading": "「おねえさん」ということばをおぼえます。",
-    "exampleZh": "我记住“お姉さん”这个词。"
+    "example": "お姉さんは毎日日本語を勉強します。",
+    "exampleReading": "おねえさんはまいにちにほんごをべんきょうします。",
+    "exampleZh": "姐姐每天学习日语。"
   },
   {
     "id": "n5-core-012",
@@ -619,9 +619,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「弟」という言葉を覚えます。",
-    "exampleReading": "「おとうと」ということばをおぼえます。",
-    "exampleZh": "我记住“弟”这个词。"
+    "example": "弟はサッカーが好きです。",
+    "exampleReading": "おとうとはさっかーがすきです。",
+    "exampleZh": "弟弟喜欢足球。"
   },
   {
     "id": "n5-core-013",
@@ -631,9 +631,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「妹」という言葉を覚えます。",
-    "exampleReading": "「いもうと」ということばをおぼえます。",
-    "exampleZh": "我记住“妹”这个词。"
+    "example": "妹は学校で勉強しています。",
+    "exampleReading": "いもうとはがっこうでべんきょうしています。",
+    "exampleZh": "妹妹正在学校学习。"
   },
   {
     "id": "n5-core-014",
@@ -643,9 +643,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「おじいさん」という言葉を覚えます。",
-    "exampleReading": "「おじいさん」ということばをおぼえます。",
-    "exampleZh": "我记住“おじいさん”这个词。"
+    "example": "おじいさんは毎朝公園を歩きます。",
+    "exampleReading": "おじいさんはまいあさこうえんをあるきます。",
+    "exampleZh": "爷爷每天早上在公园散步。"
   },
   {
     "id": "n5-core-015",
@@ -655,9 +655,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "家庭",
-    "example": "「おばあさん」という言葉を覚えます。",
-    "exampleReading": "「おばあさん」ということばをおぼえます。",
-    "exampleZh": "我记住“おばあさん”这个词。"
+    "example": "おばあさんはお茶を飲んでいます。",
+    "exampleReading": "おばあさんはおちゃをのんでいます。",
+    "exampleZh": "奶奶正在喝茶。"
   },
   {
     "id": "n5-core-016",
@@ -667,9 +667,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "职业",
-    "example": "「会社員」という言葉を覚えます。",
-    "exampleReading": "「かいしゃいん」ということばをおぼえます。",
-    "exampleZh": "我记住“会社員”这个词。"
+    "example": "父は会社員です。",
+    "exampleReading": "ちちはかいしゃいんです。",
+    "exampleZh": "父亲是公司职员。"
   },
   {
     "id": "n5-core-017",
@@ -679,9 +679,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "职业",
-    "example": "「医者」という言葉を覚えます。",
-    "exampleReading": "「いしゃ」ということばをおぼえます。",
-    "exampleZh": "我记住“医者”这个词。"
+    "example": "あの人は病院で働く医者です。",
+    "exampleReading": "あのひとはびょういんではたらくいしゃです。",
+    "exampleZh": "那个人是在医院工作的医生。"
   },
   {
     "id": "n5-core-018",
@@ -691,9 +691,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "职业",
-    "example": "「店員」という言葉を覚えます。",
-    "exampleReading": "「てんいん」ということばをおぼえます。",
-    "exampleZh": "我记住“店員”这个词。"
+    "example": "店員さんにメニューを見せてもらいました。",
+    "exampleReading": "てんいんさんにめにゅーをみせてもらいました。",
+    "exampleZh": "店员给我看了菜单。"
   },
   {
     "id": "n5-core-019",
@@ -703,9 +703,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "职业",
-    "example": "「社員」という言葉を覚えます。",
-    "exampleReading": "「しゃいん」ということばをおぼえます。",
-    "exampleZh": "我记住“社員”这个词。"
+    "example": "会社の社員は朝九時に来ます。",
+    "exampleReading": "かいしゃのしゃいんはあさくじにきます。",
+    "exampleZh": "公司的员工早上九点来。"
   },
   {
     "id": "n5-core-020",
@@ -715,9 +715,9 @@
     "pos": "代词",
     "level": "N5",
     "category": "人物",
-    "example": "「みんな」という言葉を覚えます。",
-    "exampleReading": "「みんな」ということばをおぼえます。",
-    "exampleZh": "我记住“みんな”这个词。"
+    "example": "みんなで一緒に昼ご飯を食べましょう。",
+    "exampleReading": "みんなでいっしょにひるごはんをたべましょう。",
+    "exampleZh": "大家一起吃午饭吧。"
   },
   {
     "id": "n5-core-021",
@@ -727,9 +727,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「誰」という言葉を覚えます。",
-    "exampleReading": "「だれ」ということばをおぼえます。",
-    "exampleZh": "我记住“誰”这个词。"
+    "example": "あの人は誰ですか。",
+    "exampleReading": "あのひとはだれですか。",
+    "exampleZh": "那个人是谁？"
   },
   {
     "id": "n5-core-022",
@@ -739,9 +739,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「どこ」という言葉を覚えます。",
-    "exampleReading": "「どこ」ということばをおぼえます。",
-    "exampleZh": "我记住“どこ”这个词。"
+    "example": "駅はどこですか。",
+    "exampleReading": "えきはどこですか。",
+    "exampleZh": "车站在哪里？"
   },
   {
     "id": "n5-core-023",
@@ -751,9 +751,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「何」という言葉を覚えます。",
-    "exampleReading": "「なに」ということばをおぼえます。",
-    "exampleZh": "我记住“何”这个词。"
+    "example": "これは何ですか。",
+    "exampleReading": "これはなんですか。",
+    "exampleZh": "这是什么？"
   },
   {
     "id": "n5-core-024",
@@ -763,9 +763,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「いつ」という言葉を覚えます。",
-    "exampleReading": "「いつ」ということばをおぼえます。",
-    "exampleZh": "我记住“いつ”这个词。"
+    "example": "日本へはいつ行きますか。",
+    "exampleReading": "にほんへはいついきますか。",
+    "exampleZh": "你什么时候去日本？"
   },
   {
     "id": "n5-core-025",
@@ -775,9 +775,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「どう」という言葉を覚えます。",
-    "exampleReading": "「どう」ということばをおぼえます。",
-    "exampleZh": "我记住“どう”这个词。"
+    "example": "日本の生活はどうですか。",
+    "exampleReading": "にほんのせいかつはどうですか。",
+    "exampleZh": "日本的生活怎么样？"
   },
   {
     "id": "n5-core-026",
@@ -787,9 +787,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「いくつ」という言葉を覚えます。",
-    "exampleReading": "「いくつ」ということばをおぼえます。",
-    "exampleZh": "我记住“いくつ”这个词。"
+    "example": "りんごをいくつ買いますか。",
+    "exampleReading": "りんごをいくつかいますか。",
+    "exampleZh": "你要买几个苹果？"
   },
   {
     "id": "n5-core-027",
@@ -799,9 +799,9 @@
     "pos": "疑问词",
     "level": "N5",
     "category": "疑问",
-    "example": "「いくら」という言葉を覚えます。",
-    "exampleReading": "「いくら」ということばをおぼえます。",
-    "exampleZh": "我记住“いくら”这个词。"
+    "example": "このかばんはいくらですか。",
+    "exampleReading": "このかばんはいくらですか。",
+    "exampleZh": "这个包多少钱？"
   },
   {
     "id": "n5-core-028",
@@ -811,9 +811,9 @@
     "pos": "代词",
     "level": "N5",
     "category": "人物",
-    "example": "「彼」という言葉を覚えます。",
-    "exampleReading": "「かれ」ということばをおぼえます。",
-    "exampleZh": "我记住“彼”这个词。"
+    "example": "彼は私の友達です。",
+    "exampleReading": "かれはわたしのともだちです。",
+    "exampleZh": "他是我的朋友。"
   },
   {
     "id": "n5-core-029",
@@ -823,9 +823,9 @@
     "pos": "代词",
     "level": "N5",
     "category": "人物",
-    "example": "「彼女」という言葉を覚えます。",
-    "exampleReading": "「かのじょ」ということばをおぼえます。",
-    "exampleZh": "我记住“彼女”这个词。"
+    "example": "彼女は日本語の先生です。",
+    "exampleReading": "かのじょはにほんごのせんせいです。",
+    "exampleZh": "她是日语老师。"
   },
   {
     "id": "n5-core-030",
@@ -835,9 +835,9 @@
     "pos": "代词",
     "level": "N5",
     "category": "人物",
-    "example": "「僕」という言葉を覚えます。",
-    "exampleReading": "「ぼく」ということばをおぼえます。",
-    "exampleZh": "我记住“僕”这个词。"
+    "example": "僕は毎日日本語を勉強しています。",
+    "exampleReading": "ぼくはまいにちにほんごをべんきょうしています。",
+    "exampleZh": "我每天都在学习日语。"
   },
   {
     "id": "n5-core-031",
