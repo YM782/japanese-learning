@@ -3,7 +3,7 @@
 本网站的真人录音来自多个开放授权来源，按词条和短语分别标注录音者、来源页与许可：
 
 1. **Tofugu / WaniKani**：Japanese vocabulary pronunciation audio，CC BY-SA 4.0。
-2. **Wikimedia Commons · Lingua Libre**：日本语母语者贡献的单词与短语录音。Fukujinzuke、I JethroBT 的相关文件采用 CC BY 4.0；葵心、Higa4 的下列文件采用 CC0 1.0。每条录音的具体许可以对应 Commons 文件页为准。
+2. **Wikimedia Commons · Lingua Libre**：日语发音贡献者上传的单词与短语真人录音。Fukujinzuke、I JethroBT 的相关文件采用 CC BY 4.0；葵心、Higa4 的下列文件采用 CC0 1.0。每条录音的具体许可以对应 Commons 文件页为准。
 
 - **录音资料名称：** Japanese vocabulary pronunciation audio
 - **来源项目：** [tofugu/japanese-vocabulary-pronunciation-audio](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio)
@@ -17,7 +17,7 @@
 
 ## 已接入的词条
 
-共接入 **263** 个词条，其中 N5 **256** 个。未列在下表的词条暂时使用浏览器／操作系统的日语语音合成作为备用。
+共接入 **293** 个词条，其中 N5 **286** 个。未列在下表的词条暂时使用浏览器／操作系统的日语语音合成作为备用。
 
 | 日语 | 平假名 | 级别 | 原始 MP3 |
 |---|---|---|---|
