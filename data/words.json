@@ -3475,9 +3475,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「悪い」という言葉を覚えます。",
-    "exampleReading": "「わるい」ということばをおぼえます。",
-    "exampleZh": "我记住“悪い”这个词。"
+    "example": "今日は天気が悪いので、家にいます。",
+    "exampleReading": "きょうはてんきがわるいので、いえにいます。",
+    "exampleZh": "今天天气不好，所以我待在家里。"
   },
   {
     "id": "n5-core-251",
@@ -3487,9 +3487,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「暑い」という言葉を覚えます。",
-    "exampleReading": "「あつい」ということばをおぼえます。",
-    "exampleZh": "我记住“暑い”这个词。"
+    "example": "今日は暑いですね。冷たい水を飲みましょう。",
+    "exampleReading": "きょうはあついですね。つめたいみずをのみましょう。",
+    "exampleZh": "今天真热啊。喝点冰水吧。"
   },
   {
     "id": "n5-core-252",
@@ -3499,9 +3499,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「寒い」という言葉を覚えます。",
-    "exampleReading": "「さむい」ということばをおぼえます。",
-    "exampleZh": "我记住“寒い”这个词。"
+    "example": "外は寒いので、コートを着てください。",
+    "exampleReading": "そとはさむいので、こーとをきてください。",
+    "exampleZh": "外面很冷，请穿上大衣。"
   },
   {
     "id": "n5-core-253",
@@ -3511,9 +3511,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「暖かい」という言葉を覚えます。",
-    "exampleReading": "「あたたかい」ということばをおぼえます。",
-    "exampleZh": "我记住“暖かい”这个词。"
+    "example": "今日は暖かいので、散歩に行きたいです。",
+    "exampleReading": "きょうはあたたかいので、さんぽにいきたいです。",
+    "exampleZh": "今天很暖和，我想去散步。"
   },
   {
     "id": "n5-core-254",
@@ -3523,9 +3523,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「涼しい」という言葉を覚えます。",
-    "exampleReading": "「すずしい」ということばをおぼえます。",
-    "exampleZh": "我记住“涼しい”这个词。"
+    "example": "朝は涼しくて、気持ちがいいです。",
+    "exampleReading": "あさはすずしくて、きもちがいいです。",
+    "exampleZh": "早晨很凉爽，让人感觉很舒服。"
   },
   {
     "id": "n5-core-255",
@@ -3535,9 +3535,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「冷たい」という言葉を覚えます。",
-    "exampleReading": "「つめたい」ということばをおぼえます。",
-    "exampleZh": "我记住“冷たい”这个词。"
+    "example": "暑い日は冷たいお茶がおいしいです。",
+    "exampleReading": "あついひはつめたいおちゃがおいしいです。",
+    "exampleZh": "天气热的时候，冰茶很好喝。"
   },
   {
     "id": "n5-core-256",
@@ -3547,9 +3547,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「忙しい」という言葉を覚えます。",
-    "exampleReading": "「いそがしい」ということばをおぼえます。",
-    "exampleZh": "我记住“忙しい”这个词。"
+    "example": "今週は仕事が忙しくて、休む時間がありません。",
+    "exampleReading": "こんしゅうはしごとがいそがしくて、やすむじかんがありません。",
+    "exampleZh": "这周工作很忙，没有休息时间。"
   },
   {
     "id": "n5-core-257",
@@ -3559,9 +3559,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「楽しい」という言葉を覚えます。",
-    "exampleReading": "「たのしい」ということばをおぼえます。",
-    "exampleZh": "我记住“楽しい”这个词。"
+    "example": "友達と旅行するのはとても楽しいです。",
+    "exampleReading": "ともだちとりょこうするのはとてもたのしいです。",
+    "exampleZh": "和朋友一起旅行非常开心。"
   },
   {
     "id": "n5-core-258",
@@ -3571,9 +3571,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「優しい」という言葉を覚えます。",
-    "exampleReading": "「やさしい」ということばをおぼえます。",
-    "exampleZh": "我记住“優しい”这个词。"
+    "example": "田中さんは親切で優しい人です。",
+    "exampleReading": "たなかさんはしんせつでやさしいひとです。",
+    "exampleZh": "田中先生是个亲切又温柔的人。"
   },
   {
     "id": "n5-core-259",
@@ -3583,9 +3583,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「難しい」という言葉を覚えます。",
-    "exampleReading": "「むずかしい」ということばをおぼえます。",
-    "exampleZh": "我记住“難しい”这个词。"
+    "example": "この漢字は難しいので、何度も練習します。",
+    "exampleReading": "このかんじはむずかしいので、なんどもれんしゅうします。",
+    "exampleZh": "这个汉字很难，所以我要反复练习。"
   },
   {
     "id": "n5-core-260",
@@ -3595,9 +3595,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「安い」という言葉を覚えます。",
-    "exampleReading": "「やすい」ということばをおぼえます。",
-    "exampleZh": "我记住“安い”这个词。"
+    "example": "このスーパーは野菜が安いです。",
+    "exampleReading": "このすーぱーはやさいがやすいです。",
+    "exampleZh": "这家超市的蔬菜很便宜。"
   },
   {
     "id": "n5-core-261",
@@ -3607,9 +3607,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「高い」という言葉を覚えます。",
-    "exampleReading": "「たかい」ということばをおぼえます。",
-    "exampleZh": "我记住“高い”这个词。"
+    "example": "このレストランは少し高いですが、おいしいです。",
+    "exampleReading": "このれすとらんはすこしたかいですが、おいしいです。",
+    "exampleZh": "这家餐厅有点贵，但是很好吃。"
   },
   {
     "id": "n5-core-262",
@@ -3619,9 +3619,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「古い」という言葉を覚えます。",
-    "exampleReading": "「ふるい」ということばをおぼえます。",
-    "exampleZh": "我记住“古い”这个词。"
+    "example": "祖父の家には古い時計があります。",
+    "exampleReading": "そふのいえにはふるいとけいがあります。",
+    "exampleZh": "祖父家里有一只旧钟。"
   },
   {
     "id": "n5-core-263",
@@ -3631,9 +3631,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「早い」という言葉を覚えます。",
-    "exampleReading": "「はやい」ということばをおぼえます。",
-    "exampleZh": "我记住“早い”这个词。"
+    "example": "今日はいつもより早く起きました。",
+    "exampleReading": "きょうはいつもよりはやくおきました。",
+    "exampleZh": "今天我比平时起得早。"
   },
   {
     "id": "n5-core-264",
@@ -3643,9 +3643,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「遅い」という言葉を覚えます。",
-    "exampleReading": "「おそい」ということばをおぼえます。",
-    "exampleZh": "我记住“遅い”这个词。"
+    "example": "このバスは来るのが遅いです。",
+    "exampleReading": "このばすはくるのがおそいです。",
+    "exampleZh": "这辆公交车来得很晚。"
   },
   {
     "id": "n5-core-265",
@@ -3655,9 +3655,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「おいしい」という言葉を覚えます。",
-    "exampleReading": "「おいしい」ということばをおぼえます。",
-    "exampleZh": "我记住“おいしい”这个词。"
+    "example": "このケーキは甘くておいしいです。",
+    "exampleReading": "このけーきはあまくておいしいです。",
+    "exampleZh": "这个蛋糕又甜又好吃。"
   },
   {
     "id": "n5-core-266",
@@ -3667,9 +3667,9 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「甘い」という言葉を覚えます。",
-    "exampleReading": "「あまい」ということばをおぼえます。",
-    "exampleZh": "我记住“甘い”这个词。"
+    "example": "私は甘いコーヒーが好きです。",
+    "exampleReading": "わたしはあまいこーひーがすきです。",
+    "exampleZh": "我喜欢甜咖啡。"
   },
   {
     "id": "n5-core-267",
@@ -3679,8 +3679,8 @@
     "pos": "い形容词",
     "level": "N5",
     "category": "形容词",
-    "example": "「辛い」という言葉を覚えます。",
-    "exampleReading": "「からい」ということばをおぼえます。",
-    "exampleZh": "我记住“辛い”这个词。"
+    "example": "このカレーは辛いので、水をください。",
+    "exampleReading": "このかれーはからいので、みずをください。",
+    "exampleZh": "这份咖喱很辣，请给我水。"
   }
 ]
