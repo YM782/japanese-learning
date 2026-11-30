@@ -21,6 +21,7 @@ let baseWords = [];
 let customWords = readStore(KEYS.custom, []);
 let progress = readStore(KEYS.progress, { known: [], favorites: [] });
 let levelFilter = "all";
+let categoryFilter = "all";
 let statusFilter = "all";
 let searchTerm = "";
 let visibleWords = [];
@@ -42,13 +43,14 @@ function levelName(level) {
 function filteredWords() {
   let list = allWords();
   if (levelFilter !== "all") list = list.filter((word) => word.level === levelFilter);
+  if (categoryFilter !== "all") list = list.filter((word) => (word.category || "自定义") === categoryFilter);
   if (statusFilter === "known") list = list.filter((word) => isKnown(word.id));
   if (statusFilter === "unknown") list = list.filter((word) => !isKnown(word.id));
   if (statusFilter === "favorites") list = list.filter((word) => isFavorite(word.id));
   if (searchTerm) {
     const q = searchTerm.toLocaleLowerCase();
     list = list.filter((word) => [
-      word.word, word.reading, word.meaning, word.pos,
+      word.word, word.reading, word.meaning, word.pos, word.category,
       word.example, word.exampleReading, word.exampleZh
     ].join(" ").toLocaleLowerCase().includes(q));
   }
@@ -92,7 +94,7 @@ function renderCard() {
   $("cardInner").classList.remove("is-flipped");
   const index = visibleWords.findIndex((item) => item.id === currentId);
   setText("currentCounter", (index + 1) + " / " + visibleWords.length);
-  setText("levelBadge", levelName(word.level));
+  setText("levelBadge", levelName(word.level) + " · " + (word.category || "自定义"));
   setText("wordMain", word.word);
   setText("wordReading", word.reading);
   setText("wordMeaning", word.meaning);
@@ -126,7 +128,7 @@ function renderWordList() {
     meaning.textContent = word.meaning;
     const level = document.createElement("span");
     level.className = "word-row-level";
-    level.textContent = levelName(word.level);
+    level.textContent = levelName(word.level) + " · " + (word.category || "自定义");
     const state = document.createElement("span");
     state.className = "word-row-status";
     state.textContent = isKnown(word.id) ? "✓" : (isFavorite(word.id) ? "★" : "");
@@ -194,6 +196,10 @@ function bindEvents() {
     levelFilter = event.target.value;
     render();
   });
+  $("categorySelect").addEventListener("change", (event) => {
+    categoryFilter = event.target.value;
+    render();
+  });
   document.querySelectorAll("[data-status]").forEach((button) => {
     button.addEventListener("click", () => {
       statusFilter = button.dataset.status;
@@ -232,6 +238,7 @@ function bindEvents() {
       reading: String(form.get("reading") || "").trim(),
       meaning: String(form.get("meaning") || "").trim(),
       level: String(form.get("level") || "extra"),
+      category: String(form.get("category") || "自定义"),
       pos: String(form.get("pos") || "词汇").trim(),
       example: String(form.get("example") || "").trim(),
       exampleReading: String(form.get("exampleReading") || "").trim(),
@@ -247,8 +254,10 @@ function bindEvents() {
     writeStore(KEYS.custom, customWords);
     event.currentTarget.reset();
     levelFilter = "all";
+    categoryFilter = "all";
     statusFilter = "all";
     $("levelSelect").value = "all";
+    $("categorySelect").value = "all";
     document.querySelectorAll("[data-status]").forEach((item) => item.classList.toggle("active", item.dataset.status === "all"));
     $("searchInput").value = "";
     searchTerm = "";
