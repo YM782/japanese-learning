@@ -1567,9 +1567,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「家」という言葉を覚えます。",
-    "exampleReading": "「いえ」ということばをおぼえます。",
-    "exampleZh": "我记住“家”这个词。"
+    "example": "私の家は駅の近くにあります。",
+    "exampleReading": "わたしのいえはえきのちかくにあります。",
+    "exampleZh": "我家在车站附近。"
   },
   {
     "id": "n5-core-092",
@@ -1579,9 +1579,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「うち」という言葉を覚えます。",
-    "exampleReading": "「うち」ということばをおぼえます。",
-    "exampleZh": "我记住“うち”这个词。"
+    "example": "うちは駅から歩いて十分です。",
+    "exampleReading": "うちはえきからあるいてじゅっぷんです。",
+    "exampleZh": "我家从车站走路十分钟就到。"
   },
   {
     "id": "n5-core-093",
@@ -1591,9 +1591,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「部屋」という言葉を覚えます。",
-    "exampleReading": "「へや」ということばをおぼえます。",
-    "exampleZh": "我记住“部屋”这个词。"
+    "example": "部屋をきれいに掃除しました。",
+    "exampleReading": "へやをきれいにそうじしました。",
+    "exampleZh": "我把房间打扫干净了。"
   },
   {
     "id": "n5-core-094",
@@ -1603,9 +1603,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「玄関」という言葉を覚えます。",
-    "exampleReading": "「げんかん」ということばをおぼえます。",
-    "exampleZh": "我记住“玄関”这个词。"
+    "example": "玄関で靴を脱いでください。",
+    "exampleReading": "げんかんでくつをぬいでください。",
+    "exampleZh": "请在玄关脱鞋。"
   },
   {
     "id": "n5-core-095",
@@ -1615,9 +1615,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「庭」という言葉を覚えます。",
-    "exampleReading": "「にわ」ということばをおぼえます。",
-    "exampleZh": "我记住“庭”这个词。"
+    "example": "庭にきれいな花が咲いています。",
+    "exampleReading": "にわにきれいなはながさいています。",
+    "exampleZh": "院子里开着漂亮的花。"
   },
   {
     "id": "n5-core-096",
@@ -1627,9 +1627,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「台所」という言葉を覚えます。",
-    "exampleReading": "「だいどころ」ということばをおぼえます。",
-    "exampleZh": "我记住“台所”这个词。"
+    "example": "母は台所で晩ご飯を作っています。",
+    "exampleReading": "はははだいどころでばんごはんをつくっています。",
+    "exampleZh": "妈妈正在厨房做晚饭。"
   },
   {
     "id": "n5-core-097",
@@ -1639,9 +1639,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「トイレ」という言葉を覚えます。",
-    "exampleReading": "「といれ」ということばをおぼえます。",
-    "exampleZh": "我记住“トイレ”这个词。"
+    "example": "すみません、トイレはどこですか。",
+    "exampleReading": "すみません、といれはどこですか。",
+    "exampleZh": "不好意思，请问洗手间在哪里？"
   },
   {
     "id": "n5-core-098",
@@ -1651,9 +1651,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「お風呂」という言葉を覚えます。",
-    "exampleReading": "「おふろ」ということばをおぼえます。",
-    "exampleZh": "我记住“お風呂”这个词。"
+    "example": "お風呂に入ってから寝ます。",
+    "exampleReading": "おふろにはいってからねます。",
+    "exampleZh": "我洗完澡再睡觉。"
   },
   {
     "id": "n5-core-099",
@@ -1663,9 +1663,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「会社」という言葉を覚えます。",
-    "exampleReading": "「かいしゃ」ということばをおぼえます。",
-    "exampleZh": "我记住“会社”这个词。"
+    "example": "父は東京の会社で働いています。",
+    "exampleReading": "ちちはとうきょうのかいしゃではたらいています。",
+    "exampleZh": "父亲在东京的公司工作。"
   },
   {
     "id": "n5-core-100",
@@ -1675,9 +1675,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「銀行」という言葉を覚えます。",
-    "exampleReading": "「ぎんこう」ということばをおぼえます。",
-    "exampleZh": "我记住“銀行”这个词。"
+    "example": "銀行でお金を下ろしました。",
+    "exampleReading": "ぎんこうでおかねをおろしました。",
+    "exampleZh": "我在银行取了钱。"
   },
   {
     "id": "n5-core-101",
@@ -1687,9 +1687,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「郵便局」という言葉を覚えます。",
-    "exampleReading": "「ゆうびんきょく」ということばをおぼえます。",
-    "exampleZh": "我记住“郵便局”这个词。"
+    "example": "郵便局から荷物を送りました。",
+    "exampleReading": "ゆうびんきょくからにもつをおくりました。",
+    "exampleZh": "我从邮局寄出了包裹。"
   },
   {
     "id": "n5-core-102",
@@ -1699,9 +1699,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「病院」という言葉を覚えます。",
-    "exampleReading": "「びょういん」ということばをおぼえます。",
-    "exampleZh": "我记住“病院”这个词。"
+    "example": "風邪をひいたので、病院へ行きます。",
+    "exampleReading": "かぜをひいたので、びょういんへいきます。",
+    "exampleZh": "因为感冒了，所以去医院。"
   },
   {
     "id": "n5-core-103",
@@ -1711,9 +1711,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「図書館」という言葉を覚えます。",
-    "exampleReading": "「としょかん」ということばをおぼえます。",
-    "exampleZh": "我记住“図書館”这个词。"
+    "example": "図書館で日本語の本を借りました。",
+    "exampleReading": "としょかんでにほんごのほんをかりました。",
+    "exampleZh": "我在图书馆借了日语书。"
   },
   {
     "id": "n5-core-104",
@@ -1723,9 +1723,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「公園」という言葉を覚えます。",
-    "exampleReading": "「こうえん」ということばをおぼえます。",
-    "exampleZh": "我记住“公園”这个词。"
+    "example": "天気がいいので、公園を散歩しましょう。",
+    "exampleReading": "てんきがいいので、こうえんをさんぽしましょう。",
+    "exampleZh": "天气很好，我们去公园散步吧。"
   },
   {
     "id": "n5-core-105",
@@ -1735,9 +1735,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「デパート」という言葉を覚えます。",
-    "exampleReading": "「でぱーと」ということばをおぼえます。",
-    "exampleZh": "我记住“デパート”这个词。"
+    "example": "デパートで新しい服を買いました。",
+    "exampleReading": "でぱーとであたらしいふくをかいました。",
+    "exampleZh": "我在百货商店买了新衣服。"
   },
   {
     "id": "n5-core-106",
@@ -1747,9 +1747,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「コンビニ」という言葉を覚えます。",
-    "exampleReading": "「こんびに」ということばをおぼえます。",
-    "exampleZh": "我记住“コンビニ”这个词。"
+    "example": "帰りにコンビニで水を買います。",
+    "exampleReading": "かえりにこんびにでみずをかいます。",
+    "exampleZh": "回去时在便利店买水。"
   },
   {
     "id": "n5-core-107",
@@ -1759,9 +1759,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「レストラン」という言葉を覚えます。",
-    "exampleReading": "「れすとらん」ということばをおぼえます。",
-    "exampleZh": "我记住“レストラン”这个词。"
+    "example": "駅の近くのレストランで食べましょう。",
+    "exampleReading": "えきのちかくのれすとらんでたべましょう。",
+    "exampleZh": "我们在车站附近的餐厅吃饭吧。"
   },
   {
     "id": "n5-core-108",
@@ -1771,9 +1771,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「喫茶店」という言葉を覚えます。",
-    "exampleReading": "「きっさてん」ということばをおぼえます。",
-    "exampleZh": "我记住“喫茶店”这个词。"
+    "example": "喫茶店でコーヒーを飲みながら話しました。",
+    "exampleReading": "きっさてんでこーひーをのみながらはなしました。",
+    "exampleZh": "我们在咖啡馆一边喝咖啡一边聊天。"
   },
   {
     "id": "n5-core-109",
@@ -1783,9 +1783,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「ホテル」という言葉を覚えます。",
-    "exampleReading": "「ほてる」ということばをおぼえます。",
-    "exampleZh": "我记住“ホテル”这个词。"
+    "example": "旅行のときは駅の近くのホテルに泊まります。",
+    "exampleReading": "りょこうのときはえきのちかくのほてるにとまります。",
+    "exampleZh": "旅行时我住在车站附近的酒店。"
   },
   {
     "id": "n5-core-110",
@@ -1795,9 +1795,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「大学」という言葉を覚えます。",
-    "exampleReading": "「だいがく」ということばをおぼえます。",
-    "exampleZh": "我记住“大学”这个词。"
+    "example": "兄は東京の大学で勉強しています。",
+    "exampleReading": "あにはとうきょうのだいがくでべんきょうしています。",
+    "exampleZh": "哥哥在东京的大学学习。"
   },
   {
     "id": "n5-core-111",
@@ -1807,9 +1807,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「教室」という言葉を覚えます。",
-    "exampleReading": "「きょうしつ」ということばをおぼえます。",
-    "exampleZh": "我记住“教室”这个词。"
+    "example": "教室に入る前に、ドアをノックしてください。",
+    "exampleReading": "きょうしつにはいるまえに、どあをのっくしてください。",
+    "exampleZh": "进入教室前请敲门。"
   },
   {
     "id": "n5-core-112",
@@ -1819,9 +1819,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「国」という言葉を覚えます。",
-    "exampleReading": "「くに」ということばをおぼえます。",
-    "exampleZh": "我记住“国”这个词。"
+    "example": "あなたの国では何語を話しますか。",
+    "exampleReading": "あなたのくにではなにごをはなしますか。",
+    "exampleZh": "你的国家说什么语言？"
   },
   {
     "id": "n5-core-113",
@@ -1831,9 +1831,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「町」という言葉を覚えます。",
-    "exampleReading": "「まち」ということばをおぼえます。",
-    "exampleZh": "我记住“町”这个词。"
+    "example": "この町は静かで住みやすいです。",
+    "exampleReading": "このまちはしずかですみやすいです。",
+    "exampleZh": "这个城镇安静又适合居住。"
   },
   {
     "id": "n5-core-114",
@@ -1843,9 +1843,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「海」という言葉を覚えます。",
-    "exampleReading": "「うみ」ということばをおぼえます。",
-    "exampleZh": "我记住“海”这个词。"
+    "example": "夏休みに海で泳ぎたいです。",
+    "exampleReading": "なつやすみにうみでおよぎたいです。",
+    "exampleZh": "暑假我想在海里游泳。"
   },
   {
     "id": "n5-core-115",
@@ -1855,9 +1855,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「山」という言葉を覚えます。",
-    "exampleReading": "「やま」ということばをおぼえます。",
-    "exampleZh": "我记住“山”这个词。"
+    "example": "週末に友達と山へ登ります。",
+    "exampleReading": "しゅうまつにともだちとやまへのぼります。",
+    "exampleZh": "周末和朋友去爬山。"
   },
   {
     "id": "n5-core-116",
@@ -1867,9 +1867,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「川」という言葉を覚えます。",
-    "exampleReading": "「かわ」ということばをおぼえます。",
-    "exampleZh": "我记住“川”这个词。"
+    "example": "この川の水はとてもきれいです。",
+    "exampleReading": "このかわのみずはとてもきれいです。",
+    "exampleZh": "这条河的水非常清澈。"
   },
   {
     "id": "n5-core-117",
@@ -1879,9 +1879,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "自然",
-    "example": "「空」という言葉を覚えます。",
-    "exampleReading": "「そら」ということばをおぼえます。",
-    "exampleZh": "我记住“空”这个词。"
+    "example": "今日は空が青くてきれいです。",
+    "exampleReading": "きょうはそらがあおくてきれいです。",
+    "exampleZh": "今天天空湛蓝，很漂亮。"
   },
   {
     "id": "n5-core-118",
@@ -1891,9 +1891,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「道」という言葉を覚えます。",
-    "exampleReading": "「みち」ということばをおぼえます。",
-    "exampleZh": "我记住“道”这个词。"
+    "example": "駅までの道を教えてください。",
+    "exampleReading": "えきまでのみちをおしえてください。",
+    "exampleZh": "请告诉我去车站的路。"
   },
   {
     "id": "n5-core-119",
@@ -1903,9 +1903,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「橋」という言葉を覚えます。",
-    "exampleReading": "「はし」ということばをおぼえます。",
-    "exampleZh": "我记住“橋”这个词。"
+    "example": "この橋を渡ると、駅があります。",
+    "exampleReading": "このはしをわたると、えきがあります。",
+    "exampleZh": "过了这座桥就有车站。"
   },
   {
     "id": "n5-core-120",
@@ -1915,9 +1915,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「入口」という言葉を覚えます。",
-    "exampleReading": "「いりぐち」ということばをおぼえます。",
-    "exampleZh": "我记住“入口”这个词。"
+    "example": "入口の前で待っています。",
+    "exampleReading": "いりぐちのまえでまっています。",
+    "exampleZh": "我在入口前面等。"
   },
   {
     "id": "n5-core-121",
@@ -1927,9 +1927,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "地点",
-    "example": "「出口」という言葉を覚えます。",
-    "exampleReading": "「でぐち」ということばをおぼえます。",
-    "exampleZh": "我记住“出口”这个词。"
+    "example": "出口は右側にあります。",
+    "exampleReading": "でぐちはみぎがわにあります。",
+    "exampleZh": "出口在右侧。"
   },
   {
     "id": "n5-core-122",
@@ -1939,9 +1939,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「車」という言葉を覚えます。",
-    "exampleReading": "「くるま」ということばをおぼえます。",
-    "exampleZh": "我记住“車”这个词。"
+    "example": "週末は車で買い物に行きます。",
+    "exampleReading": "しゅうまつはくるまでかいものにいきます。",
+    "exampleZh": "周末我开车去购物。"
   },
   {
     "id": "n5-core-123",
@@ -1951,9 +1951,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「自転車」という言葉を覚えます。",
-    "exampleReading": "「じてんしゃ」ということばをおぼえます。",
-    "exampleZh": "我记住“自転車”这个词。"
+    "example": "駅まで自転車で行きます。",
+    "exampleReading": "えきまでじてんしゃでいきます。",
+    "exampleZh": "我骑自行车去车站。"
   },
   {
     "id": "n5-core-124",
@@ -1963,9 +1963,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「バス」という言葉を覚えます。",
-    "exampleReading": "「ばす」ということばをおぼえます。",
-    "exampleZh": "我记住“バス”这个词。"
+    "example": "毎朝、バスで会社へ通っています。",
+    "exampleReading": "まいあさ、ばすでかいしゃへかよっています。",
+    "exampleZh": "我每天早上坐公交车去上班。"
   },
   {
     "id": "n5-core-125",
@@ -1975,9 +1975,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「タクシー」という言葉を覚えます。",
-    "exampleReading": "「たくしー」ということばをおぼえます。",
-    "exampleZh": "我记住“タクシー”这个词。"
+    "example": "雨が降っているので、タクシーで帰ります。",
+    "exampleReading": "あめがふっているので、たくしーでかえります。",
+    "exampleZh": "因为正在下雨，所以我坐出租车回家。"
   },
   {
     "id": "n5-core-126",
@@ -1987,9 +1987,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「飛行機」という言葉を覚えます。",
-    "exampleReading": "「ひこうき」ということばをおぼえます。",
-    "exampleZh": "我记住“飛行機”这个词。"
+    "example": "明日の朝、飛行機で大阪へ行きます。",
+    "exampleReading": "あしたのあさ、ひこうきでおおさかへいきます。",
+    "exampleZh": "明天早上我坐飞机去大阪。"
   },
   {
     "id": "n5-core-127",
@@ -1999,9 +1999,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「船」という言葉を覚えます。",
-    "exampleReading": "「ふね」ということばをおぼえます。",
-    "exampleZh": "我记住“船”这个词。"
+    "example": "船に乗って島へ行きました。",
+    "exampleReading": "ふねにのってしまへいきました。",
+    "exampleZh": "我坐船去了岛上。"
   },
   {
     "id": "n5-core-128",
@@ -2011,9 +2011,9 @@
     "pos": "名词",
     "level": "N5",
     "category": "交通",
-    "example": "「地下鉄」という言葉を覚えます。",
-    "exampleReading": "「ちかてつ」ということばをおぼえます。",
-    "exampleZh": "我记住“地下鉄”这个词。"
+    "example": "地下鉄で新宿まで行けます。",
+    "exampleReading": "ちかてつでしんじゅくまでいけます。",
+    "exampleZh": "可以坐地铁到新宿。"
   },
   {
     "id": "n5-core-129",
