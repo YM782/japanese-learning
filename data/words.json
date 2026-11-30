@@ -3460,12 +3460,12 @@
     "word": "いい",
     "reading": "いい",
     "meaning": "好；不错",
-    "pos": "い形容词",
+    "pos": "い形容词（特殊变化）",
     "level": "N5",
     "category": "形容词",
-    "example": "「いい」という言葉を覚えます。",
-    "exampleReading": "「いい」ということばをおぼえます。",
-    "exampleZh": "我记住“いい”这个词。"
+    "example": "この本はとてもいいです。",
+    "exampleReading": "このほんはとてもいいです。",
+    "exampleZh": "这本书非常好。"
   },
   {
     "id": "n5-core-250",
