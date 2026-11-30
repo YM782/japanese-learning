@@ -62,3 +62,16 @@
 本倉庫用於整理原創學習筆記與第三方資料索引，不代表擁有外部教材或課程的版權。請勿複製整本付費教材、答案冊或受著作權保護的課程內容；整理時請撰寫自己的說明並標註來源。
 
 Start with [COURSE-INDEX.md](COURSE-INDEX.md)（課程索引），再閱讀 [STUDY-ROADMAP.md](STUDY-ROADMAP.md)（學習路線）與 [SOURCES.md](SOURCES.md)（資料來源）。
+
+
+## Japanese Pronunciation Flashcards（日语发音卡片网站）
+
+- Website: https://ym782.github.io/japanese-learning/
+- Open the site to review Japanese words with the kanji on the first line and hiragana directly underneath.
+- Each card includes a Chinese meaning, word class, a Japanese example sentence, its hiragana reading, and a Chinese translation.
+- Pronunciation uses the Japanese voice supplied by the browser or operating system through Web Speech API. It is not a set of pre-recorded native-speaker MP3 files; available voice quality depends on the device.
+- Search by kanji, hiragana, or Chinese; filter by N5/N4/拓展; mark words as mastered; save favorites; add personal words; export personal words as JSON.
+- Learning progress and custom words are stored locally in the current browser.
+- GitHub Actions deploys the static site to GitHub Pages after pushes to `main`.
+
+JLPT level labels are study guidance, not an official exhaustive vocabulary list. The site starts with a compact N5/N4 starter deck and can be expanded gradually.
