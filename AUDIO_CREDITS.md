@@ -340,3 +340,11 @@
 | 例句 | 来源页 | 录音者 | 许可 |
 |---|---|---|---|
 | コーヒーを入れます。 | [Commons 文件页](https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-Fukujinzuke-%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99.wav) | Fukujinzuke | CC BY 4.0 |
+
+
+## 生活场景训练中的词汇录音复用
+
+- 场景学习数据：[`data/study-items.json`](data/study-items.json)
+- 当前 18 个场景包含 72 个重点词汇卡片，其中 22 个场景词汇卡片直接复用词汇库中已署名的真人 MP3（20 个不同词条）。
+- Tofugu / WaniKani 词汇录音继续遵守 CC BY-SA 4.0；Wikimedia Commons 录音按各自文件页所列许可和署名要求使用。
+- 对话中的真人录音仅用于与原录音文字完全一致的短语；没有匹配到许可录音的完整句子仍使用浏览器／操作系统日语语音，不将其标记为真人录音。
