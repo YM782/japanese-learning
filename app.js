@@ -18,6 +18,7 @@ function writeStore(key, value) {
 }
 
 let baseWords = [];
+let basePhrases = [];
 let customWords = readStore(KEYS.custom, []);
 let progress = readStore(KEYS.progress, { known: [], favorites: [] });
 let levelFilter = "all";
@@ -109,15 +110,59 @@ function renderCard() {
   setText("exampleReading", word.exampleReading || "");
   setText("exampleChinese", word.exampleZh || "");
   $("speakWord").textContent = word.audioUrl ? "🔊 听真人发音" : "🔊 听单词发音";
-  $("speakExample").textContent = "🔊 听例句（设备语音）";
+  const wordAudioSource = word.audioSourceLabel || "Tofugu / WaniKani";
+  $("speakExample").textContent = word.exampleAudioUrl ? "🔊 听真人例句 MP3" : "🔊 听例句（设备语音）";
   setText("voiceStatus", word.audioUrl
-    ? "真人录音 MP3：Tofugu / WaniKani。声音为开放授权录音，可能包含不同录音者。"
+    ? "真人录音 MP3：" + wordAudioSource + "。声音为开放授权录音，可能包含不同录音者。"
     : "这个词暂时没有匹配的开放授权真人录音；点击发音按钮将使用设备日语语音。");
   $("favoriteButton").classList.toggle("is-active", isFavorite(word.id));
   $("favoriteButton").textContent = isFavorite(word.id) ? "★ 已收藏" : "☆ 收藏";
   $("knownButton").classList.toggle("is-active", isKnown(word.id));
   $("knownButton").textContent = isKnown(word.id) ? "✓ 已掌握" : "✓ 我掌握了";
   updateDeckProgress();
+}
+function renderPhrases() {
+  const container = $("phraseList");
+  if (!container) return;
+  container.replaceChildren();
+  basePhrases.forEach((phrase) => {
+    const card = document.createElement("article");
+    card.className = "phrase-card";
+
+    const top = document.createElement("div");
+    top.className = "phrase-top";
+    const category = document.createElement("span");
+    category.className = "phrase-category";
+    category.textContent = phrase.category || "日常表达";
+    const credit = document.createElement("span");
+    credit.className = "phrase-credit";
+    credit.textContent = "真人录音 · " + (phrase.audioLicense || "开放授权");
+    top.append(category, credit);
+
+    const japanese = document.createElement("h3");
+    japanese.className = "phrase-japanese";
+    japanese.textContent = phrase.japanese;
+    const reading = document.createElement("p");
+    reading.className = "phrase-reading";
+    reading.textContent = phrase.reading;
+    const meaning = document.createElement("p");
+    meaning.className = "phrase-meaning";
+    meaning.textContent = phrase.meaning;
+    const usage = document.createElement("p");
+    usage.className = "phrase-usage";
+    usage.textContent = phrase.usage;
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "phrase-audio-button";
+    button.textContent = "🔊 听真人发音 MP3";
+    button.addEventListener("click", () => playWordAudio(phrase));
+
+    card.append(top, japanese, reading, meaning, usage, button);
+    container.appendChild(card);
+  });
+  const count = $("phraseCount");
+  if (count) count.textContent = basePhrases.length + " 条真人录音";
 }
 function renderWordList() {
   const container = $("wordList");
@@ -203,6 +248,7 @@ function playWordAudio(word) {
     playJapanese(word.reading);
     return;
   }
+  const sourceLabel = word.audioSourceLabel || "Tofugu / WaniKani";
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   if (currentAudio) {
     currentAudio.pause();
@@ -223,7 +269,7 @@ function playWordAudio(word) {
     if (currentAudio === audio) currentAudio = null;
     setText("voiceStatus", "真人 MP3 播放完成。例句使用设备日语语音。");
   }, { once: true });
-  setText("voiceStatus", "正在播放真人录音 MP3（Tofugu / WaniKani）。");
+  setText("voiceStatus", "正在播放真人录音 MP3（" + sourceLabel + "）。");
   audio.play().catch(fallback);
 }
 function toggleItem(listName, id) {
@@ -266,7 +312,16 @@ function bindEvents() {
   });
   $("speakExample").addEventListener("click", () => {
     const word = visibleWords.find((item) => item.id === currentId);
-    if (word && word.example) playJapanese(word.example);
+    if (!word || !word.example) return;
+    if (word.exampleAudioUrl) {
+      playWordAudio({
+        audioUrl: word.exampleAudioUrl,
+        reading: word.exampleReading,
+        audioSourceLabel: word.exampleAudioSourceLabel || "Wikimedia Commons · Lingua Libre"
+      });
+    } else {
+      playJapanese(word.example);
+    }
   });
   $("favoriteButton").addEventListener("click", () => {
     if (currentId) toggleItem("favorites", currentId);
@@ -361,9 +416,16 @@ async function init() {
     baseWords = [];
     setText("voiceStatus", "词库加载失败，请刷新页面或检查网络连接。");
   }
+  try {
+    const phraseResponse = await fetch("./data/phrases.json");
+    if (phraseResponse.ok) basePhrases = await phraseResponse.json();
+  } catch (error) {
+    basePhrases = [];
+  }
   bindEvents();
   updateVoiceStatus();
   if ("speechSynthesis" in window) window.speechSynthesis.onvoiceschanged = updateVoiceStatus;
   render();
+  renderPhrases();
 }
 init();
