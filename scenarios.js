@@ -2,6 +2,9 @@ const $ = (id) => document.getElementById(id);
 const STORAGE_KEY = "jp_life_scenarios_progress_v1";
 const DAILY_GOAL = 3;
 let studyData = null;
+let studyItems = null;
+let reviewMode = false;
+let reviewReveal = false;
 let activeCategory = "family";
 let activeSceneId = null;
 let translationsHidden = false;
@@ -20,10 +23,11 @@ function readProgress() {
       completed: Array.isArray(value.completed) ? value.completed : [],
       mistakes: Array.isArray(value.mistakes) ? value.mistakes : [],
       activityDates: Array.isArray(value.activityDates) ? value.activityDates : [],
-      todayCompletions: value.todayCompletions && typeof value.todayCompletions === "object" ? value.todayCompletions : {}
+      todayCompletions: value.todayCompletions && typeof value.todayCompletions === "object" ? value.todayCompletions : {},
+      reviewCards: value.reviewCards && typeof value.reviewCards === "object" ? value.reviewCards : {}
     };
   } catch {
-    return { completed: [], mistakes: [], activityDates: [], todayCompletions: {} };
+    return { completed: [], mistakes: [], activityDates: [], todayCompletions: {}, reviewCards: {} };
   }
 }
 function saveProgress() {
@@ -77,6 +81,9 @@ function updateStats() {
   $("statPercent").textContent = totalScenes ? Math.round(completed / totalScenes * 100) + "%" : "0%";
   $("statToday").textContent = Math.min(getTodayCount(), DAILY_GOAL) + "/" + DAILY_GOAL;
   $("statStreak").textContent = getStreak() + "天";
+  const dueCount=getDueStudyCards().length;
+  if($("statDue"))$("statDue").textContent=dueCount;
+  if($("reviewDueCount"))$("reviewDueCount").textContent=dueCount;
 }
 function renderCategories() {
   const container = $("categoryTabs");
@@ -94,6 +101,7 @@ function renderCategories() {
   container.querySelectorAll("[data-category]").forEach((button) => {
     button.addEventListener("click", () => {
       activeCategory = button.dataset.category;
+      reviewMode = false;
       activeSceneId = filteredScenes()[0]?.id || null;
       renderCategories();
       renderSceneList();
@@ -119,12 +127,46 @@ function renderSceneList() {
   container.querySelectorAll("[data-scene]").forEach((button) => {
     button.addEventListener("click", () => {
       activeSceneId = button.dataset.scene;
+      reviewMode = false;
       renderSceneList();
       renderScene();
     });
   });
 }
+
+function allStudyCards(){if(!studyItems)return[];return studyItems.scenes.flatMap(s=>[
+...(s.vocabulary||[]).map(x=>({...x,id:s.id+":v:"+x.id,sceneId:s.id,sceneTitle:studyData.scenes.find(z=>z.id===s.id)?.title||"",type:"vocabulary"})),
+...(s.grammar||[]).map(x=>({...x,id:s.id+":g:"+x.id,sceneId:s.id,sceneTitle:studyData.scenes.find(z=>z.id===s.id)?.title||"",type:"grammar"}))]);}
+function getDueStudyCards(){const n=Date.now();return allStudyCards().filter(c=>{const s=progress.reviewCards[c.id];return !s||!s.dueAt||s.dueAt<=n;}).sort((a,b)=>(progress.reviewCards[a.id]?.dueAt||0)-(progress.reviewCards[b.id]?.dueAt||0));}
+function reviewStatus(id){const s=progress.reviewCards[id];if(!s)return"新卡 · 待学习";return s.dueAt<=Date.now()?"到期复习":"下次："+new Date(s.dueAt).toLocaleDateString();}
+function ruby(word,reading){return"<ruby>"+escapeHtml(word)+"<rt>"+escapeHtml(reading)+"</rt></ruby>";}
+function renderStudySection(scene){
+ const s=studyItems?.scenes.find(x=>x.id===scene.id);if(!s)return"";
+ const vocab=(s.vocabulary||[]).map(x=>{const id=scene.id+":v:"+x.id;return'<article class="study-card"><div class="study-card-top"><span class="study-type">重点词汇</span><span class="study-level">'+escapeHtml(x.level||"")+'</span></div><h4 lang="ja">'+ruby(x.word,x.reading)+'</h4><p class="study-reading">'+escapeHtml(x.reading)+'</p><p class="study-meaning">'+escapeHtml(x.meaning)+'</p><p class="study-status">'+escapeHtml(reviewStatus(id))+'</p><button type="button" class="study-audio-button '+(x.audioUrl?"native":"")+'" data-play-study="'+escapeHtml(id)+'">'+(x.audioUrl?"🔊 真人词汇 MP3":"🔊 设备日语语音")+'</button></article>';}).join("");
+ const grammar=(s.grammar||[]).map(x=>{const id=scene.id+":g:"+x.id;return'<article class="grammar-card"><div class="study-card-top"><span class="study-type">重点语法</span><span class="study-level">'+escapeHtml(x.level||"")+'</span></div><h4 lang="ja">'+escapeHtml(x.pattern)+'</h4><p class="grammar-explanation">'+escapeHtml(x.explanation)+'</p><p class="grammar-formation"><strong>接续：</strong>'+escapeHtml(x.formation)+'</p><p class="grammar-example" lang="ja">'+escapeHtml(x.example)+'</p><p class="study-reading">'+escapeHtml(x.exampleReading)+'</p><p class="study-meaning">'+escapeHtml(x.exampleMeaning)+'</p><p class="study-status">'+escapeHtml(reviewStatus(id))+'</p><button type="button" class="study-audio-button" data-play-study="'+escapeHtml(id)+'">🔊 听语法例句（设备语音）</button></article>';}).join("");
+ return'<section class="study-section"><div class="study-section-heading"><div><p class="side-label">VOCABULARY & GRAMMAR</p><h3>本场景重点学习</h3></div><span>'+(s.vocabulary||[]).length+'个词汇 · '+(s.grammar||[]).length+'个语法</span></div><h4 class="study-subheading">重点词汇</h4><div class="study-grid">'+vocab+'</div><h4 class="study-subheading">重点语法</h4><div class="grammar-grid">'+grammar+'</div></section>';
+}
+function updateReviewSchedule(card,q){
+ const now=Date.now(),old=progress.reviewCards[card.id]||{repetitions:0,intervalDays:0,lapses:0};let reps=old.repetitions||0,days=old.intervalDays||0,lapses=old.lapses||0,due;
+ if(q===0){reps=0;days=0;lapses++;due=now+600000;}
+ else if(q===1){reps=Math.max(1,reps);days=days?Math.max(1,Math.round(days*1.2)):1;due=now+days*86400000;}
+ else if(q===2){days=reps===0?1:reps===1?3:Math.max(4,Math.round(days*2.2));reps++;due=now+days*86400000;}
+ else{days=reps===0?4:reps===1?8:Math.max(7,Math.round(days*2.8));reps++;due=now+days*86400000;}
+ progress.reviewCards[card.id]={repetitions:reps,intervalDays:days,lapses,dueAt:due,lastReviewedAt:now,lastQuality:q};recordActivity();saveProgress();updateStats();
+}
+function renderReviewQueue(){
+ const box=$("sceneContent"),due=getDueStudyCards(),c=due[0];
+ if(!c){box.innerHTML='<div class="review-hero"><p class="side-label">SPACED REPETITION</p><h2>今天的复习完成了</h2><p>目前没有到期卡片。已学内容会按间隔自动安排下一次复习。</p><button type="button" class="next-button" id="backToStudy">返回场景学习</button></div>';$("backToStudy").addEventListener("click",()=>{reviewMode=false;renderScene();});return;}
+ const front=c.type==="vocabulary"?'<div class="review-japanese" lang="ja">'+ruby(c.word,c.reading)+'</div><p class="review-reading">'+escapeHtml(c.reading)+'</p>':'<div class="review-japanese review-grammar" lang="ja">'+escapeHtml(c.pattern)+'</div>';
+ const answer=c.type==="vocabulary"?'<p class="review-answer">'+escapeHtml(c.meaning)+'</p><p class="review-example" lang="ja">'+escapeHtml(c.example)+'</p><p class="study-reading">'+escapeHtml(c.exampleReading)+'</p><p class="study-meaning">'+escapeHtml(c.exampleMeaning)+'</p>':'<p class="review-answer">'+escapeHtml(c.explanation)+'</p><p class="grammar-formation"><strong>接续：</strong>'+escapeHtml(c.formation)+'</p><p class="review-example" lang="ja">'+escapeHtml(c.example)+'</p><p class="study-reading">'+escapeHtml(c.exampleReading)+'</p><p class="study-meaning">'+escapeHtml(c.exampleMeaning)+'</p>';
+ box.innerHTML='<div class="review-hero"><p class="side-label">SPACED REPETITION · N5 — N3</p><h2>间隔复习</h2><p>先回想词义或语法用法，再显示答案。按实际掌握程度安排下次复习。</p><div class="review-progress"><span>当前到期 '+due.length+' 张</span><span>每次显示一张</span></div></div><article class="review-flashcard"><div class="review-card-meta"><span>'+(c.type==="vocabulary"?"重点词汇":"重点语法")+'</span><span>'+escapeHtml(c.sceneTitle)+'</span><span>'+escapeHtml(c.level||"")+'</span></div>'+front+(reviewReveal?'<div class="review-answer-panel">'+answer+'</div>':'<button type="button" class="reveal-answer-button" id="revealReviewAnswer">显示答案</button>')+(reviewReveal?'<div class="review-rating"><p>你对这张卡片的掌握程度？</p><div class="review-rating-grid"><button type="button" data-review-quality="0" class="again">忘了 · 10分钟</button><button type="button" data-review-quality="1" class="hard">困难 · 1天</button><button type="button" data-review-quality="2" class="good">记住 · 递增</button><button type="button" data-review-quality="3" class="easy">简单 · 更长间隔</button></div></div>':'')+'</article>';
+ const reveal=$("revealReviewAnswer");if(reveal)reveal.addEventListener("click",()=>{reviewReveal=true;renderReviewQueue();});
+ box.querySelectorAll("[data-review-quality]").forEach(b=>b.addEventListener("click",()=>{updateReviewSchedule(c,Number(b.dataset.reviewQuality));reviewReveal=false;renderReviewQueue();}));
+}
+function playStudyItem(item,button){stopPlayback();const say=item.word||item.example||item.pattern;if(!item.audioUrl){button.textContent="设备日语语音 · 非真人";return speakJapanese(say);}return new Promise(resolve=>{const a=new Audio(item.audioUrl);playbackAudio=a;const done=()=>{if(playbackAudio===a)playbackAudio=null;resolve(true);};a.addEventListener("ended",done,{once:true});a.addEventListener("error",async()=>{button.textContent="MP3不可用，改用设备语音";await speakJapanese(say);done();},{once:true});a.play().then(()=>button.textContent="正在播放真人词汇 MP3").catch(async()=>{button.textContent="MP3不可用，改用设备语音";await speakJapanese(say);done();});});}
+
 function renderScene() {
+  if(reviewMode){renderReviewQueue();return;}
   const scene = currentScene();
   const container = $("sceneContent");
   if (!scene) {
@@ -175,6 +217,7 @@ function renderScene() {
       '<button type="button" class="tool-button" data-action="toggle-translation">' + (translationsHidden ? "显示中文翻译" : "隐藏中文翻译") + '</button>' +
     '</div>' +
     '<div class="dialogue-list">' + lines + '</div>' +
+    renderStudySection(scene) +
     '<div class="tip-panel"><strong>日语使用提示</strong>' + escapeHtml(scene.tip) + '</div>' +
     '<section class="quiz-panel">' +
       '<div class="quiz-heading"><h3>听力小测</h3><span class="scene-pill">LISTENING CHECK</span></div>' +
@@ -332,6 +375,9 @@ function startShadowing(line, feedback) {
   catch { feedback.textContent = "无法启动麦克风。请检查麦克风是否被其他程序占用。"; }
 }
 function bindSceneEvents(scene) {
+  const study=studyItems?.scenes.find(x=>x.id===scene.id);
+  const cards=[...(study?.vocabulary||[]).map(x=>({...x,id:scene.id+":v:"+x.id})),...(study?.grammar||[]).map(x=>({...x,id:scene.id+":g:"+x.id}))];
+  $("sceneContent").querySelectorAll("[data-play-study]").forEach(b=>b.addEventListener("click",()=>{const item=cards.find(x=>x.id===b.dataset.playStudy);if(item)playStudyItem(item,b);}));
   $("sceneContent").querySelectorAll("[data-play-line]").forEach((button) => {
     button.addEventListener("click", () => {
       const index = Number(button.dataset.playLine);
@@ -405,11 +451,14 @@ function bindSceneEvents(scene) {
 }
 async function init() {
   try {
-    const response = await fetch("./data/scenarios.json");
+    const [response,studyResponse] = await Promise.all([fetch("./data/scenarios.json"),fetch("./data/study-items.json")]);
     if (!response.ok) throw new Error("场景数据加载失败");
-    studyData = await response.json();
+    if (!studyResponse.ok) throw new Error("词汇和语法数据加载失败");
+    [studyData,studyItems] = await Promise.all([response.json(),studyResponse.json()]);
     activeSceneId = studyData.scenes[0]?.id || null;
     updateStats();
+    const reviewButton=$("reviewQueueButton");
+    if(reviewButton)reviewButton.addEventListener("click",()=>{reviewMode=true;reviewReveal=false;renderReviewQueue();});
     renderCategories();
     renderSceneList();
     renderScene();
