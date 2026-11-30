@@ -161,3 +161,7 @@ kbd { display: inline-block; min-width: 23px; padding: 3px 5px; border: 1px soli
   .hero-stamp { display: none; }
   .card-hint { display: none; }
 }
+
+/* Link to the daily-life scenario training module */
+.header-note-link { color: var(--red-dark); text-decoration: none; transition: color .2s ease; }
+.header-note-link:hover { color: var(--green); text-decoration: underline; }
