@@ -2923,9 +2923,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「ある」という言葉を覚えます。",
-    "exampleReading": "「ある」ということばをおぼえます。",
-    "exampleZh": "我记住“ある”这个词。"
+    "example": "テーブルの上に本があります。",
+    "exampleReading": "てーぶるのうえにほんがあります。",
+    "exampleZh": "桌子上有一本书。"
   },
   {
     "id": "n5-core-205",
@@ -2935,9 +2935,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「いる」という言葉を覚えます。",
-    "exampleReading": "「いる」ということばをおぼえます。",
-    "exampleZh": "我记住“いる”这个词。"
+    "example": "公園に子供がたくさんいます。",
+    "exampleReading": "こうえんにこどもがたくさんいます。",
+    "exampleZh": "公园里有很多孩子。"
   },
   {
     "id": "n5-core-206",
@@ -2947,9 +2947,9 @@
     "pos": "三类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「する」という言葉を覚えます。",
-    "exampleReading": "「する」ということばをおぼえます。",
-    "exampleZh": "我记住“する”这个词。"
+    "example": "週末は家で料理をします。",
+    "exampleReading": "しゅうまつはいえでりょうりをします。",
+    "exampleZh": "周末我在家做饭。"
   },
   {
     "id": "n5-core-207",
@@ -2959,9 +2959,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「寝る」という言葉を覚えます。",
-    "exampleReading": "「ねる」ということばをおぼえます。",
-    "exampleZh": "我记住“寝る”这个词。"
+    "example": "今日は疲れたので、早く寝ます。",
+    "exampleReading": "きょうはつかれたので、はやくねます。",
+    "exampleZh": "今天很累，所以早点睡。"
   },
   {
     "id": "n5-core-208",
@@ -2971,9 +2971,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「起きる」という言葉を覚えます。",
-    "exampleReading": "「おきる」ということばをおぼえます。",
-    "exampleZh": "我记住“起きる”这个词。"
+    "example": "毎朝六時に起きて、散歩します。",
+    "exampleReading": "まいあさろくじにおきて、さんぽします。",
+    "exampleZh": "我每天早上六点起床，然后散步。"
   },
   {
     "id": "n5-core-209",
@@ -2983,9 +2983,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「働く」という言葉を覚えます。",
-    "exampleReading": "「はたらく」ということばをおぼえます。",
-    "exampleZh": "我记住“働く”这个词。"
+    "example": "兄は東京の会社で働いています。",
+    "exampleReading": "あにはとうきょうのかいしゃではたらいています。",
+    "exampleZh": "哥哥在东京的公司工作。"
   },
   {
     "id": "n5-core-210",
@@ -2995,9 +2995,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「休む」という言葉を覚えます。",
-    "exampleReading": "「やすむ」ということばをおぼえます。",
-    "exampleZh": "我记住“休む”这个词。"
+    "example": "熱があるので、今日は学校を休みます。",
+    "exampleReading": "ねつがあるので、きょうはがっこうをやすみます。",
+    "exampleZh": "因为发烧，今天向学校请假。"
   },
   {
     "id": "n5-core-211",
@@ -3007,9 +3007,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「帰る」という言葉を覚えます。",
-    "exampleReading": "「かえる」ということばをおぼえます。",
-    "exampleZh": "我记住“帰る”这个词。"
+    "example": "仕事が終わったら、まっすぐ家に帰ります。",
+    "exampleReading": "しごとがおわったら、まっすぐいえにかえります。",
+    "exampleZh": "工作结束后，我直接回家。"
   },
   {
     "id": "n5-core-212",
@@ -3019,9 +3019,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「出る」という言葉を覚えます。",
-    "exampleReading": "「でる」ということばをおぼえます。",
-    "exampleZh": "我记住“出る”这个词。"
+    "example": "毎朝七時に家を出ます。",
+    "exampleReading": "まいあさしちじにいえをでます。",
+    "exampleZh": "我每天早上七点出门。"
   },
   {
     "id": "n5-core-213",
@@ -3031,9 +3031,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「入る」という言葉を覚えます。",
-    "exampleReading": "「はいる」ということばをおぼえます。",
-    "exampleZh": "我记住“入る”这个词。"
+    "example": "部屋に入る前に、ノックしてください。",
+    "exampleReading": "へやにはいるまえに、のっくしてください。",
+    "exampleZh": "进房间前请敲门。"
   },
   {
     "id": "n5-core-214",
@@ -3043,9 +3043,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「作る」という言葉を覚えます。",
-    "exampleReading": "「つくる」ということばをおぼえます。",
-    "exampleZh": "我记住“作る”这个词。"
+    "example": "週末に家族のためにカレーを作ります。",
+    "exampleReading": "しゅうまつにかぞくのためにかれーをつくります。",
+    "exampleZh": "周末我为家人做咖喱。"
   },
   {
     "id": "n5-core-215",
@@ -3055,9 +3055,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「読む」という言葉を覚えます。",
-    "exampleReading": "「よむ」ということばをおぼえます。",
-    "exampleZh": "我记住“読む”这个词。"
+    "example": "電車の中で本を読んでいます。",
+    "exampleReading": "でんしゃのなかでほんをよんでいます。",
+    "exampleZh": "我正在电车里读书。"
   },
   {
     "id": "n5-core-216",
@@ -3067,9 +3067,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「書く」という言葉を覚えます。",
-    "exampleReading": "「かく」ということばをおぼえます。",
-    "exampleZh": "我记住“書く”这个词。"
+    "example": "ノートに新しい単語を書いてください。",
+    "exampleReading": "のーとにあたらしいたんごをかいてください。",
+    "exampleZh": "请在笔记本上写下新单词。"
   },
   {
     "id": "n5-core-217",
@@ -3079,9 +3079,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「待つ」という言葉を覚えます。",
-    "exampleReading": "「まつ」ということばをおぼえます。",
-    "exampleZh": "我记住“待つ”这个词。"
+    "example": "駅で友達を三十分待ちました。",
+    "exampleReading": "えきでともだちをさんじゅっぷんまちました。",
+    "exampleZh": "我在车站等了朋友三十分钟。"
   },
   {
     "id": "n5-core-218",
@@ -3091,9 +3091,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「会う」という言葉を覚えます。",
-    "exampleReading": "「あう」ということばをおぼえます。",
-    "exampleZh": "我记住“会う”这个词。"
+    "example": "明日、駅で友達に会います。",
+    "exampleReading": "あした、えきでともだちにあいます。",
+    "exampleZh": "明天我在车站和朋友见面。"
   },
   {
     "id": "n5-core-219",
@@ -3103,9 +3103,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「分かる」という言葉を覚えます。",
-    "exampleReading": "「わかる」ということばをおぼえます。",
-    "exampleZh": "我记住“分かる”这个词。"
+    "example": "この説明がよく分かりません。",
+    "exampleReading": "このせつめいがよくわかりません。",
+    "exampleZh": "我不太明白这个说明。"
   },
   {
     "id": "n5-core-220",
@@ -3115,9 +3115,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「知る」という言葉を覚えます。",
-    "exampleReading": "「しる」ということばをおぼえます。",
-    "exampleZh": "我记住“知る”这个词。"
+    "example": "田中さんの電話番号を知っていますか。",
+    "exampleReading": "たなかさんのでんわばんごうをしっていますか。",
+    "exampleZh": "你知道田中先生的电话号码吗？"
   },
   {
     "id": "n5-core-221",
@@ -3127,9 +3127,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「教える」という言葉を覚えます。",
-    "exampleReading": "「おしえる」ということばをおぼえます。",
-    "exampleZh": "我记住“教える”这个词。"
+    "example": "先生が文法を分かりやすく教えてくれました。",
+    "exampleReading": "せんせいがぶんぽうをわかりやすくおしえてくれました。",
+    "exampleZh": "老师清楚易懂地给我讲解了语法。"
   },
   {
     "id": "n5-core-222",
@@ -3139,9 +3139,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「習う」という言葉を覚えます。",
-    "exampleReading": "「ならう」ということばをおぼえます。",
-    "exampleZh": "我记住“習う”这个词。"
+    "example": "週に二回、先生に日本語を習っています。",
+    "exampleReading": "しゅうににかい、せんせいににほんごをならっています。",
+    "exampleZh": "我每周跟老师学两次日语。"
   },
   {
     "id": "n5-core-223",
@@ -3151,9 +3151,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「覚える」という言葉を覚えます。",
-    "exampleReading": "「おぼえる」ということばをおぼえます。",
-    "exampleZh": "我记住“覚える”这个词。"
+    "example": "新しい漢字をノートに書いて覚えます。",
+    "exampleReading": "あたらしいかんじをのーとにかいておぼえます。",
+    "exampleZh": "我把新汉字写在笔记本上记住。"
   },
   {
     "id": "n5-core-224",
@@ -3163,9 +3163,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「忘れる」という言葉を覚えます。",
-    "exampleReading": "「わすれる」ということばをおぼえます。",
-    "exampleZh": "我记住“忘れる”这个词。"
+    "example": "大切な約束を忘れないでください。",
+    "exampleReading": "たいせつなやくそくをわすれないでください。",
+    "exampleZh": "请不要忘记重要的约定。"
   },
   {
     "id": "n5-core-225",
@@ -3175,9 +3175,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「考える」という言葉を覚えます。",
-    "exampleReading": "「かんがえる」ということばをおぼえます。",
-    "exampleZh": "我记住“考える”这个词。"
+    "example": "週末に次の旅行について考えます。",
+    "exampleReading": "しゅうまつにつぎのりょこうについてかんがえます。",
+    "exampleZh": "周末我会考虑下一次旅行的事。"
   },
   {
     "id": "n5-core-226",
@@ -3187,9 +3187,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「使う」という言葉を覚えます。",
-    "exampleReading": "「つかう」ということばをおぼえます。",
-    "exampleZh": "我记住“使う”这个词。"
+    "example": "このアプリの使い方を教えてください。",
+    "exampleReading": "このあぷりのつかいかたをおしえてください。",
+    "exampleZh": "请告诉我这个应用程序的使用方法。"
   },
   {
     "id": "n5-core-227",
@@ -3199,9 +3199,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「開ける」という言葉を覚えます。",
-    "exampleReading": "「あける」ということばをおぼえます。",
-    "exampleZh": "我记住“開ける”这个词。"
+    "example": "寒いので、窓を閉めてもいいですか。",
+    "exampleReading": "さむいので、まどをしめてもいいですか。",
+    "exampleZh": "天气很冷，可以关上窗户吗？"
   },
   {
     "id": "n5-core-228",
@@ -3211,9 +3211,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「閉める」という言葉を覚えます。",
-    "exampleReading": "「しめる」ということばをおぼえます。",
-    "exampleZh": "我记住“閉める”这个词。"
+    "example": "出かける前に、部屋のドアを閉めます。",
+    "exampleReading": "でかけるまえに、へやのどあをしめます。",
+    "exampleZh": "出门前我会关上房间的门。"
   },
   {
     "id": "n5-core-229",
@@ -3223,9 +3223,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「つける」という言葉を覚えます。",
-    "exampleReading": "「つける」ということばをおぼえます。",
-    "exampleZh": "我记住“つける”这个词。"
+    "example": "暑いので、エアコンをつけてください。",
+    "exampleReading": "あついので、えあこんをつけてください。",
+    "exampleZh": "天气很热，请打开空调。"
   },
   {
     "id": "n5-core-230",
@@ -3235,9 +3235,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「消す」という言葉を覚えます。",
-    "exampleReading": "「けす」ということばをおぼえます。",
-    "exampleZh": "我记住“消す”这个词。"
+    "example": "部屋を出るとき、電気を消してください。",
+    "exampleReading": "へやをでるとき、でんきをけしてください。",
+    "exampleZh": "离开房间时请关灯。"
   },
   {
     "id": "n5-core-231",
@@ -3247,9 +3247,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「立つ」という言葉を覚えます。",
-    "exampleReading": "「たつ」ということばをおぼえます。",
-    "exampleZh": "我记住“立つ”这个词。"
+    "example": "ここに立って、写真を撮りましょう。",
+    "exampleReading": "ここにたって、しゃしんをとりましょう。",
+    "exampleZh": "站在这里拍张照片吧。"
   },
   {
     "id": "n5-core-232",
@@ -3259,9 +3259,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「座る」という言葉を覚えます。",
-    "exampleReading": "「すわる」ということばをおぼえます。",
-    "exampleZh": "我记住“座る”这个词。"
+    "example": "疲れたので、少し座ってもいいですか。",
+    "exampleReading": "つかれたので、すこしすわってもいいですか。",
+    "exampleZh": "我有点累，可以坐一会儿吗？"
   },
   {
     "id": "n5-core-233",
@@ -3271,9 +3271,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「歩く」という言葉を覚えます。",
-    "exampleReading": "「あるく」ということばをおぼえます。",
-    "exampleZh": "我记住“歩く”这个词。"
+    "example": "駅まで歩いて行きます。",
+    "exampleReading": "えきまであるいていきます。",
+    "exampleZh": "我步行去车站。"
   },
   {
     "id": "n5-core-234",
@@ -3283,9 +3283,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「走る」という言葉を覚えます。",
-    "exampleReading": "「はしる」ということばをおぼえます。",
-    "exampleZh": "我记住“走る”这个词。"
+    "example": "毎朝、公園で三十分走ります。",
+    "exampleReading": "まいあさ、こうえんでさんじゅっぷんはしります。",
+    "exampleZh": "我每天早上在公园跑三十分钟。"
   },
   {
     "id": "n5-core-235",
@@ -3295,9 +3295,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「泳ぐ」という言葉を覚えます。",
-    "exampleReading": "「およぐ」ということばをおぼえます。",
-    "exampleZh": "我记住“泳ぐ”这个词。"
+    "example": "夏はプールで泳ぎます。",
+    "exampleReading": "なつはぷーるでおよぎます。",
+    "exampleZh": "夏天我在游泳池游泳。"
   },
   {
     "id": "n5-core-236",
@@ -3307,9 +3307,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「遊ぶ」という言葉を覚えます。",
-    "exampleReading": "「あそぶ」ということばをおぼえます。",
-    "exampleZh": "我记住“遊ぶ”这个词。"
+    "example": "日曜日は友達と公園で遊びました。",
+    "exampleReading": "にちようびはともだちとこうえんであそびました。",
+    "exampleZh": "星期日我和朋友在公园玩了。"
   },
   {
     "id": "n5-core-237",
@@ -3319,9 +3319,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「歌う」という言葉を覚えます。",
-    "exampleReading": "「うたう」ということばをおぼえます。",
-    "exampleZh": "我记住“歌う”这个词。"
+    "example": "お風呂に入りながら歌を歌います。",
+    "exampleReading": "おふろにはいりながらうたをうたいます。",
+    "exampleZh": "我一边洗澡一边唱歌。"
   },
   {
     "id": "n5-core-238",
@@ -3331,9 +3331,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「踊る」という言葉を覚えます。",
-    "exampleReading": "「おどる」ということばをおぼえます。",
-    "exampleZh": "我记住“踊る”这个词。"
+    "example": "祭りでみんなと一緒に踊りました。",
+    "exampleReading": "まつりでみんなといっしょにおどりました。",
+    "exampleZh": "我在祭典上和大家一起跳舞。"
   },
   {
     "id": "n5-core-239",
@@ -3343,9 +3343,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「乗る」という言葉を覚えます。",
-    "exampleReading": "「のる」ということばをおぼえます。",
-    "exampleZh": "我记住“乗る”这个词。"
+    "example": "毎朝、電車に乗って会社へ行きます。",
+    "exampleReading": "まいあさ、でんしゃにのってかいしゃへいきます。",
+    "exampleZh": "我每天早上坐电车去公司。"
   },
   {
     "id": "n5-core-240",
@@ -3355,9 +3355,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「降りる」という言葉を覚えます。",
-    "exampleReading": "「おりる」ということばをおぼえます。",
-    "exampleZh": "我记住“降りる”这个词。"
+    "example": "次の駅で電車を降ります。",
+    "exampleReading": "つぎのえきででんしゃをおります。",
+    "exampleZh": "我在下一站下车。"
   },
   {
     "id": "n5-core-241",
@@ -3367,9 +3367,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「持つ」という言葉を覚えます。",
-    "exampleReading": "「もつ」ということばをおぼえます。",
-    "exampleZh": "我记住“持つ”这个词。"
+    "example": "重い荷物を持ってくれて、ありがとう。",
+    "exampleReading": "おもいにもつをもってくれて、ありがとう。",
+    "exampleZh": "谢谢你帮我拿这么重的行李。"
   },
   {
     "id": "n5-core-242",
@@ -3379,9 +3379,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「送る」という言葉を覚えます。",
-    "exampleReading": "「おくる」ということばをおぼえます。",
-    "exampleZh": "我记住“送る”这个词。"
+    "example": "母に誕生日のプレゼントを送りました。",
+    "exampleReading": "ははにたんじょうびのぷれぜんとをおくりました。",
+    "exampleZh": "我给妈妈寄了生日礼物。"
   },
   {
     "id": "n5-core-243",
@@ -3391,9 +3391,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「もらう」という言葉を覚えます。",
-    "exampleReading": "「もらう」ということばをおぼえます。",
-    "exampleZh": "我记住“もらう”这个词。"
+    "example": "友達から日本のお菓子をもらいました。",
+    "exampleReading": "ともだちからにほんのおかしをもらいました。",
+    "exampleZh": "我从朋友那里收到了日本点心。"
   },
   {
     "id": "n5-core-244",
@@ -3403,9 +3403,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「あげる」という言葉を覚えます。",
-    "exampleReading": "「あげる」ということばをおぼえます。",
-    "exampleZh": "我记住“あげる”这个词。"
+    "example": "妹にかわいいノートをあげました。",
+    "exampleReading": "いもうとにかわいいのーとをあげました。",
+    "exampleZh": "我送给妹妹一本可爱的笔记本。"
   },
   {
     "id": "n5-core-245",
@@ -3415,9 +3415,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「くれる」という言葉を覚えます。",
-    "exampleReading": "「くれる」ということばをおぼえます。",
-    "exampleZh": "我记住“くれる”这个词。"
+    "example": "友達が駅まで車で送ってくれました。",
+    "exampleReading": "ともだちがえきまでくるまでおくってくれました。",
+    "exampleZh": "朋友开车送我到了车站。"
   },
   {
     "id": "n5-core-246",
@@ -3427,9 +3427,9 @@
     "pos": "二类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「借りる」という言葉を覚えます。",
-    "exampleReading": "「かりる」ということばをおぼえます。",
-    "exampleZh": "我记住“借りる”这个词。"
+    "example": "図書館で日本語の本を借りました。",
+    "exampleReading": "としょかんでにほんごのほんをかりました。",
+    "exampleZh": "我在图书馆借了日语书。"
   },
   {
     "id": "n5-core-247",
@@ -3439,9 +3439,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「返す」という言葉を覚えます。",
-    "exampleReading": "「かえす」ということばをおぼえます。",
-    "exampleZh": "我记住“返す”这个词。"
+    "example": "借りた本は来週返します。",
+    "exampleReading": "かりたほんはらいしゅうかえします。",
+    "exampleZh": "借来的书下周归还。"
   },
   {
     "id": "n5-core-248",
@@ -3451,9 +3451,9 @@
     "pos": "一类动词",
     "level": "N5",
     "category": "动词",
-    "example": "「洗う」という言葉を覚えます。",
-    "exampleReading": "「あらう」ということばをおぼえます。",
-    "exampleZh": "我记住“洗う”这个词。"
+    "example": "食事の前に、野菜をよく洗います。",
+    "exampleReading": "しょくじのまえに、やさいをよくあらいます。",
+    "exampleZh": "吃饭前我会把蔬菜仔细洗干净。"
   },
   {
     "id": "n5-core-249",
