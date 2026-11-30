@@ -143,3 +143,63 @@ button { cursor: pointer; }
 @media (max-width: 680px) {
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+
+/* Scene vocabulary, grammar and spaced-repetition review */
+.review-entry { margin-bottom: 18px; }
+.review-queue-button { width:100%; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:13px 14px; border:1px solid #d8c7a9; border-radius:12px; background:#fff9ec; color:var(--ink); text-align:left; }
+.review-queue-button strong,.review-queue-button small { display:block; }
+.review-queue-button strong { font-size:13px; }
+.review-queue-button small { margin-top:4px; color:var(--muted); font-size:10px; font-weight:400; }
+.review-queue-button b { min-width:34px; height:34px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:#fff; font-size:14px; }
+.review-queue-button:hover { border-color:#c5a76d; background:#fff4dd; }
+.due-stat strong { color:var(--red-dark); }
+.study-section { margin-top:18px; padding:21px; border:1px solid var(--line); border-radius:17px; background:rgba(255,253,248,.9); }
+.study-section-heading { display:flex; align-items:end; justify-content:space-between; gap:12px; margin-bottom:15px; }
+.study-section-heading h3 { margin:0; font-family:"Noto Serif SC","Noto Serif JP",serif; font-size:21px; }
+.study-section-heading > span { color:var(--muted); font-size:11px; white-space:nowrap; }
+.study-subheading { margin:18px 0 10px; font-size:14px; }
+.study-grid,.grammar-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.study-card,.grammar-card { min-width:0; padding:14px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+.study-card-top { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.study-type { color:var(--green); font-size:10px; font-weight:800; }
+.study-level { padding:3px 7px; border-radius:99px; background:#f0eadf; color:#777; font-size:9px; }
+.study-card h4,.grammar-card h4 { margin:10px 0 3px; font-family:"Noto Sans JP","Yu Gothic",sans-serif; font-size:20px; font-weight:650; }
+.study-card ruby rt { color:var(--red); font-size:10px; }
+.study-reading { margin:3px 0 0; color:#947c72; font-size:11px; line-height:1.7; }
+.study-meaning { margin:5px 0 0; color:#4e5b61; font-size:12px; line-height:1.65; }
+.study-status { margin:9px 0 7px; color:var(--muted); font-size:10px; }
+.study-audio-button { padding:7px 9px; border:1px solid var(--line); border-radius:8px; background:#fffdf8; color:var(--ink); font-size:10px; }
+.study-audio-button.native { border-color:#cbd9cd; color:var(--green); }
+.grammar-explanation,.grammar-formation { margin:7px 0; color:#59636a; font-size:12px; line-height:1.75; }
+.grammar-formation { padding:7px 9px; border-radius:8px; background:#f5f1e8; }
+.grammar-example { margin:9px 0 0; font-family:"Noto Sans JP","Yu Gothic",sans-serif; font-size:14px; line-height:1.8; }
+.review-hero { margin-bottom:15px; padding:22px 24px; border:1px solid var(--line); border-radius:17px; background:var(--card); }
+.review-hero h2 { margin:0; font-family:"Noto Serif SC","Noto Serif JP",serif; font-size:27px; }
+.review-hero > p:not(.side-label) { color:var(--muted); font-size:13px; line-height:1.8; }
+.review-progress { display:flex; justify-content:space-between; gap:10px; padding-top:10px; border-top:1px solid var(--line); color:var(--muted); font-size:11px; }
+.review-flashcard { padding:26px; border:1px solid #dcd2c4; border-radius:18px; background:#fffdf8; box-shadow:var(--shadow); text-align:center; }
+.review-card-meta { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; color:var(--muted); font-size:10px; }
+.review-japanese { margin:28px 0 5px; font-family:"Noto Sans JP","Yu Gothic",sans-serif; font-size:clamp(30px,5vw,44px); line-height:1.7; }
+.review-japanese rt { color:var(--red); font-size:13px; }
+.review-grammar { font-size:34px; }
+.review-reading { color:#947c72; font-size:13px; }
+.reveal-answer-button { margin:22px auto 0; padding:11px 24px; border:0; border-radius:9px; background:var(--green); color:#fff; font-size:13px; }
+.review-answer-panel { max-width:620px; margin:22px auto 0; padding:18px; border-radius:12px; background:#f5f1e8; text-align:left; }
+.review-answer { margin:0 0 10px; font-size:17px; font-weight:750; line-height:1.7; }
+.review-example { margin:10px 0 0; font-family:"Noto Sans JP","Yu Gothic",sans-serif; font-size:17px; line-height:1.8; }
+.review-rating { margin-top:22px; }
+.review-rating > p { color:var(--muted); font-size:12px; }
+.review-rating-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.review-rating-grid button { min-height:48px; padding:8px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink); font-size:11px; }
+.review-rating-grid .again { border-color:#e3b8ae; color:#a43e32; }
+.review-rating-grid .hard { border-color:#e3d2ae; color:#89631e; }
+.review-rating-grid .good { border-color:#c4d5c6; color:#426b59; }
+.review-rating-grid .easy { border-color:#b9d4d8; color:#316c78; }
+.review-rating-grid button:hover { filter:brightness(.97); }
+@media(max-width:760px) {
+  .study-grid,.grammar-grid { grid-template-columns:1fr; }
+  .study-section-heading { align-items:start; flex-direction:column; }
+  .review-rating-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .review-flashcard { padding:19px 14px; }
+}
