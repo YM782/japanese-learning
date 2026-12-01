@@ -19,8 +19,17 @@ function writeStore(key, value) {
 
 let baseWords = [];
 let basePhrases = [];
-let customWords = readStore(KEYS.custom, []);
-let progress = readStore(KEYS.progress, { known: [], favorites: [] });
+function validWord(word) {
+  return word && typeof word === "object" &&
+    ["id", "word", "reading", "meaning"].every((key) => typeof word[key] === "string" && word[key].trim());
+}
+const storedCustomWords = readStore(KEYS.custom, []);
+let customWords = Array.isArray(storedCustomWords) ? storedCustomWords.filter(validWord) : [];
+const storedProgress = readStore(KEYS.progress, {});
+let progress = {
+  known: Array.isArray(storedProgress?.known) ? storedProgress.known.filter((id) => typeof id === "string") : [],
+  favorites: Array.isArray(storedProgress?.favorites) ? storedProgress.favorites.filter((id) => typeof id === "string") : []
+};
 let levelFilter = "all";
 let categoryFilter = "all";
 let statusFilter = "all";
@@ -429,14 +438,45 @@ function updateVoiceStatus() {
     setText("voiceStatus", "尚未检测到日语语音。可在 Windows 设置中安装日语语音，或检查浏览器语音支持。");
   }
 }
+function showVocabularyWarning(message) {
+  let notice = $("vocabularyLoadWarning");
+  if (!notice) {
+    notice = document.createElement("p");
+    notice.id = "vocabularyLoadWarning";
+    notice.className = "vocabulary-note";
+    notice.setAttribute("role", "status");
+    notice.setAttribute("aria-live", "polite");
+    const hero = document.querySelector(".hero");
+    if (hero) hero.insertAdjacentElement("afterend", notice);
+    else document.body.prepend(notice);
+  }
+  notice.textContent = [notice.textContent, message].filter(Boolean).join(" ");
+}
 async function init() {
   try {
     const response = await fetch("./data/words.json");
     if (!response.ok) throw new Error("Vocabulary data could not be loaded");
-    baseWords = await response.json();
+    const words = await response.json();
+    if (!Array.isArray(words) || !words.every(validWord)) throw new Error("Invalid vocabulary data");
+    baseWords = words;
   } catch (error) {
     baseWords = [];
-    setText("voiceStatus", "词库加载失败，请刷新页面或检查网络连接。");
+    showVocabularyWarning("基础词库加载失败，请刷新页面或检查网络连接；已保存的自定义词汇仍可使用。");
+  }
+  try {
+    const response = await fetch("./data/vocabulary-expansion.json");
+    if (!response.ok) throw new Error("Vocabulary expansion could not be loaded");
+    const words = await response.json();
+    if (!Array.isArray(words) || !words.every(validWord)) throw new Error("Invalid vocabulary expansion");
+    const ids = new Set(baseWords.map((word) => word.id));
+    for (const word of words) {
+      if (!ids.has(word.id)) {
+        baseWords.push(word);
+        ids.add(word.id);
+      }
+    }
+  } catch (error) {
+    showVocabularyWarning("扩展词库暂未加载成功，原有词库可继续学习。请刷新页面重试。");
   }
   try {
     const phraseResponse = await fetch("./data/phrases.json");

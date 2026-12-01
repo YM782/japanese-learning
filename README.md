@@ -18,7 +18,7 @@
 | `01-kana-and-pronunciation/` | 五十音、清音、濁音、半濁音、拗音、促音、長音與發音 |
 | `02-vocabulary/` | 高頻詞彙、主題詞彙、單字卡與複習表 |
 | `03-grammar-n5/` | N5 語法、助詞、句型與動詞變化 |
-| `data/study-items.json` | 30个生活与职场场景的重点词汇、语法与间隔复习卡片 |
+| `data/study-items.json` | 32个生活与职场场景的重点词汇、语法与间隔复习卡片 |
 | `04-grammar-n4/` | N4 語法、複合句型與進階表達 |
 | `05-textbook-notes/` | 《新標準日本語》各課筆記 |
 | `06-listening-and-speaking/` | 聽力、跟讀、日常會話與角色扮演 |
@@ -75,18 +75,25 @@ Start with [COURSE-INDEX.md](COURSE-INDEX.md)（課程索引），再閱讀 [STU
 - Learning progress and custom words are stored locally in the current browser.
 - GitHub Pages publishes the static site from the source configured under Settings → Pages. After a commit, allow a few minutes for deployment and check the Pages status if the page has not updated.
 
-The vocabulary deck now contains 1,379 entries: 740 N5 and 639 N4 (1,304 from OpenJLPT plus 75 curated additions). JLPT labels are unofficial community-level approximations, not an official exhaustive list. The deck has 945 human-audio links. There are 307 Chinese example translations; where a new source example has no Chinese translation, the card shows its original English reference rather than inventing a translation.
+The vocabulary deck now contains 1,439 entries: 740 N5, 639 N4, and 60 life/IT expansion entries (1,304 from OpenJLPT plus 75 earlier curated additions and 60 original expansion entries). JLPT labels are unofficial community-level approximations, not an official exhaustive list. The deck has 945 human-audio links. There are 380 Chinese example translations; where a new source example has no Chinese translation, the card shows its original English reference rather than inventing a translation.
 
 
 ## Japanese Daily-life Scenario Training（日语生活场景训练）
 
 - Training page: https://ym782.github.io/japanese-learning/scenarios.html
-- The current release includes 30 practical dialogues and 201 dialogue lines across eight themes: family, work, going out, dining, social life, shopping, IT workplace, and independent living and worker rights.
+- The current release includes 32 practical dialogues and 206 dialogue lines across eight themes: family, work, going out, dining, social life, shopping, IT workplace, and independent living and worker rights.
 - Each dialogue line provides Japanese text, hiragana reading, and Chinese translation. Ruby furigana is shown above many kanji, with a full hiragana reading underneath.
 - Listen to individual lines or the full dialogue, hide/reveal translations, and complete a short listening quiz for each scene.
-- Ten dialogue-line placements currently use verified open-license human MP3 recordings (five distinct expressions); lines with a verified open-license recording play the credited human MP3. Other lines use the Japanese voice available from the browser or operating system; these are clearly labeled as device speech, not human recordings.
+- Fifteen dialogue-line placements currently use verified open-license human MP3 recordings (ten distinct expressions); lines with a verified open-license recording play the credited human MP3. Other lines use the Japanese voice available from the browser or operating system; these are clearly labeled as device speech, not human recordings.
 - The shadowing button uses browser Japanese speech recognition when supported. Microphone access is requested by the browser; recognition accuracy depends on the device, environment, and pronunciation.
 - Scene completion is stored in the current browser using local storage. It is not automatically synchronized across devices.
 - Audio attribution and license details are documented in [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
 
-The expanded course now includes hotel check-in, clothing shopping, Shinkansen tickets, entry-level IT job interviews, workplace network troubleshooting, rental-contract questions, six dedicated N3 IT workplace dialogues, and six independent-living and worker-rights dialogues covering social insurance, payslips and taxes, employment conditions, clinic visits, moving procedures, and labour consultation. Each of the 30 scenes has four focused vocabulary cards and two grammar cards (120 vocabulary items and 60 grammar points total). Twenty-two scene vocabulary-card placements reuse licensed human word MP3s from the existing vocabulary collection; the rest are clearly labelled as device speech. The ten dialogue MP3 placements are exact short-phrase recordings, not stitched word audio; other full dialogue sentences still use the browser/device Japanese voice until matching licensed sentence recordings are found. A spaced-repetition queue now covers 180 vocabulary and grammar cards and uses Again (10 minutes), Hard (1 day), Good (1/3/7 days and then increasing intervals), and Easy (4/8 days and then increasing intervals). Review scheduling, daily progress, the three-scene daily goal, study streaks, and listening-quiz mistakes are stored locally in the current browser.
+The expanded course now includes hotel check-in, clothing shopping, Shinkansen tickets, entry-level IT job interviews, workplace network troubleshooting, rental-contract questions, six dedicated N3 IT workplace dialogues, and six independent-living and worker-rights dialogues covering social insurance, payslips and taxes, employment conditions, clinic visits, moving procedures, and labour consultation. The 32 scenes contain 128 vocabulary items and 65 grammar points in total. Twenty-two scene vocabulary-card placements reuse licensed human word MP3s from the existing vocabulary collection; the rest are clearly labelled as device speech. The fifteen dialogue MP3 placements are exact short-phrase recordings, not stitched word audio; other full dialogue sentences still use the browser/device Japanese voice until matching licensed sentence recordings are found. A spaced-repetition queue now covers 193 vocabulary and grammar cards and uses Again (10 minutes), Hard (1 day), Good (1/3/7 days and then increasing intervals), and Easy (4/8 days and then increasing intervals). Review scheduling, daily progress, the three-scene daily goal, study streaks, and listening-quiz mistakes are stored locally in the current browser.
+
+## 词汇扩展与语法练习（2026-12-01）
+
+- 新增 `data/vocabulary-expansion.json`：60 个生活与 IT 职场词汇，统一标为“拓展”，均有假名、中文、原创日语例句、例句读音和中文翻译。主卡片页合并加载，可按“拓展词汇”与“IT职场”筛选；没有声称新增真人录音。
+- 新增 [语法学习与练习](https://ym782.github.io/japanese-learning/grammar.html)：24 个 N5/N4 参考主题、48 道原创练习，提供接续、说明、例句、读音、翻译与易错提醒。
+- 支持搜索、等级筛选、错题本和到期复习。答错后 10 分钟复习，到期前马上改对仍保留原复习时间；到期答对后逐步延长至最多 30 天。
+- 语法进度使用独立浏览器存储键；原词条 ID、已有音频和正常的收藏/掌握/自定义词汇记录保留。旧格式或异常的记录会作容错处理；扩展词库加载失败时显示提示，基础词库仍可使用。

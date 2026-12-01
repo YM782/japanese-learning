@@ -1,9 +1,10 @@
 {
   "updatedAt": "2026-12-01",
-  "totalWords": 1379,
+  "totalWords": 1439,
   "byLevel": {
     "N5": 740,
-    "N4": 639
+    "N4": 639,
+    "extra": 60
   },
   "sourceVocabulary": {
     "openjlpt": {
@@ -15,7 +16,8 @@
       "levelNote": "Unofficial community approximations based on Jonathan Waller's lists; JLPT has not published official vocabulary lists since 2010."
     },
     "existingCuratedAdditions": 63,
-    "lifeSupplement": 12
+    "lifeSupplement": 12,
+    "originalLifeAndITExpansion": 60
   },
   "chineseGlosses": {
     "repository": "lxl66566/Japanese-Chinese-thesaurus",
@@ -26,11 +28,11 @@
     "manualReadingOrMeaningCorrections": 5
   },
   "examples": {
-    "source": "Tatoeba via OpenJLPT",
+    "source": "Base examples: Tatoeba via OpenJLPT and earlier curated material; expansion: 60 original examples",
     "license": "CC BY 2.0 FR",
-    "withJapaneseText": 1364,
-    "withFurigana": 1297,
-    "withChineseTranslation": 320,
+    "withJapaneseText": 1424,
+    "withFurigana": 1357,
+    "withChineseTranslation": 380,
     "withEnglishReference": 1046
   },
   "audio": {
@@ -44,6 +46,8 @@
   "notes": [
     "Existing vocabulary IDs and Chinese examples are preserved for exact word+reading matches.",
     "New entries without Chinese example translations show the original English reference when available.",
-    "The JLPT level assignments are unofficial community guidance, not an official word list."
-  ]
+    "The JLPT level assignments are unofficial community guidance, not an official word list.",
+    "The 60 original life and IT expansion entries are labelled extra, with original Japanese examples, readings and Chinese translations. Existing base IDs are unchanged."
+  ],
+  "expansionFile": "data/vocabulary-expansion.json"
 }
