@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "language": "ja-JP",
+  "frames": [
+    {
+      "id": "jp-041",
+      "category": "交通与出行",
+      "level": "N5",
+      "pattern": "〜へ行きたいです",
+      "template": "{0}へ行きたいです。",
+      "readingTemplate": "{0}へいきたいです。",
+      "rubyTemplate": "{0}へ<ruby>行<rt>い</rt></ruby>きたいです。",
+      "translationTemplate": "我想去{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "東京",
+              "reading": "とうきょう",
+              "zh": "东京",
+              "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>"
+            },
+            {
+              "text": "駅",
+              "reading": "えき",
+              "zh": "车站",
+              "ruby": "<ruby>駅<rt>えき</rt></ruby>"
+            },
+            {
+              "text": "空港",
+              "reading": "くうこう",
+              "zh": "机场",
+              "ruby": "<ruby>空港<rt>くうこう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-042",
+      "category": "交通与出行",
+      "level": "N5",
+      "pattern": "〜までお願いします",
+      "template": "{0}までお願いします。",
+      "readingTemplate": "{0}までおねがいします。",
+      "rubyTemplate": "{0}までお<ruby>願<rt>ねが</rt></ruby>いします。",
+      "translationTemplate": "麻烦送我到{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "駅",
+              "reading": "えき",
+              "zh": "车站",
+              "ruby": "<ruby>駅<rt>えき</rt></ruby>"
+            },
+            {
+              "text": "ホテル",
+              "reading": "ほてる",
+              "zh": "酒店",
+              "ruby": "ホテル"
+            },
+            {
+              "text": "空港",
+              "reading": "くうこう",
+              "zh": "机场",
+              "ruby": "<ruby>空港<rt>くうこう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-043",
+      "category": "交通与出行",
+      "level": "N5",
+      "pattern": "〜行きは何番線ですか",
+      "template": "{0}行きは何番線ですか。",
+      "readingTemplate": "{0}ゆきはなんばんせんですか。",
+      "rubyTemplate": "{0}<ruby>行<rt>ゆ</rt></ruby>きは<ruby>何番線<rt>なんばんせん</rt></ruby>ですか。",
+      "translationTemplate": "开往{0}的车是几号站台？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "新宿",
+              "reading": "しんじゅく",
+              "zh": "新宿",
+              "ruby": "<ruby>新宿<rt>しんじゅく</rt></ruby>"
+            },
+            {
+              "text": "横浜",
+              "reading": "よこはま",
+              "zh": "横滨",
+              "ruby": "<ruby>横浜<rt>よこはま</rt></ruby>"
+            },
+            {
+              "text": "京都",
+              "reading": "きょうと",
+              "zh": "京都",
+              "ruby": "<ruby>京都<rt>きょうと</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-044",
+      "category": "交通与出行",
+      "level": "N4",
+      "pattern": "〜で乗り換えます",
+      "template": "{0}で乗り換えます。",
+      "readingTemplate": "{0}でのりかえます。",
+      "rubyTemplate": "{0}で<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えます。",
+      "translationTemplate": "我在{0}换乘。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "新宿駅",
+              "reading": "しんじゅくえき",
+              "zh": "新宿站",
+              "ruby": "<ruby>新宿駅<rt>しんじゅくえき</rt></ruby>"
+            },
+            {
+              "text": "次の駅",
+              "reading": "つぎのえき",
+              "zh": "下一站",
+              "ruby": "<ruby>次の駅<rt>つぎのえき</rt></ruby>"
+            },
+            {
+              "text": "東京駅",
+              "reading": "とうきょうえき",
+              "zh": "东京站",
+              "ruby": "<ruby>東京駅<rt>とうきょうえき</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-045",
+      "category": "交通与出行",
+      "level": "N4",
+      "pattern": "〜に間に合いますか",
+      "template": "今からこの電車に{0}か。",
+      "readingTemplate": "いまからこのでんしゃに{0}か。",
+      "rubyTemplate": "<ruby>今<rt>いま</rt></ruby>からこの<ruby>電車<rt>でんしゃ</rt></ruby>に{0}か。",
+      "translationTemplate": "现在出发还能赶上这班电车吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "間に合います",
+              "reading": "まにあいます",
+              "zh": "赶得上",
+              "ruby": "<ruby>間に合います<rt>まにあいます</rt></ruby>"
+            },
+            {
+              "text": "乗れます",
+              "reading": "のれます",
+              "zh": "能乘坐",
+              "ruby": "<ruby>乗れます<rt>のれます</rt></ruby>"
+            },
+            {
+              "text": "間に合わないでしょう",
+              "reading": "まにあわないでしょう",
+              "zh": "恐怕赶不上",
+              "ruby": "<ruby>間に合わないでしょう<rt>まにあわないでしょう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-046",
+      "category": "交通与出行",
+      "level": "N4",
+      "pattern": "〜が遅れています",
+      "template": "{0}が遅れています。",
+      "readingTemplate": "{0}がおくれています。",
+      "rubyTemplate": "{0}が<ruby>遅<rt>おく</rt></ruby>れています。",
+      "translationTemplate": "{0}晚点了。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ",
+              "zh": "电车",
+              "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>"
+            },
+            {
+              "text": "バス",
+              "reading": "ばす",
+              "zh": "公交车",
+              "ruby": "バス"
+            },
+            {
+              "text": "飛行機",
+              "reading": "ひこうき",
+              "zh": "飞机",
+              "ruby": "<ruby>飛行機<rt>ひこうき</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-047",
+      "category": "交通与出行",
+      "level": "N4",
+      "pattern": "〜までどのくらいかかりますか",
+      "template": "ここから{0}までどのくらいかかりますか。",
+      "readingTemplate": "ここから{0}までどのくらいかかりますか。",
+      "rubyTemplate": "ここから{0}までどのくらいかかりますか。",
+      "translationTemplate": "从这里到{0}需要多久？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "駅",
+              "reading": "えき",
+              "zh": "车站",
+              "ruby": "<ruby>駅<rt>えき</rt></ruby>"
+            },
+            {
+              "text": "空港",
+              "reading": "くうこう",
+              "zh": "机场",
+              "ruby": "<ruby>空港<rt>くうこう</rt></ruby>"
+            },
+            {
+              "text": "市役所",
+              "reading": "しやくしょ",
+              "zh": "市政府",
+              "ruby": "<ruby>市役所<rt>しやくしょ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-048",
+      "category": "交通与出行",
+      "level": "N4",
+      "pattern": "〜を探しています",
+      "template": "{0}を探しています。",
+      "readingTemplate": "{0}をさがしています。",
+      "rubyTemplate": "{0}を<ruby>探<rt>さが</rt></ruby>しています。",
+      "translationTemplate": "我正在找{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "バス停",
+              "reading": "ばすてい",
+              "zh": "公交站",
+              "ruby": "<ruby>バス停<rt>ばすてい</rt></ruby>"
+            },
+            {
+              "text": "出口",
+              "reading": "でぐち",
+              "zh": "出口",
+              "ruby": "<ruby>出口<rt>でぐち</rt></ruby>"
+            },
+            {
+              "text": "駐車場",
+              "reading": "ちゅうしゃじょう",
+              "zh": "停车场",
+              "ruby": "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-049",
+      "category": "交通与出行",
+      "level": "N3前",
+      "pattern": "〜に向かっています",
+      "template": "今、{0}に向かっています。",
+      "readingTemplate": "いま、{0}にむかっています。",
+      "rubyTemplate": "<ruby>今<rt>いま</rt></ruby>、{0}に<ruby>向<rt>む</rt></ruby>かっています。",
+      "translationTemplate": "我现在正在前往{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "会社",
+              "reading": "かいしゃ",
+              "zh": "公司",
+              "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>"
+            },
+            {
+              "text": "待ち合わせ場所",
+              "reading": "まちあわせばしょ",
+              "zh": "约定见面地点",
+              "ruby": "<ruby>待ち合わせ場所<rt>まちあわせばしょ</rt></ruby>"
+            },
+            {
+              "text": "病院",
+              "reading": "びょういん",
+              "zh": "医院",
+              "ruby": "<ruby>病院<rt>びょういん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-050",
+      "category": "交通与出行",
+      "level": "N3前",
+      "pattern": "〜次第、連絡します",
+      "template": "駅に着き次第、{0}します。",
+      "readingTemplate": "えきにつきしだい、{0}します。",
+      "rubyTemplate": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>き<ruby>次第<rt>しだい</rt></ruby>、{0}します。",
+      "translationTemplate": "一到车站，我就{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "連絡",
+              "reading": "れんらく",
+              "zh": "联系",
+              "ruby": "<ruby>連絡<rt>れんらく</rt></ruby>"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ",
+              "zh": "打电话",
+              "ruby": "<ruby>電話<rt>でんわ</rt></ruby>"
+            },
+            {
+              "text": "メッセージ",
+              "reading": "めっせーじ",
+              "zh": "发消息",
+              "ruby": "メッセージ"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-051",
+      "category": "医疗与生活手续",
+      "level": "N5",
+      "pattern": "〜が痛いです",
+      "template": "{0}が痛いです。",
+      "readingTemplate": "{0}がいたいです。",
+      "rubyTemplate": "{0}が<ruby>痛<rt>いた</rt></ruby>いです。",
+      "translationTemplate": "{0}疼。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "頭",
+              "reading": "あたま",
+              "zh": "头",
+              "ruby": "<ruby>頭<rt>あたま</rt></ruby>"
+            },
+            {
+              "text": "お腹",
+              "reading": "おなか",
+              "zh": "肚子",
+              "ruby": "<ruby>お腹<rt>おなか</rt></ruby>"
+            },
+            {
+              "text": "歯",
+              "reading": "は",
+              "zh": "牙齿",
+              "ruby": "<ruby>歯<rt>は</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-052",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜から症状があります",
+      "template": "昨日から{0}があります。",
+      "readingTemplate": "きのうから{0}があります。",
+      "rubyTemplate": "<ruby>昨日<rt>きのう</rt></ruby>から{0}があります。",
+      "translationTemplate": "从昨天开始有{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "熱",
+              "reading": "ねつ",
+              "zh": "发烧",
+              "ruby": "<ruby>熱<rt>ねつ</rt></ruby>"
+            },
+            {
+              "text": "せき",
+              "reading": "せき",
+              "zh": "咳嗽",
+              "ruby": "せき"
+            },
+            {
+              "text": "頭痛",
+              "reading": "ずつう",
+              "zh": "头痛",
+              "ruby": "<ruby>頭痛<rt>ずつう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-053",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜を見せてください",
+      "template": "保険証を{0}ください。",
+      "readingTemplate": "ほけんしょうを{0}ください。",
+      "rubyTemplate": "<ruby>保険証<rt>ほけんしょう</rt></ruby>を{0}ください。",
+      "translationTemplate": "请把保险证{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "見せて",
+              "reading": "みせて",
+              "zh": "给我看",
+              "ruby": "<ruby>見せて<rt>みせて</rt></ruby>"
+            },
+            {
+              "text": "出して",
+              "reading": "だして",
+              "zh": "拿出来",
+              "ruby": "<ruby>出して<rt>だして</rt></ruby>"
+            },
+            {
+              "text": "用意して",
+              "reading": "よういして",
+              "zh": "准备好",
+              "ruby": "<ruby>用意して<rt>よういして</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-054",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜を予約したいです",
+      "template": "来週、{0}を予約したいです。",
+      "readingTemplate": "らいしゅう、{0}をよやくしたいです。",
+      "rubyTemplate": "<ruby>来週<rt>らいしゅう</rt></ruby>、{0}を<ruby>予約<rt>よやく</rt></ruby>したいです。",
+      "translationTemplate": "我想预约下周的{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "診察",
+              "reading": "しんさつ",
+              "zh": "看诊",
+              "ruby": "<ruby>診察<rt>しんさつ</rt></ruby>"
+            },
+            {
+              "text": "歯医者",
+              "reading": "はいしゃ",
+              "zh": "牙医",
+              "ruby": "<ruby>歯医者<rt>はいしゃ</rt></ruby>"
+            },
+            {
+              "text": "健康診断",
+              "reading": "けんこうしんだん",
+              "zh": "健康检查",
+              "ruby": "<ruby>健康診断<rt>けんこうしんだん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-055",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜が必要です",
+      "template": "手続きには{0}が必要です。",
+      "readingTemplate": "てつづきには{0}がひつようです。",
+      "rubyTemplate": "<ruby>手続<rt>てつづ</rt></ruby>きには{0}が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+      "translationTemplate": "办理手续需要{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "在留カード",
+              "reading": "ざいりゅうかーど",
+              "zh": "在留卡",
+              "ruby": "<ruby>在留カード<rt>ざいりゅうかーど</rt></ruby>"
+            },
+            {
+              "text": "身分証明書",
+              "reading": "みぶんしょうめいしょ",
+              "zh": "身份证明",
+              "ruby": "<ruby>身分証明書<rt>みぶんしょうめいしょ</rt></ruby>"
+            },
+            {
+              "text": "印鑑",
+              "reading": "いんかん",
+              "zh": "印章",
+              "ruby": "<ruby>印鑑<rt>いんかん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-056",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜してください",
+      "template": "この書類を{0}してください。",
+      "readingTemplate": "このしょるいを{0}してください。",
+      "rubyTemplate": "この<ruby>書類<rt>しょるい</rt></ruby>を{0}してください。",
+      "translationTemplate": "请{0}这份文件。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "提出",
+              "reading": "ていしゅつ",
+              "zh": "提交",
+              "ruby": "<ruby>提出<rt>ていしゅつ</rt></ruby>"
+            },
+            {
+              "text": "記入",
+              "reading": "きにゅう",
+              "zh": "填写",
+              "ruby": "<ruby>記入<rt>きにゅう</rt></ruby>"
+            },
+            {
+              "text": "コピー",
+              "reading": "こぴー",
+              "zh": "复印",
+              "ruby": "コピー"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-057",
+      "category": "医疗与生活手续",
+      "level": "N4",
+      "pattern": "〜について相談したいです",
+      "template": "{0}について相談したいです。",
+      "readingTemplate": "{0}についてそうだんしたいです。",
+      "rubyTemplate": "{0}について<ruby>相談<rt>そうだん</rt></ruby>したいです。",
+      "translationTemplate": "我想咨询关于{0}的事情。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "家賃",
+              "reading": "やちん",
+              "zh": "房租",
+              "ruby": "<ruby>家賃<rt>やちん</rt></ruby>"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと",
+              "zh": "工作",
+              "ruby": "<ruby>仕事<rt>しごと</rt></ruby>"
+            },
+            {
+              "text": "保険",
+              "reading": "ほけん",
+              "zh": "保险",
+              "ruby": "<ruby>保険<rt>ほけん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-058",
+      "category": "医疗与生活手续",
+      "level": "N3前",
+      "pattern": "〜場合はどうすればいいですか",
+      "template": "{0}場合はどうすればいいですか。",
+      "readingTemplate": "{0}ばあいはどうすればいいですか。",
+      "rubyTemplate": "{0}<ruby>場合<rt>ばあい</rt></ruby>はどうすればいいですか。",
+      "translationTemplate": "如果{0}的话，我该怎么办？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "書類をなくした",
+              "reading": "しょるいをなくした",
+              "zh": "把文件弄丢了",
+              "ruby": "<ruby>書類をなくした<rt>しょるいをなくした</rt></ruby>"
+            },
+            {
+              "text": "予約に遅れた",
+              "reading": "よやくにおくれた",
+              "zh": "预约迟到了",
+              "ruby": "<ruby>予約に遅れた<rt>よやくにおくれた</rt></ruby>"
+            },
+            {
+              "text": "住所が変わった",
+              "reading": "じゅうしょがかわった",
+              "zh": "住址变更了",
+              "ruby": "<ruby>住所が変わった<rt>じゅうしょがかわった</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-059",
+      "category": "医疗与生活手续",
+      "level": "N3前",
+      "pattern": "〜ても大丈夫ですか",
+      "template": "薬を飲んだ後で、{0}ても大丈夫ですか。",
+      "readingTemplate": "くすりをのんだあとで、{0}てもだいじょうぶですか。",
+      "rubyTemplate": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んだ<ruby>後<rt>あと</rt></ruby>で、{0}ても<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか。",
+      "translationTemplate": "吃药之后，我{0}可以吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "運転し",
+              "reading": "うんてんし",
+              "zh": "开车",
+              "ruby": "<ruby>運転し<rt>うんてんし</rt></ruby>"
+            },
+            {
+              "text": "お酒を飲ん",
+              "reading": "おさけをのん",
+              "zh": "喝酒",
+              "ruby": "<ruby>お酒を飲ん<rt>おさけをのん</rt></ruby>"
+            },
+            {
+              "text": "食事をし",
+              "reading": "しょくじをし",
+              "zh": "吃饭",
+              "ruby": "<ruby>食事をし<rt>しょくじをし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-060",
+      "category": "医疗与生活手续",
+      "level": "N3前",
+      "pattern": "〜ようにしてください",
+      "template": "毎日、{0}ようにしてください。",
+      "readingTemplate": "まいにち、{0}ようにしてください。",
+      "rubyTemplate": "<ruby>毎日<rt>まいにち</rt></ruby>、{0}ようにしてください。",
+      "translationTemplate": "请尽量每天{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "薬を飲む",
+              "reading": "くすりをのむ",
+              "zh": "服药",
+              "ruby": "<ruby>薬を飲む<rt>くすりをのむ</rt></ruby>"
+            },
+            {
+              "text": "十分に休む",
+              "reading": "じゅうぶんにやすむ",
+              "zh": "充分休息",
+              "ruby": "<ruby>十分に休む<rt>じゅうぶんにやすむ</rt></ruby>"
+            },
+            {
+              "text": "水を飲む",
+              "reading": "みずをのむ",
+              "zh": "喝水",
+              "ruby": "<ruby>水を飲む<rt>みずをのむ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    }
+  ]
+}
