@@ -196,5 +196,105 @@
     "usage": "主动询问是否需要协助。",
     "audioUrl": "",
     "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-13",
+    "category": "日常交流",
+    "japanese": "そうなんですね。",
+    "reading": "そうなんですね。",
+    "meaning": "原来如此啊。",
+    "usage": "表示理解或接收新信息，语气自然。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-14",
+    "category": "日常交流",
+    "japanese": "なるほど、分かりました。",
+    "reading": "なるほど、わかりました。",
+    "meaning": "原来如此，我明白了。",
+    "usage": "表示理解对方的说明。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-15",
+    "category": "日常交流",
+    "japanese": "それは大変ですね。",
+    "reading": "それはたいへんですね。",
+    "meaning": "那可真不容易／那真够呛。",
+    "usage": "对方遇到困难时表示体谅。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-16",
+    "category": "日常交流",
+    "japanese": "私はそうは思いません。",
+    "reading": "わたしはそうはおもいません。",
+    "meaning": "我不这么认为。",
+    "usage": "礼貌表达不同意见。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-17",
+    "category": "日常交流",
+    "japanese": "場合によります。",
+    "reading": "ばあいによります。",
+    "meaning": "要视情况而定。",
+    "usage": "讨论计划或规则时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-18",
+    "category": "工作",
+    "japanese": "念のため、確認します。",
+    "reading": "ねんのため、かくにんします。",
+    "meaning": "以防万一，我再确认一下。",
+    "usage": "职场中非常自然的确认表达。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-19",
+    "category": "工作",
+    "japanese": "少し時間をいただけますか。",
+    "reading": "すこしじかんをいただけますか。",
+    "meaning": "可以给我一点时间吗？",
+    "usage": "礼貌地请求时间。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-20",
+    "category": "工作",
+    "japanese": "こちらで対応します。",
+    "reading": "こちらでたいおうします。",
+    "meaning": "这边由我们来处理。",
+    "usage": "说明责任方或处理安排。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-21",
+    "category": "工作",
+    "japanese": "原因が分かり次第、ご連絡します。",
+    "reading": "げんいんがわかりしだい、ごれんらくします。",
+    "meaning": "一旦查明原因，我就联系您。",
+    "usage": "客服、技术支持和工作汇报中常用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-22",
+    "category": "工作",
+    "japanese": "お手数をおかけします。",
+    "reading": "おてすうをおかけします。",
+    "meaning": "给您添麻烦了。",
+    "usage": "请求对方协助或处理时的礼貌表达。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
   }
 ]
