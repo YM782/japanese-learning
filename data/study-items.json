@@ -2326,6 +2326,252 @@
           "audioUrl": "audio/dialogue/12698.mp3"
         }
       ]
+    },
+    {
+      "id": "jp-clinic-visit-20261202",
+      "vocabulary": [
+        {
+          "id": "clinic-shoshin",
+          "word": "初診",
+          "reading": "しょしん",
+          "meaning": "初次就诊；初诊",
+          "level": "N4",
+          "example": "今日は初診です。",
+          "exampleReading": "きょうはしょしんです。",
+          "exampleMeaning": "我今天是第一次来就诊。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "clinic-hoken",
+          "word": "保険証",
+          "reading": "ほけんしょう",
+          "meaning": "保险证",
+          "level": "N4",
+          "example": "保険証をお持ちですか。",
+          "exampleReading": "ほけんしょうをおもちですか。",
+          "exampleMeaning": "您带保险证了吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "clinic-monshin",
+          "word": "問診票",
+          "reading": "もんしんひょう",
+          "meaning": "问诊表",
+          "level": "N3前",
+          "example": "問診票に記入してください。",
+          "exampleReading": "もんしんひょうにきにゅうしてください。",
+          "exampleMeaning": "请填写问诊表。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "clinic-kara",
+          "word": "昨日から",
+          "reading": "きのうから",
+          "meaning": "从昨天开始",
+          "level": "N5",
+          "example": "昨日から頭が痛いです。",
+          "exampleReading": "きのうからあたまがいたいです。",
+          "exampleMeaning": "从昨天开始头疼。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "clinic-kinyuu",
+          "word": "記入する",
+          "reading": "きにゅうする",
+          "meaning": "填写；记入",
+          "level": "N4",
+          "example": "こちらに名前を記入してください。",
+          "exampleReading": "こちらになまえをきにゅうしてください。",
+          "exampleMeaning": "请在这里填写姓名。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "clinic-kara",
+          "pattern": "时间＋から",
+          "level": "N5",
+          "explanation": "表示动作或状态开始的时间，相当于“从……开始”。",
+          "formation": "时间名词＋から",
+          "example": "昨日から頭が痛いです。",
+          "exampleReading": "きのうからあたまがいたいです。",
+          "exampleMeaning": "从昨天开始头疼。"
+        },
+        {
+          "id": "clinic-te-kudasai",
+          "pattern": "〜てください",
+          "level": "N5",
+          "explanation": "用动词て形礼貌地请求对方做某事。",
+          "formation": "动词て形＋ください",
+          "example": "問診票に記入してください。",
+          "exampleReading": "もんしんひょうにきにゅうしてください。",
+          "exampleMeaning": "请填写问诊表。"
+        }
+      ]
+    },
+    {
+      "id": "jp-bank-account-20261202",
+      "vocabulary": [
+        {
+          "id": "bank-kouza",
+          "word": "口座",
+          "reading": "こうざ",
+          "meaning": "银行账户",
+          "level": "N4",
+          "example": "銀行口座を開設したいんですが。",
+          "exampleReading": "ぎんこうこうざをかいせつしたいんですが。",
+          "exampleMeaning": "我想开设一个银行账户。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "bank-kaisetsu",
+          "word": "開設する",
+          "reading": "かいせつする",
+          "meaning": "开设；设立",
+          "level": "N3前",
+          "example": "銀行で口座を開設します。",
+          "exampleReading": "ぎんこうでこうざをかいせつします。",
+          "exampleMeaning": "我在银行开设账户。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "bank-zairyuu",
+          "word": "在留カード",
+          "reading": "ざいりゅうかーど",
+          "meaning": "在留卡",
+          "level": "生活拓展",
+          "example": "在留カードをお持ちですか。",
+          "exampleReading": "ざいりゅうかーどをおもちですか。",
+          "exampleMeaning": "您带在留卡了吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "bank-hitsuyou",
+          "word": "必要",
+          "reading": "ひつよう",
+          "meaning": "必要；必需",
+          "level": "N4",
+          "example": "ほかに何が必要ですか。",
+          "exampleReading": "ほかになにがひつようですか。",
+          "exampleMeaning": "还需要什么？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "bank-moushikomisho",
+          "word": "申込書",
+          "reading": "もうしこみしょ",
+          "meaning": "申请表",
+          "level": "N3前",
+          "example": "申込書を書きます。",
+          "exampleReading": "もうしこみしょをかきます。",
+          "exampleMeaning": "我来填写申请表。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "bank-tai",
+          "pattern": "〜たいんですが",
+          "level": "N4",
+          "explanation": "用来礼貌地引出愿望、请求或咨询，比直接说「〜たいです」更柔和。",
+          "formation": "动词ます形去ます＋たいんですが",
+          "example": "銀行口座を開設したいんですが。",
+          "exampleReading": "ぎんこうこうざをかいせつしたいんですが。",
+          "exampleMeaning": "我想开设一个银行账户。"
+        },
+        {
+          "id": "bank-hitsuyou",
+          "pattern": "N が必要です",
+          "level": "N5",
+          "explanation": "表示某事物是必要的，常用于手续和办事场景。",
+          "formation": "名词＋が＋必要です",
+          "example": "住所を確認できる書類が必要です。",
+          "exampleReading": "じゅうしょをかくにんできるしょるいがひつようです。",
+          "exampleMeaning": "需要能够确认住址的文件。"
+        }
+      ]
+    },
+    {
+      "id": "jp-work-meeting-report-20261202",
+      "vocabulary": [
+        {
+          "id": "work-genin",
+          "word": "原因",
+          "reading": "げんいん",
+          "meaning": "原因",
+          "level": "N4",
+          "example": "現在、原因を調査しています。",
+          "exampleReading": "げんざい、げんいんをちょうさしています。",
+          "exampleMeaning": "目前正在调查原因。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "work-eikyou",
+          "word": "影響",
+          "reading": "えいきょう",
+          "meaning": "影响",
+          "level": "N3前",
+          "example": "サービスへの影響はありますか。",
+          "exampleReading": "さーびすへのえいきょうはありますか。",
+          "exampleMeaning": "对服务有影响吗？",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "work-ichibu",
+          "word": "一部",
+          "reading": "いちぶ",
+          "meaning": "一部分",
+          "level": "N3前",
+          "example": "一部の利用者に影響があります。",
+          "exampleReading": "いちぶのりようしゃにえいきょうがあります。",
+          "exampleMeaning": "部分用户受到影响。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "work-kaisen",
+          "word": "回線",
+          "reading": "かいせん",
+          "meaning": "线路；网络线路",
+          "level": "IT拓展",
+          "example": "別の回線に切り替えています。",
+          "exampleReading": "べつのかいせんにきりかえています。",
+          "exampleMeaning": "正在切换到另一条线路。",
+          "audioKind": "device-voice"
+        },
+        {
+          "id": "work-fukkyuu",
+          "word": "復旧",
+          "reading": "ふっきゅう",
+          "meaning": "恢复；修复",
+          "level": "IT拓展",
+          "example": "サービスが復旧しました。",
+          "exampleReading": "さーびすがふっきゅうしました。",
+          "exampleMeaning": "服务已经恢复。",
+          "audioKind": "device-voice"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "work-teiru",
+          "pattern": "〜ています（进行中的工作）",
+          "level": "N5–N4",
+          "explanation": "用来报告当前正在进行的动作或工作进度。",
+          "formation": "动词て形＋います",
+          "example": "現在、原因を調査しています。",
+          "exampleReading": "げんざい、げんいんをちょうさしています。",
+          "exampleMeaning": "目前正在调查原因。"
+        },
+        {
+          "id": "work-shidai",
+          "pattern": "〜次第",
+          "level": "N3前",
+          "explanation": "表示前项一完成就马上进行后项，常用于正式工作联络。",
+          "formation": "动词ます形去ます＋次第",
+          "example": "原因が分かり次第、詳しく説明します。",
+          "exampleReading": "げんいんがわかりしだい、くわしくせつめいします。",
+          "exampleMeaning": "一旦查明原因，我就详细说明。"
+        }
+      ]
     }
   ]
 }
