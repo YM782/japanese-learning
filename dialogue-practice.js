@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const lang=document.body.dataset.language||"en-US",japanese=lang==="ja-JP";
 const key="ym782-dialogue-practice-"+(japanese?"ja":"en")+"-v1";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let dialogues=[],currentId="",visible=[],learnerRole=null,revealed=new Set(),progress={completed:[],attempts:{}};
+let dialogues=[],currentId="",visible=[],learnerRole=null,revealed=new Set(),progress={completed:[],attempts:{},quizAnswers:{}};
 try{const x=JSON.parse(localStorage.getItem(key)||"{}");if(x&&typeof x==="object"){progress.completed=Array.isArray(x.completed)?x.completed:[];progress.attempts=x.attempts&&typeof x.attempts==="object"?x.attempts:{};progress.quizAnswers=x.quizAnswers&&typeof x.quizAnswers==="object"?x.quizAnswers:{}}}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(progress))}catch{$("notice").textContent="浏览器无法保存进度，但本次练习仍可继续。"}}
 function renderStats(){$("total").textContent=dialogues.length;$("completed").textContent=progress.completed.length;$("lines").textContent=dialogues.reduce((n,d)=>n+d.lines.length,0);$("remaining").textContent=Math.max(0,dialogues.length-progress.completed.length)}
