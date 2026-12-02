@@ -78,7 +78,7 @@ Promise.all(["./sentence-frames.json","./sentence-frames-extra.json"].map(url=>f
 data=datasets[0];frames=datasets.flatMap(json=>Array.isArray(json.frames)?json.frames:[]);
 const categories=Array.from(new Set(frames.map(f=>f.category))).sort();
 categories.forEach(c=>$("category").insertAdjacentHTML("beforeend",'<option value="'+esc(c)+'">'+esc(c)+'</option>'));
-const levels=Array.from(new Set(frames.map(f=>f.level))).sort();
+const levels=Array.from(new Set(frames.map(f=>f.level)));if(japanese){const order=["N5","N4","N3前"];levels.sort((a,b)=>order.indexOf(a)-order.indexOf(b))}else{levels.sort()}
 levels.forEach(l=>$("level").insertAdjacentHTML("beforeend",'<option value="'+esc(l)+'">'+esc(l)+'</option>'));
 $("total").textContent=frames.length;$("notice").textContent="已载入 "+frames.length+" 个句型框架。";
 renderStats();renderList();renderDetail();
