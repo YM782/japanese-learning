@@ -396,5 +396,158 @@
     "usage": "用条件句自然地邀请对方。",
     "audioUrl": "",
     "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "daily-phrase-002",
+    "category": "工作",
+    "japanese": "今、よろしいでしょうか。",
+    "reading": "いま、よろしいでしょうか。",
+    "meaning": "请问您现在方便吗？",
+    "usage": "比「今いいですか」更礼貌，适合向上司或不太熟悉的人询问。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-004",
+    "category": "日常交流",
+    "japanese": "もう少しゆっくり話していただけますか。",
+    "reading": "もうすこしゆっくりはなしていただけますか。",
+    "meaning": "您能说得再慢一点吗？",
+    "usage": "对方说得太快时使用；「いただけますか」较礼貌。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-005",
+    "category": "购物",
+    "japanese": "これをお願いします。",
+    "reading": "これをおねがいします。",
+    "meaning": "我要这个；麻烦给我这个。",
+    "usage": "在便利店、餐厅或柜台指着商品时使用。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-006",
+    "category": "购物",
+    "japanese": "袋は大丈夫です。",
+    "reading": "ふくろはだいじょうぶです。",
+    "meaning": "不用袋子了。",
+    "usage": "店员询问是否需要购物袋时，可以这样回答。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-007",
+    "category": "便利店",
+    "japanese": "温めてください。",
+    "reading": "あたためてください。",
+    "meaning": "请帮我加热。",
+    "usage": "购买便当或饭团后，请店员加热时使用。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-008",
+    "category": "购物",
+    "japanese": "レシートをください。",
+    "reading": "れしーとをください。",
+    "meaning": "请给我收据。",
+    "usage": "需要纸质收据时使用；「レシートお願いします」也很自然。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-009",
+    "category": "餐饮与住宿",
+    "japanese": "予約しています。",
+    "reading": "よやくしています。",
+    "meaning": "我已经预约了。",
+    "usage": "到餐厅、酒店或医院后告知自己已经预约。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-010",
+    "category": "购物与生活",
+    "japanese": "何時まで開いていますか。",
+    "reading": "なんじまであいていますか。",
+    "meaning": "营业到几点？",
+    "usage": "询问商店、药店或设施的营业时间。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-011",
+    "category": "交通",
+    "japanese": "ここで降りればいいですか。",
+    "reading": "ここでおりればいいですか。",
+    "meaning": "我在这里下车就可以了吗？",
+    "usage": "乘坐公交或电车时确认下车地点。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-012",
+    "category": "交通",
+    "japanese": "乗り換えは必要ですか。",
+    "reading": "のりかえはひつようですか。",
+    "meaning": "需要换乘吗？",
+    "usage": "询问路线是否需要换乘。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-013",
+    "category": "交通与出行",
+    "japanese": "道に迷ってしまいました。",
+    "reading": "みちにまよってしまいました。",
+    "meaning": "我迷路了。",
+    "usage": "向路人求助时使用；しまいました表示意外发生或遗憾。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-014",
+    "category": "医院",
+    "japanese": "体調が悪いです。",
+    "reading": "たいちょうがわるいです。",
+    "meaning": "我身体不舒服。",
+    "usage": "向医生、护士或同事说明身体状况。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-015",
+    "category": "医院",
+    "japanese": "保険証を持っています。",
+    "reading": "ほけんしょうをもっています。",
+    "meaning": "我带了医保卡。",
+    "usage": "在日本医疗机构办理手续时使用。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-016",
+    "category": "工作与生活",
+    "japanese": "いつ頃終わりますか。",
+    "reading": "いつごろおわりますか。",
+    "meaning": "大概什么时候结束？",
+    "usage": "询问工作、维修、办理手续等预计完成时间。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-017",
+    "category": "日常交流",
+    "japanese": "後で連絡します。",
+    "reading": "あとでれんらくします。",
+    "meaning": "我稍后联系你。",
+    "usage": "结束对话或暂时无法回复时使用。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-018",
+    "category": "工作",
+    "japanese": "念のため確認させてください。",
+    "reading": "ねんのためかくにんさせてください。",
+    "meaning": "为了保险起见，请让我确认一下。",
+    "usage": "在工作中确认日期、数量、地址或安排时使用。",
+    "audioUrl": ""
+  },
+  {
+    "id": "daily-phrase-020",
+    "category": "工作",
+    "japanese": "お先に失礼します。",
+    "reading": "おさきにしつれいします。",
+    "meaning": "我先告辞了。",
+    "usage": "先于同事下班或离开工作场所时使用。",
+    "audioUrl": ""
   }
 ]
