@@ -363,6 +363,1050 @@
         }
       ],
       "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-011",
+      "category": "请求与许可",
+      "level": "N5",
+      "pattern": "〜てもいいですか",
+      "template": "ここで{0}てもいいですか。",
+      "readingTemplate": "ここで{0}てもいいですか。",
+      "rubyTemplate": "ここで{0}てもいいですか。",
+      "translationTemplate": "我可以在这里{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "写真を撮っ",
+              "reading": "しゃしんをとっ",
+              "zh": "拍照",
+              "ruby": "<ruby>写真を撮っ<rt>しゃしんをとっ</rt></ruby>"
+            },
+            {
+              "text": "電話をかけ",
+              "reading": "でんわをかけ",
+              "zh": "打电话",
+              "ruby": "<ruby>電話をかけ<rt>でんわをかけ</rt></ruby>"
+            },
+            {
+              "text": "少し休ん",
+              "reading": "すこしやすん",
+              "zh": "稍微休息",
+              "ruby": "<ruby>少し休ん<rt>すこしやすん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-012",
+      "category": "请求与许可",
+      "level": "N5",
+      "pattern": "〜てください",
+      "template": "もう一度{0}ください。",
+      "readingTemplate": "もういちど{0}ください。",
+      "rubyTemplate": "もう<ruby>一度<rt>いちど</rt></ruby>{0}ください。",
+      "translationTemplate": "请再{0}一次。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "説明して",
+              "reading": "せつめいして",
+              "zh": "说明",
+              "ruby": "<ruby>説明して<rt>せつめいして</rt></ruby>"
+            },
+            {
+              "text": "言って",
+              "reading": "いって",
+              "zh": "说",
+              "ruby": "<ruby>言って<rt>いって</rt></ruby>"
+            },
+            {
+              "text": "見せて",
+              "reading": "みせて",
+              "zh": "给我看",
+              "ruby": "<ruby>見せて<rt>みせて</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-013",
+      "category": "请求与许可",
+      "level": "N5",
+      "pattern": "〜てくださいませんか",
+      "template": "ゆっくり{0}くださいませんか。",
+      "readingTemplate": "ゆっくり{0}くださいませんか。",
+      "rubyTemplate": "ゆっくり{0}くださいませんか。",
+      "translationTemplate": "能请您慢慢{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "話して",
+              "reading": "はなして",
+              "zh": "说",
+              "ruby": "<ruby>話して<rt>はなして</rt></ruby>"
+            },
+            {
+              "text": "読んで",
+              "reading": "よんで",
+              "zh": "读",
+              "ruby": "<ruby>読んで<rt>よんで</rt></ruby>"
+            },
+            {
+              "text": "書いて",
+              "reading": "かいて",
+              "zh": "写",
+              "ruby": "<ruby>書いて<rt>かいて</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-014",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜てもらえますか",
+      "template": "これを{0}てもらえますか。",
+      "readingTemplate": "これを{0}てもらえますか。",
+      "rubyTemplate": "これを{0}てもらえますか。",
+      "translationTemplate": "可以请你帮我{0}这个吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "コピーし",
+              "reading": "こぴーし",
+              "zh": "复印",
+              "ruby": "コピーし"
+            },
+            {
+              "text": "運ん",
+              "reading": "はこん",
+              "zh": "搬运",
+              "ruby": "<ruby>運ん<rt>はこん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-015",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜ていただけますか",
+      "template": "もう一度{0}ていただけますか。",
+      "readingTemplate": "もういちど{0}ていただけますか。",
+      "rubyTemplate": "もう<ruby>一度<rt>いちど</rt></ruby>{0}ていただけますか。",
+      "translationTemplate": "可以麻烦您再{0}一次吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "説明し",
+              "reading": "せつめいし",
+              "zh": "说明",
+              "ruby": "<ruby>説明し<rt>せつめいし</rt></ruby>"
+            },
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "送っ",
+              "reading": "おくっ",
+              "zh": "发送",
+              "ruby": "<ruby>送っ<rt>おくっ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-016",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜ないでください",
+      "template": "ここで{0}ないでください。",
+      "readingTemplate": "ここで{0}ないでください。",
+      "rubyTemplate": "ここで{0}ないでください。",
+      "translationTemplate": "请不要在这里{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "タバコを吸わ",
+              "reading": "たばこをすわ",
+              "zh": "吸烟",
+              "ruby": "<ruby>タバコを吸わ<rt>たばこをすわ</rt></ruby>"
+            },
+            {
+              "text": "写真を撮ら",
+              "reading": "しゃしんをとら",
+              "zh": "拍照",
+              "ruby": "<ruby>写真を撮ら<rt>しゃしんをとら</rt></ruby>"
+            },
+            {
+              "text": "大きな声で話さ",
+              "reading": "おおきなこえではなさ",
+              "zh": "大声说话",
+              "ruby": "<ruby>大きな声で話さ<rt>おおきなこえではなさ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-017",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜てもよろしいでしょうか",
+      "template": "こちらに{0}てもよろしいでしょうか。",
+      "readingTemplate": "こちらに{0}てもよろしいでしょうか。",
+      "rubyTemplate": "こちらに{0}てもよろしいでしょうか。",
+      "translationTemplate": "请问我可以在这里{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "座っ",
+              "reading": "すわっ",
+              "zh": "坐",
+              "ruby": "<ruby>座っ<rt>すわっ</rt></ruby>"
+            },
+            {
+              "text": "荷物を置い",
+              "reading": "にもつをおい",
+              "zh": "放行李",
+              "ruby": "<ruby>荷物を置い<rt>にもつをおい</rt></ruby>"
+            },
+            {
+              "text": "記入し",
+              "reading": "きにゅうし",
+              "zh": "填写",
+              "ruby": "<ruby>記入し<rt>きにゅうし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-018",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜ていただけると助かります",
+      "template": "今日中に{0}ていただけると助かります。",
+      "readingTemplate": "きょうじゅうに{0}ていただけるとたすかります。",
+      "rubyTemplate": "<ruby>今日中<rt>きょうじゅう</rt></ruby>に{0}ていただけると<ruby>助<rt>たす</rt></ruby>かります。",
+      "translationTemplate": "如果您能在今天之内{0}，就帮大忙了。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "返信し",
+              "reading": "へんしんし",
+              "zh": "回复",
+              "ruby": "<ruby>返信し<rt>へんしんし</rt></ruby>"
+            },
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "送っ",
+              "reading": "おくっ",
+              "zh": "发送",
+              "ruby": "<ruby>送っ<rt>おくっ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-019",
+      "category": "请求与许可",
+      "level": "N4",
+      "pattern": "〜てもらってもいいですか",
+      "template": "少し{0}てもらってもいいですか。",
+      "readingTemplate": "すこし{0}てもらってもいいですか。",
+      "rubyTemplate": "<ruby>少<rt>すこ</rt></ruby>し{0}てもらってもいいですか。",
+      "translationTemplate": "可以请你稍微{0}一下吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "待っ",
+              "reading": "まっ",
+              "zh": "等",
+              "ruby": "<ruby>待っ<rt>まっ</rt></ruby>"
+            },
+            {
+              "text": "手伝っ",
+              "reading": "てつだっ",
+              "zh": "帮忙",
+              "ruby": "<ruby>手伝っ<rt>てつだっ</rt></ruby>"
+            },
+            {
+              "text": "静かにし",
+              "reading": "しずかにし",
+              "zh": "安静下来",
+              "ruby": "<ruby>静かにし<rt>しずかにし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-020",
+      "category": "请求与许可",
+      "level": "N3前",
+      "pattern": "〜ていただけないでしょうか",
+      "template": "こちらを{0}ていただけないでしょうか。",
+      "readingTemplate": "こちらを{0}ていただけないでしょうか。",
+      "rubyTemplate": "こちらを{0}ていただけないでしょうか。",
+      "translationTemplate": "能否麻烦您{0}一下？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "検討し",
+              "reading": "けんとうし",
+              "zh": "考虑",
+              "ruby": "<ruby>検討し<rt>けんとうし</rt></ruby>"
+            },
+            {
+              "text": "対応し",
+              "reading": "たいおうし",
+              "zh": "处理",
+              "ruby": "<ruby>対応し<rt>たいおうし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-021",
+      "category": "询问信息",
+      "level": "N5",
+      "pattern": "〜はどこにありますか",
+      "template": "{0}はどこにありますか。",
+      "readingTemplate": "{0}はどこにありますか。",
+      "rubyTemplate": "{0}はどこにありますか。",
+      "translationTemplate": "{0}在哪里？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "トイレ",
+              "reading": "といれ",
+              "zh": "洗手间",
+              "ruby": "トイレ"
+            },
+            {
+              "text": "駅",
+              "reading": "えき",
+              "zh": "车站",
+              "ruby": "<ruby>駅<rt>えき</rt></ruby>"
+            },
+            {
+              "text": "受付",
+              "reading": "うけつけ",
+              "zh": "接待处",
+              "ruby": "<ruby>受付<rt>うけつけ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-022",
+      "category": "询问信息",
+      "level": "N5",
+      "pattern": "〜はいくらですか",
+      "template": "この{0}はいくらですか。",
+      "readingTemplate": "この{0}はいくらですか。",
+      "rubyTemplate": "この{0}はいくらですか。",
+      "translationTemplate": "这个{0}多少钱？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "かばん",
+              "reading": "かばん",
+              "zh": "包",
+              "ruby": "かばん"
+            },
+            {
+              "text": "時計",
+              "reading": "とけい",
+              "zh": "手表",
+              "ruby": "<ruby>時計<rt>とけい</rt></ruby>"
+            },
+            {
+              "text": "切符",
+              "reading": "きっぷ",
+              "zh": "车票",
+              "ruby": "<ruby>切符<rt>きっぷ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-023",
+      "category": "询问信息",
+      "level": "N5",
+      "pattern": "〜は何時に始まりますか",
+      "template": "{0}は何時に始まりますか。",
+      "readingTemplate": "{0}はなんじにはじまりますか。",
+      "rubyTemplate": "{0}は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりますか。",
+      "translationTemplate": "{0}几点开始？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "会議",
+              "reading": "かいぎ",
+              "zh": "会议",
+              "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>"
+            },
+            {
+              "text": "店",
+              "reading": "みせ",
+              "zh": "商店",
+              "ruby": "<ruby>店<rt>みせ</rt></ruby>"
+            },
+            {
+              "text": "イベント",
+              "reading": "いべんと",
+              "zh": "活动",
+              "ruby": "イベント"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-024",
+      "category": "询问信息",
+      "level": "N5",
+      "pattern": "どうやって〜ますか",
+      "template": "ここへはどうやって{0}ますか。",
+      "readingTemplate": "ここへはどうやって{0}ますか。",
+      "rubyTemplate": "ここへはどうやって{0}ますか。",
+      "translationTemplate": "去这里怎么{0}？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "行き",
+              "reading": "いき",
+              "zh": "去",
+              "ruby": "<ruby>行き<rt>いき</rt></ruby>"
+            },
+            {
+              "text": "帰り",
+              "reading": "かえり",
+              "zh": "回去",
+              "ruby": "<ruby>帰り<rt>かえり</rt></ruby>"
+            },
+            {
+              "text": "乗り換え",
+              "reading": "のりかえ",
+              "zh": "换乘",
+              "ruby": "<ruby>乗り換え<rt>のりかえ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-025",
+      "category": "询问信息",
+      "level": "N4",
+      "pattern": "〜はいつまでですか",
+      "template": "申込みはいつまでですか。",
+      "readingTemplate": "もうしこみはいつまでですか。",
+      "rubyTemplate": "<ruby>申込<rt>もうしこ</rt></ruby>みはいつまでですか。",
+      "translationTemplate": "报名截止到什么时候？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "",
+              "reading": "",
+              "zh": "",
+              "ruby": ""
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-026",
+      "category": "询问信息",
+      "level": "N4",
+      "pattern": "〜はどういう意味ですか",
+      "template": "この言葉はどういう意味ですか。",
+      "readingTemplate": "このことばはどういういみですか。",
+      "rubyTemplate": "この<ruby>言葉<rt>ことば</rt></ruby>はどういう<ruby>意味<rt>いみ</rt></ruby>ですか。",
+      "translationTemplate": "这个词是什么意思？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "",
+              "reading": "",
+              "zh": "",
+              "ruby": ""
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-027",
+      "category": "询问信息",
+      "level": "N4",
+      "pattern": "〜かどうか分かりません",
+      "template": "明日、{0}かどうか分かりません。",
+      "readingTemplate": "あした、{0}かどうかわかりません。",
+      "rubyTemplate": "<ruby>明日<rt>あした</rt></ruby>、{0}かどうか<ruby>分<rt>わ</rt></ruby>かりません。",
+      "translationTemplate": "我不知道明天是否{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "行ける",
+              "reading": "いける",
+              "zh": "能去",
+              "ruby": "<ruby>行ける<rt>いける</rt></ruby>"
+            },
+            {
+              "text": "営業している",
+              "reading": "えいぎょうしている",
+              "zh": "营业",
+              "ruby": "<ruby>営業している<rt>えいぎょうしている</rt></ruby>"
+            },
+            {
+              "text": "間に合う",
+              "reading": "まにあう",
+              "zh": "赶得上",
+              "ruby": "<ruby>間に合う<rt>まにあう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-028",
+      "category": "询问信息",
+      "level": "N4",
+      "pattern": "〜について教えてください",
+      "template": "{0}について教えてください。",
+      "readingTemplate": "{0}についておしえてください。",
+      "rubyTemplate": "{0}について<ruby>教<rt>おし</rt></ruby>えてください。",
+      "translationTemplate": "请告诉我关于{0}的情况。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "手続き",
+              "reading": "てつづき",
+              "zh": "手续",
+              "ruby": "<ruby>手続き<rt>てつづき</rt></ruby>"
+            },
+            {
+              "text": "料金",
+              "reading": "りょうきん",
+              "zh": "费用",
+              "ruby": "<ruby>料金<rt>りょうきん</rt></ruby>"
+            },
+            {
+              "text": "使い方",
+              "reading": "つかいかた",
+              "zh": "使用方法",
+              "ruby": "<ruby>使い方<rt>つかいかた</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-029",
+      "category": "询问信息",
+      "level": "N3前",
+      "pattern": "〜ということですか",
+      "template": "つまり、{0}ということですか。",
+      "readingTemplate": "つまり、{0}ということですか。",
+      "rubyTemplate": "つまり、{0}ということですか。",
+      "translationTemplate": "也就是说，是{0}这个意思吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "今日は休み",
+              "reading": "きょうはやすみ",
+              "zh": "今天休息",
+              "ruby": "<ruby>今日は休み<rt>きょうはやすみ</rt></ruby>"
+            },
+            {
+              "text": "予約が必要",
+              "reading": "よやくがひつよう",
+              "zh": "需要预约",
+              "ruby": "<ruby>予約が必要<rt>よやくがひつよう</rt></ruby>"
+            },
+            {
+              "text": "もう一度申請する",
+              "reading": "もういちどしんせいする",
+              "zh": "重新申请一次",
+              "ruby": "<ruby>もう一度申請する<rt>もういちどしんせいする</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-030",
+      "category": "询问信息",
+      "level": "N3前",
+      "pattern": "〜によると",
+      "template": "ニュースによると、{0}そうです。",
+      "readingTemplate": "にゅーすによると、{0}そうです。",
+      "rubyTemplate": "ニュースによると、{0}そうです。",
+      "translationTemplate": "根据新闻，听说{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "明日は雨が降る",
+              "reading": "あしたはあめがふる",
+              "zh": "明天会下雨",
+              "ruby": "<ruby>明日は雨が降る<rt>あしたはあめがふる</rt></ruby>"
+            },
+            {
+              "text": "電車が遅れている",
+              "reading": "でんしゃがおくれている",
+              "zh": "电车晚点",
+              "ruby": "<ruby>電車が遅れている<rt>でんしゃがおくれている</rt></ruby>"
+            },
+            {
+              "text": "新しい店ができる",
+              "reading": "あたらしいみせができる",
+              "zh": "新店要开业",
+              "ruby": "<ruby>新しい店ができる<rt>あたらしいみせができる</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-031",
+      "category": "购物与餐饮",
+      "level": "N5",
+      "pattern": "〜をください",
+      "template": "{0}をください。",
+      "readingTemplate": "{0}をください。",
+      "rubyTemplate": "{0}をください。",
+      "translationTemplate": "请给我{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "これ",
+              "reading": "これ",
+              "zh": "这个",
+              "ruby": "これ"
+            },
+            {
+              "text": "水",
+              "reading": "みず",
+              "zh": "水",
+              "ruby": "<ruby>水<rt>みず</rt></ruby>"
+            },
+            {
+              "text": "一つ",
+              "reading": "ひとつ",
+              "zh": "一个",
+              "ruby": "<ruby>一つ<rt>ひとつ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-032",
+      "category": "购物与餐饮",
+      "level": "N5",
+      "pattern": "ほかの〜はありますか",
+      "template": "ほかの{0}はありますか。",
+      "readingTemplate": "ほかの{0}はありますか。",
+      "rubyTemplate": "ほかの{0}はありますか。",
+      "translationTemplate": "有其他的{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "サイズ",
+              "reading": "さいず",
+              "zh": "尺码",
+              "ruby": "サイズ"
+            },
+            {
+              "text": "色",
+              "reading": "いろ",
+              "zh": "颜色",
+              "ruby": "<ruby>色<rt>いろ</rt></ruby>"
+            },
+            {
+              "text": "デザイン",
+              "reading": "でざいん",
+              "zh": "款式",
+              "ruby": "デザイン"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-033",
+      "category": "购物与餐饮",
+      "level": "N5",
+      "pattern": "〜をお願いします",
+      "template": "{0}をお願いします。",
+      "readingTemplate": "{0}をおねがいします。",
+      "rubyTemplate": "{0}をお<ruby>願<rt>ねが</rt></ruby>いします。",
+      "translationTemplate": "麻烦给我{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "メニュー",
+              "reading": "めにゅー",
+              "zh": "菜单",
+              "ruby": "メニュー"
+            },
+            {
+              "text": "レシート",
+              "reading": "れしーと",
+              "zh": "收据",
+              "ruby": "レシート"
+            },
+            {
+              "text": "袋",
+              "reading": "ふくろ",
+              "zh": "袋子",
+              "ruby": "<ruby>袋<rt>ふくろ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-034",
+      "category": "购物与餐饮",
+      "level": "N5",
+      "pattern": "〜にします",
+      "template": "飲み物は{0}にします。",
+      "readingTemplate": "のみものは{0}にします。",
+      "rubyTemplate": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は{0}にします。",
+      "translationTemplate": "饮料我选{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "水",
+              "reading": "みず",
+              "zh": "水",
+              "ruby": "<ruby>水<rt>みず</rt></ruby>"
+            },
+            {
+              "text": "コーヒー",
+              "reading": "こーひー",
+              "zh": "咖啡",
+              "ruby": "コーヒー"
+            },
+            {
+              "text": "お茶",
+              "reading": "おちゃ",
+              "zh": "茶",
+              "ruby": "<ruby>お茶<rt>おちゃ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-035",
+      "category": "购物与餐饮",
+      "level": "N4",
+      "pattern": "〜を一つください",
+      "template": "{0}を一つください。",
+      "readingTemplate": "{0}をひとつください。",
+      "rubyTemplate": "{0}を<ruby>一<rt>ひと</rt></ruby>つください。",
+      "translationTemplate": "请给我一个{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "りんご",
+              "reading": "りんご",
+              "zh": "苹果",
+              "ruby": "りんご"
+            },
+            {
+              "text": "サンドイッチ",
+              "reading": "さんどいっち",
+              "zh": "三明治",
+              "ruby": "サンドイッチ"
+            },
+            {
+              "text": "ケーキ",
+              "reading": "けーき",
+              "zh": "蛋糕",
+              "ruby": "ケーキ"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-036",
+      "category": "购物与餐饮",
+      "level": "N4",
+      "pattern": "〜は別々にできますか",
+      "template": "会計は{0}にできますか。",
+      "readingTemplate": "かいけいは{0}にできますか。",
+      "rubyTemplate": "<ruby>会計<rt>かいけい</rt></ruby>は{0}にできますか。",
+      "translationTemplate": "账单可以{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "別々",
+              "reading": "べつべつ",
+              "zh": "分开",
+              "ruby": "<ruby>別々<rt>べつべつ</rt></ruby>"
+            },
+            {
+              "text": "現金",
+              "reading": "げんきん",
+              "zh": "现金支付",
+              "ruby": "<ruby>現金<rt>げんきん</rt></ruby>"
+            },
+            {
+              "text": "カード",
+              "reading": "かーど",
+              "zh": "刷卡",
+              "ruby": "カード"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-037",
+      "category": "购物与餐饮",
+      "level": "N4",
+      "pattern": "〜を抜いてください",
+      "template": "{0}を抜いてください。",
+      "readingTemplate": "{0}をぬいてください。",
+      "rubyTemplate": "{0}を<ruby>抜<rt>ぬ</rt></ruby>いてください。",
+      "translationTemplate": "请不要放{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "玉ねぎ",
+              "reading": "たまねぎ",
+              "zh": "洋葱",
+              "ruby": "<ruby>玉ねぎ<rt>たまねぎ</rt></ruby>"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり",
+              "zh": "冰",
+              "ruby": "<ruby>氷<rt>こおり</rt></ruby>"
+            },
+            {
+              "text": "肉",
+              "reading": "にく",
+              "zh": "肉",
+              "ruby": "<ruby>肉<rt>にく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-038",
+      "category": "购物与餐饮",
+      "level": "N4",
+      "pattern": "〜てもらえますか",
+      "template": "持ち帰り用に{0}てもらえますか。",
+      "readingTemplate": "もちかえりように{0}てもらえますか。",
+      "rubyTemplate": "<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>り<ruby>用<rt>よう</rt></ruby>に{0}てもらえますか。",
+      "translationTemplate": "可以帮我把它{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "包ん",
+              "reading": "つつん",
+              "zh": "包起来",
+              "ruby": "<ruby>包ん<rt>つつん</rt></ruby>"
+            },
+            {
+              "text": "分け",
+              "reading": "わけ",
+              "zh": "分开",
+              "ruby": "<ruby>分け<rt>わけ</rt></ruby>"
+            },
+            {
+              "text": "温め",
+              "reading": "あたため",
+              "zh": "加热",
+              "ruby": "<ruby>温め<rt>あたため</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-039",
+      "category": "购物与餐饮",
+      "level": "N4",
+      "pattern": "〜は含まれていますか",
+      "template": "この料金に{0}は含まれていますか。",
+      "readingTemplate": "このりょうきんに{0}はふくまれていますか。",
+      "rubyTemplate": "この<ruby>料金<rt>りょうきん</rt></ruby>に{0}は<ruby>含<rt>ふく</rt></ruby>まれていますか。",
+      "translationTemplate": "这个费用包含{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "送料",
+              "reading": "そうりょう",
+              "zh": "运费",
+              "ruby": "<ruby>送料<rt>そうりょう</rt></ruby>"
+            },
+            {
+              "text": "税金",
+              "reading": "ぜいきん",
+              "zh": "税金",
+              "ruby": "<ruby>税金<rt>ぜいきん</rt></ruby>"
+            },
+            {
+              "text": "朝食",
+              "reading": "ちょうしょく",
+              "zh": "早餐",
+              "ruby": "<ruby>朝食<rt>ちょうしょく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-040",
+      "category": "购物与餐饮",
+      "level": "N3前",
+      "pattern": "〜か確認したいです",
+      "template": "在庫があるか確認したいです。",
+      "readingTemplate": "ざいこがあるかかくにんしたいです。",
+      "rubyTemplate": "<ruby>在庫<rt>ざいこ</rt></ruby>があるか<ruby>確認<rt>かくにん</rt></ruby>したいです。",
+      "translationTemplate": "我想确认是否有库存。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "",
+              "reading": "",
+              "zh": "",
+              "ruby": ""
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
     }
   ]
 }
