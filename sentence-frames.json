@@ -1863,6 +1863,366 @@
       "translationTemplate": "今年信息管理的重要性比去年更加凸显。",
       "slots": [],
       "note": "表示程度超过以往，常见于正式叙述。"
+    },
+    {
+      "id": "jp-n5-frame-058",
+      "category": "请求许可",
+      "level": "N5",
+      "pattern": "〜てもいいですか",
+      "template": "ここで {0} てもいいですか。",
+      "readingTemplate": "ここで {0} てもいいですか。",
+      "rubyTemplate": "ここで {0} てもいいですか。",
+      "translationTemplate": "我可以在这里{0}吗？",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "写真を撮っ",
+              "zh": "拍照"
+            },
+            {
+              "text": "電話をかけ",
+              "zh": "打电话"
+            },
+            {
+              "text": "少し休ん",
+              "zh": "稍微休息"
+            }
+          ]
+        }
+      ],
+      "note": "动词て形＋もいいですか，用于向别人请求许可。"
+    },
+    {
+      "id": "jp-n5-frame-059",
+      "category": "礼貌请求",
+      "level": "N5",
+      "pattern": "〜てください",
+      "template": "すみません、{0} てください。",
+      "readingTemplate": "すみません、{0} てください。",
+      "rubyTemplate": "すみません、{0} てください。",
+      "translationTemplate": "不好意思，请{0}。",
+      "slots": [
+        {
+          "name": "请求",
+          "options": [
+            {
+              "text": "もう一度説明し",
+              "zh": "再解释一遍"
+            },
+            {
+              "text": "ここに書い",
+              "zh": "写在这里"
+            },
+            {
+              "text": "ゆっくり話し",
+              "zh": "慢慢说"
+            }
+          ]
+        }
+      ],
+      "note": "动词て形＋ください，适合提出礼貌、直接的请求。"
+    },
+    {
+      "id": "jp-n5-frame-060",
+      "category": "说明正在做什么",
+      "level": "N5",
+      "pattern": "今〜ています",
+      "template": "今、{0} ています。",
+      "readingTemplate": "いま、{0} ています。",
+      "rubyTemplate": "<ruby>今<rt>いま</rt></ruby>、{0} ています。",
+      "translationTemplate": "我现在正在{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "日本語を勉強し",
+              "zh": "学习日语"
+            },
+            {
+              "text": "ご飯を食べ",
+              "zh": "吃饭"
+            },
+            {
+              "text": "友達を待っ",
+              "zh": "等朋友"
+            }
+          ]
+        }
+      ],
+      "note": "动词て形＋います表示正在进行的动作。"
+    },
+    {
+      "id": "jp-n4-frame-061",
+      "category": "说明经历",
+      "level": "N4",
+      "pattern": "〜たことがあります",
+      "template": "{0} たことがあります。",
+      "readingTemplate": "{0} たことがあります。",
+      "rubyTemplate": "{0} たことがあります。",
+      "translationTemplate": "我曾经{0}过。",
+      "slots": [
+        {
+          "name": "经历",
+          "options": [
+            {
+              "text": "日本へ行っ",
+              "zh": "去过日本"
+            },
+            {
+              "text": "この映画を見",
+              "zh": "看过这部电影"
+            },
+            {
+              "text": "一人で旅行し",
+              "zh": "独自旅行"
+            }
+          ]
+        }
+      ],
+      "note": "动词た形＋ことがあります，表达过去经历。"
+    },
+    {
+      "id": "jp-n4-frame-062",
+      "category": "表达不必",
+      "level": "N4",
+      "pattern": "〜なくてもいいです",
+      "template": "今日は {0} なくてもいいです。",
+      "readingTemplate": "きょうは {0} なくてもいいです。",
+      "rubyTemplate": "<ruby>今日<rt>きょう</rt></ruby>は {0} なくてもいいです。",
+      "translationTemplate": "今天不必{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "急が",
+              "zh": "着急"
+            },
+            {
+              "text": "来",
+              "zh": "来"
+            },
+            {
+              "text": "持って行か",
+              "zh": "带过去"
+            }
+          ]
+        }
+      ],
+      "note": "表示没有必要做某事，注意动词ない形的变化。"
+    },
+    {
+      "id": "jp-n4-frame-063",
+      "category": "表达义务",
+      "level": "N4",
+      "pattern": "〜なければなりません",
+      "template": "明日までに {0} なければなりません。",
+      "readingTemplate": "あしたまでに {0} なければなりません。",
+      "rubyTemplate": "<ruby>明日<rt>あした</rt></ruby>までに {0} なければなりません。",
+      "translationTemplate": "必须在明天之前{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "提出し",
+              "zh": "提交"
+            },
+            {
+              "text": "連絡し",
+              "zh": "联系"
+            },
+            {
+              "text": "準備し",
+              "zh": "准备"
+            }
+          ]
+        }
+      ],
+      "note": "表示必须做某事，适用于规定和责任。"
+    },
+    {
+      "id": "jp-n4-frame-064",
+      "category": "尝试做某事",
+      "level": "N4",
+      "pattern": "〜てみます",
+      "template": "まずは {0} てみます。",
+      "readingTemplate": "まずは {0} てみます。",
+      "rubyTemplate": "まずは {0} てみます。",
+      "translationTemplate": "我先试着{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "使っ",
+              "zh": "使用"
+            },
+            {
+              "text": "聞い",
+              "zh": "询问"
+            },
+            {
+              "text": "調べ",
+              "zh": "调查"
+            }
+          ]
+        }
+      ],
+      "note": "て形＋みる表示尝试做某事。"
+    },
+    {
+      "id": "jp-n4-frame-065",
+      "category": "表达计划变化",
+      "level": "N4",
+      "pattern": "〜ことにしました",
+      "template": "いろいろ考えて、{0} ことにしました。",
+      "readingTemplate": "いろいろかんがえて、{0} ことにしました。",
+      "rubyTemplate": "いろいろ<ruby>考<rt>かんが</rt></ruby>えて、{0} ことにしました。",
+      "translationTemplate": "考虑了很多之后，我决定{0}。",
+      "slots": [
+        {
+          "name": "决定",
+          "options": [
+            {
+              "text": "日本語を毎日勉強する",
+              "zh": "每天学习日语"
+            },
+            {
+              "text": "仕事を変える",
+              "zh": "换工作"
+            },
+            {
+              "text": "車を買わない",
+              "zh": "不买车"
+            }
+          ]
+        }
+      ],
+      "note": "表示自己经过考虑后作出的决定。"
+    },
+    {
+      "id": "jp-n4-frame-066",
+      "category": "表达准备",
+      "level": "N4",
+      "pattern": "〜ておきます",
+      "template": "明日のために、今 {0} ておきます。",
+      "readingTemplate": "あしたのために、いま {0} ておきます。",
+      "rubyTemplate": "<ruby>明日<rt>あした</rt></ruby>のために、<ruby>今<rt>いま</rt></ruby> {0} ておきます。",
+      "translationTemplate": "为了明天，我现在先{0}好。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "予約し",
+              "zh": "预约"
+            },
+            {
+              "text": "準備し",
+              "zh": "准备"
+            },
+            {
+              "text": "確認し",
+              "zh": "确认"
+            }
+          ]
+        }
+      ],
+      "note": "ておく表示事先做好准备。"
+    },
+    {
+      "id": "jp-n4-frame-067",
+      "category": "表达推测",
+      "level": "N4",
+      "pattern": "〜かもしれません",
+      "template": "明日は {0} かもしれません。",
+      "readingTemplate": "あしたは {0} かもしれません。",
+      "rubyTemplate": "<ruby>明日<rt>あした</rt></ruby>は {0} かもしれません。",
+      "translationTemplate": "明天可能会{0}。",
+      "slots": [
+        {
+          "name": "情况",
+          "options": [
+            {
+              "text": "雨が降る",
+              "zh": "下雨"
+            },
+            {
+              "text": "電車が遅れる",
+              "zh": "电车晚点"
+            },
+            {
+              "text": "店が休みだ",
+              "zh": "店铺休息"
+            }
+          ]
+        }
+      ],
+      "note": "表达不确定的推测，语气比断言柔和。"
+    },
+    {
+      "id": "jp-n4-frame-068",
+      "category": "表达建议",
+      "level": "N4",
+      "pattern": "〜たほうがいいです",
+      "template": "時間がないなら、早く {0} たほうがいいです。",
+      "readingTemplate": "じかんがないなら、はやく {0} たほうがいいです。",
+      "rubyTemplate": "<ruby>時間<rt>じかん</rt></ruby>がないなら、<ruby>早<rt>はや</rt></ruby>く {0} たほうがいいです。",
+      "translationTemplate": "如果没有时间，最好早点{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "出発し",
+              "zh": "出发"
+            },
+            {
+              "text": "連絡し",
+              "zh": "联系"
+            },
+            {
+              "text": "予約し",
+              "zh": "预约"
+            }
+          ]
+        }
+      ],
+      "note": "动词た形＋ほうがいいです，用于提出建议。"
+    },
+    {
+      "id": "jp-n4-frame-069",
+      "category": "说明刚刚完成",
+      "level": "N4",
+      "pattern": "〜たところです",
+      "template": "ちょうど {0} たところです。",
+      "readingTemplate": "ちょうど {0} たところです。",
+      "rubyTemplate": "ちょうど {0} たところです。",
+      "translationTemplate": "我刚刚{0}。",
+      "slots": [
+        {
+          "name": "动作",
+          "options": [
+            {
+              "text": "帰っ",
+              "zh": "回到家"
+            },
+            {
+              "text": "食べ",
+              "zh": "吃完"
+            },
+            {
+              "text": "仕事が終わっ",
+              "zh": "结束工作"
+            }
+          ]
+        }
+      ],
+      "note": "表示动作刚刚完成，强调时间非常近。"
     }
   ]
 }
