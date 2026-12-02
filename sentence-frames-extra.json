@@ -1441,6 +1441,726 @@
         }
       ],
       "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-081",
+      "category": "计划与观点",
+      "level": "N5",
+      "pattern": "〜たいです",
+      "template": "週末は{0}たいです。",
+      "readingTemplate": "しゅうまつは{0}たいです。",
+      "rubyTemplate": "<ruby>週末<rt>しゅうまつ</rt></ruby>は{0}たいです。",
+      "translationTemplate": "周末我想{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "旅行し",
+              "reading": "りょこうし",
+              "zh": "旅行",
+              "ruby": "<ruby>旅行し<rt>りょこうし</rt></ruby>"
+            },
+            {
+              "text": "ゆっくり休み",
+              "reading": "ゆっくりやすみ",
+              "zh": "好好休息",
+              "ruby": "<ruby>ゆっくり休み<rt>ゆっくりやすみ</rt></ruby>"
+            },
+            {
+              "text": "買い物し",
+              "reading": "かいものし",
+              "zh": "购物",
+              "ruby": "<ruby>買い物し<rt>かいものし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-082",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜つもりです",
+      "template": "来年、日本へ{0}つもりです。",
+      "readingTemplate": "らいねん、にほんへ{0}つもりです。",
+      "rubyTemplate": "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>へ{0}つもりです。",
+      "translationTemplate": "我打算明年{0}日本。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "行く",
+              "reading": "いく",
+              "zh": "去",
+              "ruby": "<ruby>行く<rt>いく</rt></ruby>"
+            },
+            {
+              "text": "引っ越す",
+              "reading": "ひっこす",
+              "zh": "搬家到",
+              "ruby": "<ruby>引っ越す<rt>ひっこす</rt></ruby>"
+            },
+            {
+              "text": "旅行する",
+              "reading": "りょこうする",
+              "zh": "旅行到",
+              "ruby": "<ruby>旅行する<rt>りょこうする</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-083",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜予定です",
+      "template": "会議は{0}予定です。",
+      "readingTemplate": "かいぎは{0}よていです。",
+      "rubyTemplate": "<ruby>会議<rt>かいぎ</rt></ruby>は{0}<ruby>予定<rt>よてい</rt></ruby>です。",
+      "translationTemplate": "会议计划{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "十時に始まる",
+              "reading": "じゅうじにはじまる",
+              "zh": "十点开始",
+              "ruby": "<ruby>十時に始まる<rt>じゅうじにはじまる</rt></ruby>"
+            },
+            {
+              "text": "午後に終わる",
+              "reading": "ごごにおわる",
+              "zh": "下午结束",
+              "ruby": "<ruby>午後に終わる<rt>ごごにおわる</rt></ruby>"
+            },
+            {
+              "text": "オンラインで行う",
+              "reading": "おんらいんでおこなう",
+              "zh": "在线举行",
+              "ruby": "<ruby>オンラインで行う<rt>おんらいんでおこなう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-084",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜たほうがいいです",
+      "template": "疲れているなら、{0}ほうがいいです。",
+      "readingTemplate": "つかれているなら、{0}ほうがいいです。",
+      "rubyTemplate": "<ruby>疲<rt>つか</rt></ruby>れているなら、{0}ほうがいいです。",
+      "translationTemplate": "如果累了，最好{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "早く寝た",
+              "reading": "はやくねた",
+              "zh": "早点睡",
+              "ruby": "<ruby>早く寝た<rt>はやくねた</rt></ruby>"
+            },
+            {
+              "text": "病院へ行った",
+              "reading": "びょういんへいった",
+              "zh": "去医院",
+              "ruby": "<ruby>病院へ行った<rt>びょういんへいった</rt></ruby>"
+            },
+            {
+              "text": "少し休んだ",
+              "reading": "すこしやすんだ",
+              "zh": "稍微休息",
+              "ruby": "<ruby>少し休んだ<rt>すこしやすんだ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-085",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜と思います",
+      "template": "この方法が{0}と思います。",
+      "readingTemplate": "このほうほうが{0}とおもいます。",
+      "rubyTemplate": "この<ruby>方法<rt>ほうほう</rt></ruby>が{0}と<ruby>思<rt>おも</rt></ruby>います。",
+      "translationTemplate": "我认为这个方法{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "一番いい",
+              "reading": "いちばんいい",
+              "zh": "最好",
+              "ruby": "<ruby>一番いい<rt>いちばんいい</rt></ruby>"
+            },
+            {
+              "text": "便利だ",
+              "reading": "べんりだ",
+              "zh": "方便",
+              "ruby": "<ruby>便利だ<rt>べんりだ</rt></ruby>"
+            },
+            {
+              "text": "安全だ",
+              "reading": "あんぜんだ",
+              "zh": "安全",
+              "ruby": "<ruby>安全だ<rt>あんぜんだ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-086",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜かもしれません",
+      "template": "明日は{0}かもしれません。",
+      "readingTemplate": "あしたは{0}かもしれません。",
+      "rubyTemplate": "<ruby>明日<rt>あした</rt></ruby>は{0}かもしれません。",
+      "translationTemplate": "明天可能{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "雨が降る",
+              "reading": "あめがふる",
+              "zh": "下雨",
+              "ruby": "<ruby>雨が降る<rt>あめがふる</rt></ruby>"
+            },
+            {
+              "text": "寒くなる",
+              "reading": "さむくなる",
+              "zh": "变冷",
+              "ruby": "<ruby>寒くなる<rt>さむくなる</rt></ruby>"
+            },
+            {
+              "text": "電車が遅れる",
+              "reading": "でんしゃがおくれる",
+              "zh": "电车晚点",
+              "ruby": "<ruby>電車が遅れる<rt>でんしゃがおくれる</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-087",
+      "category": "计划与观点",
+      "level": "N4",
+      "pattern": "〜ことにしました",
+      "template": "毎日{0}ことにしました。",
+      "readingTemplate": "まいにち{0}ことにしました。",
+      "rubyTemplate": "<ruby>毎日<rt>まいにち</rt></ruby>{0}ことにしました。",
+      "translationTemplate": "我决定每天{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "運動する",
+              "reading": "うんどうする",
+              "zh": "运动",
+              "ruby": "<ruby>運動する<rt>うんどうする</rt></ruby>"
+            },
+            {
+              "text": "日記を書く",
+              "reading": "にっきをかく",
+              "zh": "写日记",
+              "ruby": "<ruby>日記を書く<rt>にっきをかく</rt></ruby>"
+            },
+            {
+              "text": "早く起きる",
+              "reading": "はやくおきる",
+              "zh": "早起",
+              "ruby": "<ruby>早く起きる<rt>はやくおきる</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-088",
+      "category": "计划与观点",
+      "level": "N3前",
+      "pattern": "〜ようになりました",
+      "template": "最近、{0}ようになりました。",
+      "readingTemplate": "さいきん、{0}ようになりました。",
+      "rubyTemplate": "<ruby>最近<rt>さいきん</rt></ruby>、{0}ようになりました。",
+      "translationTemplate": "最近我变得能够{0}了。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "日本語で話せる",
+              "reading": "にほんごではなせる",
+              "zh": "用日语说话",
+              "ruby": "<ruby>日本語で話せる<rt>にほんごではなせる</rt></ruby>"
+            },
+            {
+              "text": "新聞が読める",
+              "reading": "しんぶんがよめる",
+              "zh": "读报纸",
+              "ruby": "<ruby>新聞が読める<rt>しんぶんがよめる</rt></ruby>"
+            },
+            {
+              "text": "一人でできる",
+              "reading": "ひとりでできる",
+              "zh": "独自完成",
+              "ruby": "<ruby>一人でできる<rt>ひとりでできる</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-089",
+      "category": "计划与观点",
+      "level": "N3前",
+      "pattern": "〜に違いありません",
+      "template": "これは{0}に違いありません。",
+      "readingTemplate": "これは{0}にちがいありません。",
+      "rubyTemplate": "これは{0}に<ruby>違<rt>ちが</rt></ruby>いありません。",
+      "translationTemplate": "这一定是{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "大切な情報",
+              "reading": "たいせつなじょうほう",
+              "zh": "重要信息",
+              "ruby": "<ruby>大切な情報<rt>たいせつなじょうほう</rt></ruby>"
+            },
+            {
+              "text": "正しい答え",
+              "reading": "ただしいこたえ",
+              "zh": "正确答案",
+              "ruby": "<ruby>正しい答え<rt>ただしいこたえ</rt></ruby>"
+            },
+            {
+              "text": "大きな問題",
+              "reading": "おおきなもんだい",
+              "zh": "大问题",
+              "ruby": "<ruby>大きな問題<rt>おおきなもんだい</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-090",
+      "category": "计划与观点",
+      "level": "N3前",
+      "pattern": "〜わけではありません",
+      "template": "私は{0}わけではありません。",
+      "readingTemplate": "わたしは{0}わけではありません。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}わけではありません。",
+      "translationTemplate": "我并不是{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "反対している",
+              "reading": "はんたいしている",
+              "zh": "反对",
+              "ruby": "<ruby>反対している<rt>はんたいしている</rt></ruby>"
+            },
+            {
+              "text": "行きたくない",
+              "reading": "いきたくない",
+              "zh": "不想去",
+              "ruby": "<ruby>行きたくない<rt>いきたくない</rt></ruby>"
+            },
+            {
+              "text": "全部知っている",
+              "reading": "ぜんぶしっている",
+              "zh": "全部知道",
+              "ruby": "<ruby>全部知っている<rt>ぜんぶしっている</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-091",
+      "category": "原因与条件",
+      "level": "N5",
+      "pattern": "〜からです",
+      "template": "今日は休みます。{0}からです。",
+      "readingTemplate": "きょうはやすみます。{0}からです。",
+      "rubyTemplate": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みます。{0}からです。",
+      "translationTemplate": "今天我休息。因为{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "体調が悪い",
+              "reading": "たいちょうがわるい",
+              "zh": "身体不舒服",
+              "ruby": "<ruby>体調が悪い<rt>たいちょうがわるい</rt></ruby>"
+            },
+            {
+              "text": "用事がある",
+              "reading": "ようじがある",
+              "zh": "有事",
+              "ruby": "<ruby>用事がある<rt>ようじがある</rt></ruby>"
+            },
+            {
+              "text": "疲れている",
+              "reading": "つかれている",
+              "zh": "很累",
+              "ruby": "<ruby>疲れている<rt>つかれている</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-092",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜ので",
+      "template": "{0}ので、今日は早く帰ります。",
+      "readingTemplate": "{0}ので、きょうははやくかえります。",
+      "rubyTemplate": "{0}ので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>ります。",
+      "translationTemplate": "因为{0}，所以今天早点回去。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "明日早い",
+              "reading": "あしたはやい",
+              "zh": "明天要早起",
+              "ruby": "<ruby>明日早い<rt>あしたはやい</rt></ruby>"
+            },
+            {
+              "text": "少し疲れた",
+              "reading": "すこしつかれた",
+              "zh": "有点累",
+              "ruby": "<ruby>少し疲れた<rt>すこしつかれた</rt></ruby>"
+            },
+            {
+              "text": "用事がある",
+              "reading": "ようじがある",
+              "zh": "有事",
+              "ruby": "<ruby>用事がある<rt>ようじがある</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-093",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜たら",
+      "template": "仕事が終わったら、{0}。",
+      "readingTemplate": "しごとがおわったら、{0}。",
+      "rubyTemplate": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったら、{0}。",
+      "translationTemplate": "工作结束后，我就{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "連絡します",
+              "reading": "れんらくします",
+              "zh": "联系你",
+              "ruby": "<ruby>連絡します<rt>れんらくします</rt></ruby>"
+            },
+            {
+              "text": "買い物に行きます",
+              "reading": "かいものにいきます",
+              "zh": "去购物",
+              "ruby": "<ruby>買い物に行きます<rt>かいものにいきます</rt></ruby>"
+            },
+            {
+              "text": "帰ります",
+              "reading": "かえります",
+              "zh": "回家",
+              "ruby": "<ruby>帰ります<rt>かえります</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-094",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜ても",
+      "template": "{0}ても、あきらめません。",
+      "readingTemplate": "{0}ても、あきらめません。",
+      "rubyTemplate": "{0}ても、あきらめません。",
+      "translationTemplate": "即使{0}，我也不放弃。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "失敗し",
+              "reading": "しっぱいし",
+              "zh": "失败",
+              "ruby": "<ruby>失敗し<rt>しっぱいし</rt></ruby>"
+            },
+            {
+              "text": "時間がかかっ",
+              "reading": "じかんがかかっ",
+              "zh": "花时间",
+              "ruby": "<ruby>時間がかかっ<rt>じかんがかかっ</rt></ruby>"
+            },
+            {
+              "text": "難しく",
+              "reading": "むずかしく",
+              "zh": "困难",
+              "ruby": "<ruby>難しく<rt>むずかしく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-095",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜なら",
+      "template": "日本へ行くなら、{0}。",
+      "readingTemplate": "にほんへいくなら、{0}。",
+      "rubyTemplate": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くなら、{0}。",
+      "translationTemplate": "如果去日本，{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "京都もおすすめです",
+              "reading": "きょうともおすすめです",
+              "zh": "也推荐京都",
+              "ruby": "<ruby>京都もおすすめです<rt>きょうともおすすめです</rt></ruby>"
+            },
+            {
+              "text": "電車が便利です",
+              "reading": "でんしゃがべんりです",
+              "zh": "电车很方便",
+              "ruby": "<ruby>電車が便利です<rt>でんしゃがべんりです</rt></ruby>"
+            },
+            {
+              "text": "早めに予約してください",
+              "reading": "はやめによやくしてください",
+              "zh": "请早点预约",
+              "ruby": "<ruby>早めに予約してください<rt>はやめによやくしてください</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-096",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜前に",
+      "template": "寝る前に、{0}。",
+      "readingTemplate": "ねるまえに、{0}。",
+      "rubyTemplate": "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、{0}。",
+      "translationTemplate": "睡觉前，{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "歯を磨きます",
+              "reading": "はをみがきます",
+              "zh": "刷牙",
+              "ruby": "<ruby>歯を磨きます<rt>はをみがきます</rt></ruby>"
+            },
+            {
+              "text": "本を読みます",
+              "reading": "ほんをよみます",
+              "zh": "读书",
+              "ruby": "<ruby>本を読みます<rt>ほんをよみます</rt></ruby>"
+            },
+            {
+              "text": "明日の準備をします",
+              "reading": "あしたのじゅんびをします",
+              "zh": "准备明天的事情",
+              "ruby": "<ruby>明日の準備をします<rt>あしたのじゅんびをします</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-097",
+      "category": "原因与条件",
+      "level": "N4",
+      "pattern": "〜てから",
+      "template": "家に帰ってから、{0}。",
+      "readingTemplate": "いえにかえってから、{0}。",
+      "rubyTemplate": "<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってから、{0}。",
+      "translationTemplate": "回家之后，{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "晩ご飯を食べます",
+              "reading": "ばんごはんをたべます",
+              "zh": "吃晚饭",
+              "ruby": "<ruby>晩ご飯を食べます<rt>ばんごはんをたべます</rt></ruby>"
+            },
+            {
+              "text": "シャワーを浴びます",
+              "reading": "しゃわーをあびます",
+              "zh": "洗澡",
+              "ruby": "<ruby>シャワーを浴びます<rt>しゃわーをあびます</rt></ruby>"
+            },
+            {
+              "text": "勉強します",
+              "reading": "べんきょうします",
+              "zh": "学习",
+              "ruby": "<ruby>勉強します<rt>べんきょうします</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-098",
+      "category": "原因与条件",
+      "level": "N3前",
+      "pattern": "〜のに",
+      "template": "毎日練習しているのに、{0}。",
+      "readingTemplate": "まいにちれんしゅうしているのに、{0}。",
+      "rubyTemplate": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>しているのに、{0}。",
+      "translationTemplate": "明明每天练习，却{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "まだ上手になりません",
+              "reading": "まだじょうずになりません",
+              "zh": "还没有进步",
+              "ruby": "<ruby>まだ上手になりません<rt>まだじょうずになりません</rt></ruby>"
+            },
+            {
+              "text": "なかなか覚えられません",
+              "reading": "なかなかおぼえられません",
+              "zh": "怎么也记不住",
+              "ruby": "<ruby>なかなか覚えられません<rt>なかなかおぼえられません</rt></ruby>"
+            },
+            {
+              "text": "時間が足りません",
+              "reading": "じかんがたりません",
+              "zh": "时间不够",
+              "ruby": "<ruby>時間が足りません<rt>じかんがたりません</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-099",
+      "category": "原因与条件",
+      "level": "N3前",
+      "pattern": "〜場合は",
+      "template": "問題が起きた場合は、{0}。",
+      "readingTemplate": "もんだいがおきたばあいは、{0}。",
+      "rubyTemplate": "<ruby>問題<rt>もんだい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた<ruby>場合<rt>ばあい</rt></ruby>は、{0}。",
+      "translationTemplate": "如果发生问题，{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "担当者に連絡してください",
+              "reading": "たんとうしゃにれんらくしてください",
+              "zh": "请联系负责人",
+              "ruby": "<ruby>担当者に連絡してください<rt>たんとうしゃにれんらくしてください</rt></ruby>"
+            },
+            {
+              "text": "すぐに報告してください",
+              "reading": "すぐにほうこくしてください",
+              "zh": "请立即报告",
+              "ruby": "<ruby>すぐに報告してください<rt>すぐにほうこくしてください</rt></ruby>"
+            },
+            {
+              "text": "電源を切ってください",
+              "reading": "でんげんをきってください",
+              "zh": "请切断电源",
+              "ruby": "<ruby>電源を切ってください<rt>でんげんをきってください</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-100",
+      "category": "原因与条件",
+      "level": "N3前",
+      "pattern": "〜ない限り",
+      "template": "確認しない限り、{0}。",
+      "readingTemplate": "かくにんしないかぎり、{0}。",
+      "rubyTemplate": "<ruby>確認<rt>かくにん</rt></ruby>しない<ruby>限<rt>かぎ</rt></ruby>り、{0}。",
+      "translationTemplate": "只要不确认，{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "先に進めません",
+              "reading": "さきにすすめません",
+              "zh": "就无法继续",
+              "ruby": "<ruby>先に進めません<rt>さきにすすめません</rt></ruby>"
+            },
+            {
+              "text": "結果は分かりません",
+              "reading": "けっかはわかりません",
+              "zh": "就不知道结果",
+              "ruby": "<ruby>結果は分かりません<rt>けっかはわかりません</rt></ruby>"
+            },
+            {
+              "text": "変更できません",
+              "reading": "へんこうできません",
+              "zh": "就无法更改",
+              "ruby": "<ruby>変更できません<rt>へんこうできません</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
     }
   ]
 }
