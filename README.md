@@ -89,15 +89,16 @@ The vocabulary deck now contains 1,439 entries: 740 N5, 639 N4, and 60 life/IT e
 - Scene completion is stored in the current browser using local storage. It is not automatically synchronized across devices.
 - Audio attribution and license details are documented in [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
 
-The expanded course now includes hotel check-in, clothing shopping, Shinkansen tickets, entry-level IT job interviews, workplace network troubleshooting, rental-contract questions, six dedicated N3 IT workplace dialogues, and six independent-living and worker-rights dialogues covering social insurance, payslips and taxes, employment conditions, clinic visits, moving procedures, and labour consultation. The 32 scenes contain 128 vocabulary items and 65 grammar points in total. Twenty-two scene vocabulary-card placements reuse licensed human word MP3s from the existing vocabulary collection; the rest are clearly labelled as device speech. The fifteen dialogue MP3 placements are exact short-phrase recordings, not stitched word audio; other full dialogue sentences still use the browser/device Japanese voice until matching licensed sentence recordings are found. A spaced-repetition queue now covers 193 vocabulary and grammar cards and uses Again (10 minutes), Hard (1 day), Good (1/3/7 days and then increasing intervals), and Easy (4/8 days and then increasing intervals). Review scheduling, daily progress, the three-scene daily goal, study streaks, and listening-quiz mistakes are stored locally in the current browser.
+The expanded course now includes hotel check-in, clothing shopping, Shinkansen tickets, entry-level IT job interviews, workplace network troubleshooting, rental-contract questions, six dedicated N3 IT workplace dialogues, and six independent-living and worker-rights dialogues covering social insurance, payslips and taxes, employment conditions, clinic visits, moving procedures, and labour consultation. The original 32 scenes contain 128 vocabulary items and 65 grammar points in total; three additional original scenes cover clinic registration, opening a bank account, and reporting IT incident progress in a meeting. Twenty-two scene vocabulary-card placements reuse licensed human word MP3s from the existing vocabulary collection; the rest are clearly labelled as device speech. The fifteen dialogue MP3 placements are exact short-phrase recordings, not stitched word audio; other full dialogue sentences still use the browser/device Japanese voice until matching licensed sentence recordings are found. A spaced-repetition queue now covers 193 vocabulary and grammar cards and uses Again (10 minutes), Hard (1 day), Good (1/3/7 days and then increasing intervals), and Easy (4/8 days and then increasing intervals). Review scheduling, daily progress, the three-scene daily goal, study streaks, and listening-quiz mistakes are stored locally in the current browser.
 
 ## 词汇扩展与语法练习（2026-12-01）
 
-- 新增 `data/vocabulary-expansion.json`：60 个生活与 IT 职场词汇，统一标为“拓展”，均有假名、中文、原创日语例句、例句读音和中文翻译。主卡片页合并加载，可按“拓展词汇”与“IT职场”筛选；没有声称新增真人录音。
-- 新增 [语法学习与练习](https://ym782.github.io/japanese-learning/grammar.html)：24 个 N5/N4 参考主题、48 道原创练习，提供接续、说明、例句、读音、翻译与易错提醒。
+- 新增 `data/vocabulary-expansion.json`：110 个生活与 IT 职场词汇，统一标为“拓展”，均有假名、中文、原创日语例句、例句读音和中文翻译。主卡片页合并加载，可按“拓展词汇”与“IT职场”筛选；没有声称新增真人录音。
+- 新增 [语法学习与练习](https://ym782.github.io/japanese-learning/grammar.html)：38 个 N5/N4/进阶参考主题、62 道原创练习，提供接续、说明、例句、读音、翻译与易错提醒。
 - 2026-12-02 新增 8 个高频生活语法框架：许可、请求、进行／状态、经历、建议、推测、表达观点与动作先后。
-- 同日新增 30 个生活高频拓展词汇，以及 22 条日常交流、购物、交通和职场固定表达。新扩展内容标记为拓展，不冒充官方 JLPT 词表；无真人录音的项目继续使用设备语音并明确标注。
+- 同日新增 30 个生活高频拓展词汇，以及 38 条日常交流、购物、交通、医疗、银行和职场固定表达。新扩展内容标记为拓展，不冒充官方 JLPT 词表；无真人录音的项目继续使用设备语音并明确标注。
 - 第二批新增 6 个 N4～N3 过渡语法主题：のに、ために、ように、ながら、传闻そうです、ようになる／ようにする／てもらう等进阶表达。语法等级标为本站学习阶段参考，不声称是官方完整 N3 清单。
 - 第二批新增 20 个高频词汇，覆盖工作时间、带薪休假、工资、银行账户、文件提交、IT故障、服务恢复和工作汇报；另增加 10 条自然对话与职场礼貌表达。
+- 新增 3 个原创生活对话场景：诊所初诊、银行开户、IT 故障进度会议；均含逐句假名读音、中文释义、重点提示和听力理解题。未匹配到授权真人句子录音的内容明确使用设备语音，不伪称真人录音。
 - 支持搜索、等级筛选、错题本和到期复习。答错后 10 分钟复习，到期前马上改对仍保留原复习时间；到期答对后逐步延长至最多 30 天。
 - 语法进度使用独立浏览器存储键；原词条 ID、已有音频和正常的收藏/掌握/自定义词汇记录保留。旧格式或异常的记录会作容错处理；扩展词库加载失败时显示提示，基础词库仍可使用。
