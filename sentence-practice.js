@@ -74,8 +74,8 @@ renderList();renderDetail();
 $("search").addEventListener("input",()=>{renderList();renderDetail()});
 $("category").addEventListener("change",()=>{renderList();renderDetail()});
 $("level").addEventListener("change",()=>{renderList();renderDetail()});
-fetch("./sentence-frames.json").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(json=>{
-data=json;frames=Array.isArray(data.frames)?data.frames:[];
+Promise.all(["./sentence-frames.json","./sentence-frames-extra.json"].map(url=>fetch(url).then(r=>{if(!r.ok)throw new Error(url+" HTTP "+r.status);return r.json()}))).then(datasets=>{
+data=datasets[0];frames=datasets.flatMap(json=>Array.isArray(json.frames)?json.frames:[]);
 const categories=Array.from(new Set(frames.map(f=>f.category))).sort();
 categories.forEach(c=>$("category").insertAdjacentHTML("beforeend",'<option value="'+esc(c)+'">'+esc(c)+'</option>'));
 const levels=Array.from(new Set(frames.map(f=>f.level))).sort();
