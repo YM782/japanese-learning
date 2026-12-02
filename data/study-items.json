@@ -2572,6 +2572,160 @@
           "exampleMeaning": "一旦查明原因，我就详细说明。"
         }
       ]
+    },
+    {
+      "id": "jp-n2-incident-review",
+      "vocabulary": [
+        {
+          "id": "direct-cause",
+          "word": "直接的な原因",
+          "reading": "ちょくせつてきなげんいん",
+          "meaning": "直接原因",
+          "level": "N2",
+          "example": "直接的な原因を特定しました。",
+          "exampleReading": "ちょくせつてきなげんいんをとくていしました。",
+          "exampleMeaning": "已经确定了直接原因。"
+        },
+        {
+          "id": "main-factor",
+          "word": "主な原因",
+          "reading": "おもなげんいん",
+          "meaning": "主要原因",
+          "level": "N2",
+          "example": "設定変更が主な原因だと考えられます。",
+          "exampleReading": "せっていへんこうがおもなげんいんだとかんがえられます。",
+          "exampleMeaning": "我们认为设置变更是主要原因。"
+        },
+        {
+          "id": "monitoring-system",
+          "word": "監視体制",
+          "reading": "かんしたいせい",
+          "meaning": "监控机制；监控体系",
+          "level": "N2",
+          "example": "監視体制を強化する必要があります。",
+          "exampleReading": "かんしたいせいをきょうかするひつようがあります。",
+          "exampleMeaning": "有必要强化监控机制。"
+        },
+        {
+          "id": "threshold",
+          "word": "閾値",
+          "reading": "いきち",
+          "meaning": "阈值",
+          "level": "N2",
+          "example": "アラートの閾値を調整しました。",
+          "exampleReading": "あらーとのいきちをちょうせいしました。",
+          "exampleMeaning": "我们调整了警报阈值。"
+        },
+        {
+          "id": "verification",
+          "word": "検証",
+          "reading": "けんしょう",
+          "meaning": "验证；核查",
+          "level": "N2",
+          "example": "対策の効果を検証します。",
+          "exampleReading": "たいさくのこうかをけんしょうします。",
+          "exampleMeaning": "我们将验证措施的效果。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "n2-to-kangaerareru",
+          "pattern": "〜と考えられる",
+          "level": "N2",
+          "explanation": "用于较客观、审慎地表达推断，常见于报告和分析。",
+          "formation": "普通形＋と考えられる",
+          "example": "設定の不備が原因だと考えられます。",
+          "exampleReading": "せっていのふびがげんいんだとかんがえられます。",
+          "exampleMeaning": "可以认为原因是设置存在缺陷。"
+        },
+        {
+          "id": "n2-dakedenaku",
+          "pattern": "〜だけでなく〜も",
+          "level": "N2",
+          "explanation": "不仅……而且……，用于补充并列的重要事项。",
+          "formation": "名词／普通形＋だけでなく＋名词／普通形＋も",
+          "example": "対策だけでなく、効果の検証も必要です。",
+          "exampleReading": "たいさくだけでなく、こうかのけんしょうもひつようです。",
+          "exampleMeaning": "不仅需要采取措施，还需要验证效果。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n1-policy-review",
+      "vocabulary": [
+        {
+          "id": "validity",
+          "word": "妥当性",
+          "reading": "だとうせい",
+          "meaning": "合理性；妥当性",
+          "level": "N1",
+          "example": "評価指標の妥当性を検討します。",
+          "exampleReading": "ひょうかしひょうのだとうせいをけんとうします。",
+          "exampleMeaning": "我们将研究评估指标的合理性。"
+        },
+        {
+          "id": "effectiveness",
+          "word": "実効性",
+          "reading": "じっこうせい",
+          "meaning": "实际效果；实效性",
+          "level": "N1",
+          "example": "制度の実効性を検証する必要があります。",
+          "exampleReading": "せいどのじっこうせいをけんしょうするひつようがあります。",
+          "exampleMeaning": "有必要验证制度的实际效果。"
+        },
+        {
+          "id": "hearing",
+          "word": "聞き取り",
+          "reading": "ききとり",
+          "meaning": "访谈；听取意见",
+          "level": "N1",
+          "example": "当事者への聞き取りを行いました。",
+          "exampleReading": "とうじしゃへのききとりをおこないました。",
+          "exampleMeaning": "我们对当事人进行了访谈。"
+        },
+        {
+          "id": "remedy",
+          "word": "救済",
+          "reading": "きゅうさい",
+          "meaning": "救济；补救",
+          "level": "N1",
+          "example": "実際に救済を受けられるか確認します。",
+          "exampleReading": "じっさいにきゅうさいをうけられるかかくにんします。",
+          "exampleMeaning": "我们将确认是否能够实际获得救济。"
+        },
+        {
+          "id": "unresolved",
+          "word": "未解明",
+          "reading": "みかいめい",
+          "meaning": "尚未查明；未解决",
+          "level": "N1",
+          "example": "未解明の点を明確に示します。",
+          "exampleReading": "みかいめいのてんをめいかくにしめします。",
+          "exampleMeaning": "我们会明确指出尚未查明的问题。"
+        }
+      ],
+      "grammar": [
+        {
+          "id": "n1-wo-motte",
+          "pattern": "〜をもって",
+          "level": "N1",
+          "explanation": "表示以某项事实、时点或方式作为依据、界限或手段，常用于正式表达。",
+          "formation": "名词＋をもって",
+          "example": "一度の調査結果をもって、全体の傾向とは判断できません。",
+          "exampleReading": "いちどのちょうさけっかをもって、ぜんたいのけいこうとははんだんできません。",
+          "exampleMeaning": "不能仅凭一次调查结果就判断整体趋势。"
+        },
+        {
+          "id": "n1-tohaie",
+          "pattern": "〜とはいえ",
+          "level": "N1",
+          "explanation": "承认前项事实，同时补充限制或相反情况，相当于“虽说……但是……”。",
+          "formation": "普通形＋とはいえ",
+          "example": "制度が整っているとはいえ、運用には課題が残っています。",
+          "exampleReading": "せいどがととのっているとはいえ、うんようにはかだいがのこっています。",
+          "exampleMeaning": "虽说制度已经完善，但在执行方面仍然存在问题。"
+        }
+      ]
     }
   ]
 }
