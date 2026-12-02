@@ -1443,6 +1443,330 @@
         }
       ],
       "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-n3-frame-101",
+      "category": "原因与判断",
+      "level": "N3",
+      "pattern": "〜わけではない",
+      "template": "この結果だけで、{0}わけではありません。",
+      "readingTemplate": "このけっかだけで、{0}わけではありません。",
+      "rubyTemplate": "この<ruby>結果<rt>けっか</rt></ruby>だけで、{0}わけではありません。",
+      "translationTemplate": "仅凭这个结果，并不能说明{0}。",
+      "slots": [
+        {
+          "name": "要表达的判断",
+          "options": [
+            {
+              "text": "計画が失敗した",
+              "reading": "けいかくがしっぱいした",
+              "zh": "计划失败了",
+              "ruby": "<ruby>計画<rt>けいかく</rt></ruby>が<ruby>失敗<rt>しっぱい</rt></ruby>した"
+            },
+            {
+              "text": "全員が反対している",
+              "reading": "ぜんいんがはんたいしている",
+              "zh": "所有人都反对",
+              "ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>反対<rt>はんたい</rt></ruby>している"
+            },
+            {
+              "text": "問題が解決した",
+              "reading": "もんだいがかいけつした",
+              "zh": "问题已经解决",
+              "ruby": "<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>した"
+            }
+          ]
+        }
+      ],
+      "note": "用部分否定避免把有限证据说成绝对结论。"
+    },
+    {
+      "id": "jp-n3-frame-102",
+      "category": "工作与规则",
+      "level": "N3",
+      "pattern": "〜ことになっている",
+      "template": "この会社では、毎週{0}ことになっています。",
+      "readingTemplate": "このかいしゃでは、まいしゅう{0}ことになっています。",
+      "rubyTemplate": "この<ruby>会社<rt>かいしゃ</rt></ruby>では、<ruby>毎週<rt>まいしゅう</rt></ruby>{0}ことになっています。",
+      "translationTemplate": "这家公司规定每周{0}。",
+      "slots": [
+        {
+          "name": "规定内容",
+          "options": [
+            {
+              "text": "進捗を報告する",
+              "reading": "しんちょくをほうこくする",
+              "zh": "汇报进度",
+              "ruby": "<ruby>進捗<rt>しんちょく</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>する"
+            },
+            {
+              "text": "安全点検を行う",
+              "reading": "あんぜんてんけんをおこなう",
+              "zh": "进行安全检查",
+              "ruby": "<ruby>安全点検<rt>あんぜんてんけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>う"
+            },
+            {
+              "text": "会議を開く",
+              "reading": "かいぎをひらく",
+              "zh": "召开会议",
+              "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>く"
+            }
+          ]
+        }
+      ],
+      "note": "说明组织制度或事先决定的安排，不是个人习惯。"
+    },
+    {
+      "id": "jp-n3-frame-103",
+      "category": "推测与判断",
+      "level": "N3",
+      "pattern": "〜に違いない",
+      "template": "この資料を作ったのは、{0}に違いありません。",
+      "readingTemplate": "このしりょうをつくったのは、{0}にちがいありません。",
+      "rubyTemplate": "この<ruby>資料<rt>しりょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ったのは、{0}に<ruby>違<rt>ちが</rt></ruby>いありません。",
+      "translationTemplate": "制作这份资料的一定是{0}。",
+      "slots": [
+        {
+          "name": "推测对象",
+          "options": [
+            {
+              "text": "担当者",
+              "reading": "たんとうしゃ",
+              "zh": "负责人",
+              "ruby": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>"
+            },
+            {
+              "text": "専門家",
+              "reading": "せんもんか",
+              "zh": "专家",
+              "ruby": "<ruby>専門家<rt>せんもんか</rt></ruby>"
+            },
+            {
+              "text": "研究チーム",
+              "reading": "けんきゅうちーむ",
+              "zh": "研究团队",
+              "ruby": "<ruby>研究<rt>けんきゅう</rt></ruby>チーム"
+            }
+          ]
+        }
+      ],
+      "note": "根据线索作出较强推测，但仍然不是已证实的事实。"
+    },
+    {
+      "id": "jp-n2-frame-104",
+      "category": "分析与表达",
+      "level": "N2",
+      "pattern": "〜にすぎない",
+      "template": "これは{0}にすぎません。",
+      "readingTemplate": "これは{0}にすぎません。",
+      "rubyTemplate": "これは{0}にすぎません。",
+      "translationTemplate": "这不过是{0}。",
+      "slots": [
+        {
+          "name": "限定评价",
+          "options": [
+            {
+              "text": "一つの参考資料",
+              "reading": "ひとつのさんこうしりょう",
+              "zh": "一份参考资料",
+              "ruby": "<ruby>一<rt>ひと</rt></ruby>つの<ruby>参考資料<rt>さんこうしりょう</rt></ruby>"
+            },
+            {
+              "text": "暫定的な案",
+              "reading": "ざんていてきなあん",
+              "zh": "临时方案",
+              "ruby": "<ruby>暫定的<rt>ざんていてき</rt></ruby>な<ruby>案<rt>あん</rt></ruby>"
+            },
+            {
+              "text": "初期の推測",
+              "reading": "しょきのすいそく",
+              "zh": "初步推测",
+              "ruby": "<ruby>初期<rt>しょき</rt></ruby>の<ruby>推測<rt>すいそく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "用来限制结论的范围，表达“仅仅如此”。"
+    },
+    {
+      "id": "jp-n2-frame-105",
+      "category": "风险与提醒",
+      "level": "N2",
+      "pattern": "〜かねない",
+      "template": "その対応は、かえって{0}かねません。",
+      "readingTemplate": "そのたいおうは、かえって{0}かねません。",
+      "rubyTemplate": "その<ruby>対応<rt>たいおう</rt></ruby>は、かえって{0}かねません。",
+      "translationTemplate": "那种处理方式反而有可能{0}。",
+      "slots": [
+        {
+          "name": "可能出现的负面结果",
+          "options": [
+            {
+              "text": "問題を悪化させ",
+              "reading": "もんだいをあっかさせ",
+              "zh": "使问题恶化",
+              "ruby": "<ruby>問題<rt>もんだい</rt></ruby>を<ruby>悪化<rt>あっか</rt></ruby>させ"
+            },
+            {
+              "text": "信頼を損ない",
+              "reading": "しんらいをそこない",
+              "zh": "损害信任",
+              "ruby": "<ruby>信頼<rt>しんらい</rt></ruby>を<ruby>損<rt>そこ</rt></ruby>ない"
+            },
+            {
+              "text": "混乱を招き",
+              "reading": "こんらんをまねき",
+              "zh": "招致混乱",
+              "ruby": "<ruby>混乱<rt>こんらん</rt></ruby>を<ruby>招<rt>まね</rt></ruby>き"
+            }
+          ]
+        }
+      ],
+      "note": "常用于提醒负面风险，不用于单纯的积极可能性。"
+    },
+    {
+      "id": "jp-n2-frame-106",
+      "category": "转折与对比",
+      "level": "N2",
+      "pattern": "〜ものの",
+      "template": "制度を改定したものの、{0}。",
+      "readingTemplate": "せいどをかいていしたものの、{0}。",
+      "rubyTemplate": "<ruby>制度<rt>せいど</rt></ruby>を<ruby>改定<rt>かいてい</rt></ruby>したものの、{0}。",
+      "translationTemplate": "虽然修改了制度，但是{0}。",
+      "slots": [
+        {
+          "name": "实际结果",
+          "options": [
+            {
+              "text": "利用者の負担は減っていません",
+              "reading": "りようしゃのふたんはへっていません",
+              "zh": "使用者的负担并没有减少",
+              "ruby": "<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>は<ruby>減<rt>へ</rt></ruby>っていません"
+            },
+            {
+              "text": "現場の問題は残っています",
+              "reading": "げんばのもんだいはのこっています",
+              "zh": "现场的问题仍然存在",
+              "ruby": "<ruby>現場<rt>げんば</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>は<ruby>残<rt>のこ</rt></ruby>っています"
+            },
+            {
+              "text": "期待した効果は得られませんでした",
+              "reading": "きたいしたこうかはえられませんでした",
+              "zh": "没有取得预期效果",
+              "ruby": "<ruby>期待<rt>きたい</rt></ruby>した<ruby>効果<rt>こうか</rt></ruby>は<ruby>得<rt>え</rt></ruby>られませんでした"
+            }
+          ]
+        }
+      ],
+      "note": "承认前项事实，同时指出与预期不同的结果。"
+    },
+    {
+      "id": "jp-n1-frame-107",
+      "category": "正式报告",
+      "level": "N1",
+      "pattern": "〜を余儀なくされる",
+      "template": "予算の削減により、計画の{0}を余儀なくされました。",
+      "readingTemplate": "よさんのさくげんにより、けいかくの{0}をよぎなくされました。",
+      "rubyTemplate": "<ruby>予算<rt>よさん</rt></ruby>の<ruby>削減<rt>さくげん</rt></ruby>により、<ruby>計画<rt>けいかく</rt></ruby>の{0}を<ruby>余儀<rt>よぎ</rt></ruby>なくされました。",
+      "translationTemplate": "由于预算削减，我们不得不{0}计划。",
+      "slots": [
+        {
+          "name": "被迫采取的行动",
+          "options": [
+            {
+              "text": "縮小",
+              "reading": "しゅくしょう",
+              "zh": "缩小",
+              "ruby": "<ruby>縮小<rt>しゅくしょう</rt></ruby>"
+            },
+            {
+              "text": "延期",
+              "reading": "えんき",
+              "zh": "延期",
+              "ruby": "<ruby>延期<rt>えんき</rt></ruby>"
+            },
+            {
+              "text": "見直し",
+              "reading": "みなおし",
+              "zh": "重新审视",
+              "ruby": "<ruby>見直<rt>みなお</rt></ruby>し"
+            }
+          ]
+        }
+      ],
+      "note": "常用于正式报告，强调受到外部条件影响而被迫行动。"
+    },
+    {
+      "id": "jp-n1-frame-108",
+      "category": "正式论证",
+      "level": "N1",
+      "pattern": "〜に即して",
+      "template": "現場の実態に即して、{0}必要があります。",
+      "readingTemplate": "げんばのじったいにそくして、{0}ひつようがあります。",
+      "rubyTemplate": "<ruby>現場<rt>げんば</rt></ruby>の<ruby>実態<rt>じったい</rt></ruby>に<ruby>即<rt>そく</rt></ruby>して、{0}<ruby>必要<rt>ひつよう</rt></ruby>があります。",
+      "translationTemplate": "有必要依据现场实际情况{0}。",
+      "slots": [
+        {
+          "name": "具体行动",
+          "options": [
+            {
+              "text": "運用方法を見直す",
+              "reading": "うんようほうほうをみなおす",
+              "zh": "重新审视运用方法",
+              "ruby": "<ruby>運用方法<rt>うんようほうほう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>す"
+            },
+            {
+              "text": "基準を整える",
+              "reading": "きじゅんをととのえる",
+              "zh": "完善标准",
+              "ruby": "<ruby>基準<rt>きじゅん</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>える"
+            },
+            {
+              "text": "支援策を検討する",
+              "reading": "しえんさくをけんとうする",
+              "zh": "研究支援措施",
+              "ruby": "<ruby>支援策<rt>しえんさく</rt></ruby>を<ruby>検討<rt>けんとう</rt></ruby>する"
+            }
+          ]
+        }
+      ],
+      "note": "表示行动应符合实际情况、事实或规范依据。"
+    },
+    {
+      "id": "jp-n1-frame-109",
+      "category": "分析与评论",
+      "level": "N1",
+      "pattern": "〜と相まって",
+      "template": "技術の進歩と人材育成が相まって、{0}。",
+      "readingTemplate": "ぎじゅつのしんぽとじんざいいくせいがあいまって、{0}。",
+      "rubyTemplate": "<ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>進歩<rt>しんぽ</rt></ruby>と<ruby>人材育成<rt>じんざいいくせい</rt></ruby>が<ruby>相<rt>あい</rt></ruby>まって、{0}。",
+      "translationTemplate": "技术进步与人才培养相互促进，{0}。",
+      "slots": [
+        {
+          "name": "共同产生的结果",
+          "options": [
+            {
+              "text": "地域産業が発展しました",
+              "reading": "ちいきさんぎょうがはってんしました",
+              "zh": "地区产业得到了发展",
+              "ruby": "<ruby>地域産業<rt>ちいきさんぎょう</rt></ruby>が<ruby>発展<rt>はってん</rt></ruby>しました"
+            },
+            {
+              "text": "新しい価値が生まれました",
+              "reading": "あたらしいかちがうまれました",
+              "zh": "产生了新的价值",
+              "ruby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>価値<rt>かち</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれました"
+            },
+            {
+              "text": "生産性が向上しました",
+              "reading": "せいさんせいがこうじょうしました",
+              "zh": "生产率得到了提高",
+              "ruby": "<ruby>生産性<rt>せいさんせい</rt></ruby>が<ruby>向上<rt>こうじょう</rt></ruby>しました"
+            }
+          ]
+        }
+      ],
+      "note": "强调两个因素相互作用，共同产生结果。"
     }
   ]
 }
