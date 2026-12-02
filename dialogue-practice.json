@@ -63,7 +63,7 @@
         {
           "speaker": "A",
           "text": "はい、一枚お願いします。",
-          "rubyHtml": "はい、<ruby>一枚<rt>いちまい</rt></ruby>お願いします。",
+          "rubyHtml": "はい、<ruby>一枚<rt>いちまい</rt></ruby><ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "はい、いちまいおねがいします。",
           "zh": "需要，请给我一个。"
         },
@@ -176,7 +176,7 @@
         {
           "speaker": "A",
           "text": "一人です。メニューをお願いします。",
-          "rubyHtml": "<ruby>一人<rt>ひとり</rt></ruby>です。メニューをお願いします。",
+          "rubyHtml": "<ruby>一人<rt>ひとり</rt></ruby>です。メニューを<ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "ひとりです。めにゅーをおねがいします。",
           "zh": "一位。麻烦给我菜单。"
         },
@@ -204,7 +204,7 @@
         {
           "speaker": "A",
           "text": "では、ハンバーグと水をお願いします。",
-          "rubyHtml": "では、ハンバーグと<ruby>水<rt>みず</rt></ruby>をお願いします。",
+          "rubyHtml": "では、ハンバーグと<ruby>水<rt>みず</rt></ruby>を<ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "では、はんばーぐとみずをおねがいします。",
           "zh": "那么，请给我汉堡肉和水。"
         },
@@ -218,7 +218,7 @@
         {
           "speaker": "A",
           "text": "ごちそうさまでした。お会計をお願いします。",
-          "rubyHtml": "ごちそうさまでした。お<ruby>会計<rt>かいけい</rt></ruby>をお願いします。",
+          "rubyHtml": "ごちそうさまでした。お<ruby>会計<rt>かいけい</rt></ruby>を<ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "ごちそうさまでした。おかいけいをおねがいします。",
           "zh": "我吃好了。麻烦结账。"
         }
@@ -500,7 +500,7 @@
         {
           "speaker": "B",
           "text": "はい。こちらにお名前と住所をお願いします。",
-          "rubyHtml": "はい。こちらにお<ruby>名前<rt>なまえ</rt></ruby>と<ruby>住所<rt>じゅうしょ</rt></ruby>をお願いします。",
+          "rubyHtml": "はい。こちらにお<ruby>名前<rt>なまえ</rt></ruby>と<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "はい。こちらにおなまえとじゅうしょをおねがいします。",
           "zh": "是的，请在这里填写姓名和住址。"
         },
@@ -539,14 +539,14 @@
         {
           "speaker": "B",
           "text": "まず、簡単に自己紹介をお願いします。",
-          "rubyHtml": "まず、<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>自己紹介<rt>じこしょうかい</rt></ruby>をお願いします。",
+          "rubyHtml": "まず、<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>自己紹介<rt>じこしょうかい</rt></ruby>を<ruby>お<ruby>願<rt>ねが</rt></ruby>いします<rt>おねがいします</rt></ruby>。",
           "reading": "まず、かんたんにじこしょうかいをおねがいします。",
           "zh": "首先，请简单自我介绍。"
         },
         {
           "speaker": "A",
           "text": "大学ではコンピューターとネットワークセキュリティを学びました。",
-          "rubyHtml": "大<ruby>学<rt>まな</rt></ruby>ではコンピューターとネットワークセキュリティを<ruby>学<rt>まな</rt></ruby>びました。",
+          "rubyHtml": "<ruby>大<rt>だい</rt></ruby><ruby>学<rt>まな</rt></ruby>ではコンピューターとネットワークセキュリティを<ruby>学<rt>まな</rt></ruby>びました。",
           "reading": "だいがくではこんぴゅーたーとねっとわーくせきゅりてぃをまなびました。",
           "zh": "我在大学学习了计算机和网络安全。"
         },
@@ -560,7 +560,7 @@
         {
           "speaker": "A",
           "text": "セキュリティの問題を解決する仕事に興味があるからです。",
-          "rubyHtml": "セキュリティの<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>する<ruby>仕事<rt>しごと</rt></ruby>に興味があるからです。",
+          "rubyHtml": "セキュリティの<ruby>問題<rt>もんだい</rt></ruby>を<ruby>解決<rt>かいけつ</rt></ruby>する<ruby>仕事<rt>しごと</rt></ruby>に<ruby><ruby>興<rt>きょう</rt></ruby><ruby>味<rt>み</rt></ruby><rt>きょうみ</rt></ruby>があるからです。",
           "reading": "せきゅりてぃのもんだいをかいけつするしごとにきょうみがあるからです。",
           "zh": "因为我对解决安全问题的工作感兴趣。"
         },
@@ -574,21 +574,21 @@
         {
           "speaker": "A",
           "text": "正式な実務経験はまだありませんが、自分で実験環境を作って勉強しています。",
-          "rubyHtml": "<ruby>正式<rt>せいしき</rt></ruby>な<ruby>実務<rt>じつむ</rt></ruby><ruby>経験<rt>けいけん</rt></ruby>はまだありませんが、<ruby>自<rt>じ</rt></ruby><ruby>分<rt>ふん</rt></ruby>で<ruby>実験環境<rt>じっけんかんきょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>って勉強しています。",
+          "rubyHtml": "<ruby>正式<rt>せいしき</rt></ruby>な<ruby>実務<rt>じつむ</rt></ruby><ruby>経験<rt>けいけん</rt></ruby>はまだありませんが、<ruby>自<rt>じ</rt></ruby><ruby>分<rt>ふん</rt></ruby>で<ruby>実験環境<rt>じっけんかんきょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>って<ruby><ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby><rt>べんきょう</rt></ruby>しています。",
           "reading": "せいしきなじつむけいけんはまだありませんが、じぶんでじっけんかんきょうをつくってべんきょうしています。",
           "zh": "我还没有正式工作经验，但一直在自己搭建实验环境学习。"
         },
         {
           "speaker": "B",
           "text": "入社後、どんな技術を身につけたいですか。",
-          "rubyHtml": "<ruby>入社後<rt>にゅうしゃご</rt></ruby>、どんな<ruby>技術<rt>ぎじゅつ</rt></ruby>を身につけたいですか。",
+          "rubyHtml": "<ruby>入社後<rt>にゅうしゃご</rt></ruby>、どんな<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>身<rt>み</rt></ruby>につけたいですか。",
           "reading": "にゅうしゃご、どんなぎじゅつをみにつけたいですか。",
           "zh": "入职后，你想掌握哪些技术？"
         },
         {
           "speaker": "A",
           "text": "ネットワークの監視とインシデント対応の経験を積みたいです。",
-          "rubyHtml": "ネットワークの<ruby>監視<rt>かんし</rt></ruby>とインシデント<ruby>対応<rt>たいおう</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>を積みたいです。",
+          "rubyHtml": "ネットワークの<ruby>監視<rt>かんし</rt></ruby>とインシデント<ruby>対応<rt>たいおう</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>を<ruby>積<rt>つ</rt></ruby>みたいです。",
           "reading": "ねっとわーくのかんしといんしでんとたいおうのけいけんをつみたいです。",
           "zh": "我希望积累网络监控和安全事件响应方面的经验。"
         }
@@ -620,7 +620,7 @@
         {
           "speaker": "A",
           "text": "現在、サーバーへの接続が不安定です。",
-          "rubyHtml": "現在、サーバーへの<ruby>接続<rt>せつぞく</rt></ruby>が<ruby>不安定<rt>ふあんてい</rt></ruby>です。",
+          "rubyHtml": "<ruby><ruby>現<rt>げん</rt></ruby><ruby>在<rt>ざい</rt></ruby><rt>げんざい</rt></ruby>、サーバーへの<ruby>接続<rt>せつぞく</rt></ruby>が<ruby>不安定<rt>ふあんてい</rt></ruby>です。",
           "reading": "げんざい、さーばーへのせつぞくがふあんていです。",
           "zh": "目前连接服务器不稳定。"
         },
@@ -648,7 +648,7 @@
         {
           "speaker": "A",
           "text": "現在、ログを確認して原因を調査しています。",
-          "rubyHtml": "現在、ログを<ruby>確認<rt>かくにん</rt></ruby>して<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
+          "rubyHtml": "<ruby><ruby>現<rt>げん</rt></ruby><ruby>在<rt>ざい</rt></ruby><rt>げんざい</rt></ruby>、ログを<ruby>確認<rt>かくにん</rt></ruby>して<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
           "reading": "げんざい、ろぐをかくにんしてげんいんをちょうさしています。",
           "zh": "目前正在检查日志并调查原因。"
         },
@@ -662,7 +662,7 @@
         {
           "speaker": "A",
           "text": "原因が分かり次第、対応方法と復旧予定を報告します。",
-          "rubyHtml": "<ruby>原因<rt>げんいん</rt></ruby>が<ruby>分<rt>ふん</rt></ruby>かり次第、<ruby>対応<rt>たいおう</rt></ruby>方法と<ruby>復旧<rt>ふっきゅう</rt></ruby>予定を<ruby>報告<rt>ほうこく</rt></ruby>します。",
+          "rubyHtml": "<ruby>原因<rt>げんいん</rt></ruby>が<ruby>分<rt>ふん</rt></ruby>かり<ruby><ruby>次<rt>し</rt></ruby><ruby>第<rt>だい</rt></ruby><rt>しだい</rt></ruby>、<ruby>対応<rt>たいおう</rt></ruby><ruby><ruby>方<rt>ほう</rt></ruby><ruby>法<rt>ほう</rt></ruby><rt>ほうほう</rt></ruby>と<ruby>復旧<rt>ふっきゅう</rt></ruby><ruby><ruby>予<rt>よ</rt></ruby><ruby>定<rt>てい</rt></ruby><rt>よてい</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>します。",
           "reading": "げんいんがわかりしだい、たいおうほうほうとふっきゅうよていをほうこくします。",
           "zh": "一旦查明原因，我会报告处理方案和预计恢复时间。"
         }
@@ -687,7 +687,7 @@
         {
           "speaker": "A",
           "text": "今日もお疲れさまでした。居酒屋に行きませんか。",
-          "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>もお<ruby>疲<rt>つか</rt></ruby>れさまでした。居酒屋に<ruby>行<rt>い</rt></ruby>きませんか。",
+          "rubyHtml": "<ruby>今日<rt>きょう</rt></ruby>もお<ruby>疲<rt>つか</rt></ruby>れさまでした。<ruby><ruby>居<rt>い</rt></ruby><ruby>酒<rt>さけ</rt></ruby><ruby>屋<rt>や</rt></ruby><rt>いざかや</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか。",
           "reading": "きょうもおつかれさまでした。いざかやにいきませんか。",
           "zh": "今天也辛苦了。要不要去居酒屋？"
         },
@@ -701,7 +701,7 @@
         {
           "speaker": "A",
           "text": "まずは生ビールでいいですか。",
-          "rubyHtml": "まずは生ビールでいいですか。",
+          "rubyHtml": "まずは<ruby><ruby>生<rt>なま</rt></ruby>ビール<rt>なまびーる</rt></ruby>でいいですか。",
           "reading": "まずはなまびーるでいいですか。",
           "zh": "先来一杯生啤酒，可以吗？"
         },
@@ -736,7 +736,7 @@
         {
           "speaker": "B",
           "text": "こちらこそ。また明日、会社で会いましょう。",
-          "rubyHtml": "こちらこそ。また<ruby>明日<rt>あした</rt></ruby>、<ruby>会<rt>あ</rt></ruby>社で<ruby>会<rt>あ</rt></ruby>いましょう。",
+          "rubyHtml": "こちらこそ。また<ruby>明日<rt>あした</rt></ruby>、<ruby>会<rt>あ</rt></ruby><ruby>社<rt>しゃ</rt></ruby>で<ruby>会<rt>あ</rt></ruby>いましょう。",
           "reading": "こちらこそ。またあした、かいしゃであいましょう。",
           "zh": "我才要谢谢你。明天公司见。"
         }
