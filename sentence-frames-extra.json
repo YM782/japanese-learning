@@ -1305,7 +1305,7 @@
       "pattern": "〜次第、対応します",
       "template": "原因が分かり次第、{0}します。",
       "readingTemplate": "げんいんがわかりしだい、{0}します。",
-      "rubyTemplate": "<ruby>原因<rt>げんいん</rt></ruby>が分かり<ruby>次第<rt>しだい</rt></ruby>、{0}します。",
+      "rubyTemplate": "<ruby>原因<rt>げんいん</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり<ruby>次第<rt>しだい</rt></ruby>、{0}します。",
       "translationTemplate": "一旦查明原因，我就{0}。",
       "slots": [
         {
