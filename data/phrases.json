@@ -76,5 +76,125 @@
     "audioSpeaker": "Fukujinzuke",
     "audioLicense": "CC BY 4.0",
     "audioSourceLabel": "Wikimedia Commons · Lingua Libre"
+  },
+  {
+    "id": "phrase-20261202-01",
+    "category": "日常交流",
+    "japanese": "ちょっといいですか。",
+    "reading": "ちょっといいですか。",
+    "meaning": "可以打扰一下吗？",
+    "usage": "向别人提出问题或请求前的自然开场。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-02",
+    "category": "日常交流",
+    "japanese": "もう一度お願いします。",
+    "reading": "もういちどおねがいします。",
+    "meaning": "麻烦再说一遍。",
+    "usage": "没听清时礼貌地请对方重复。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-03",
+    "category": "日常交流",
+    "japanese": "ゆっくり話してもらえますか。",
+    "reading": "ゆっくりはなしてもらえますか。",
+    "meaning": "可以请您说慢一点吗？",
+    "usage": "和语速较快的人交流时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-04",
+    "category": "日常交流",
+    "japanese": "どういう意味ですか。",
+    "reading": "どういういみですか。",
+    "meaning": "是什么意思？",
+    "usage": "询问词语、说明或对方表达的意思。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-05",
+    "category": "日常交流",
+    "japanese": "そう思います。",
+    "reading": "そうおもいます。",
+    "meaning": "我也这么认为。",
+    "usage": "表达赞同；语气自然。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-06",
+    "category": "日常交流",
+    "japanese": "ちょっと考えさせてください。",
+    "reading": "ちょっとかんがえさせてください。",
+    "meaning": "请让我考虑一下。",
+    "usage": "需要时间思考或暂时不能答复时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-07",
+    "category": "购物",
+    "japanese": "これをください。",
+    "reading": "これをください。",
+    "meaning": "请给我这个。",
+    "usage": "在商店点选商品时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-08",
+    "category": "购物",
+    "japanese": "袋をお願いします。",
+    "reading": "ふくろをおねがいします。",
+    "meaning": "麻烦给我一个袋子。",
+    "usage": "结账时需要购物袋时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-09",
+    "category": "交通",
+    "japanese": "次の駅で降ります。",
+    "reading": "つぎのえきでおります。",
+    "meaning": "我在下一站下车。",
+    "usage": "乘车时说明下车站点。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-10",
+    "category": "工作",
+    "japanese": "確認してから連絡します。",
+    "reading": "かくにんしてかられんらくします。",
+    "meaning": "确认之后我再联系您。",
+    "usage": "职场中常见的礼貌回应。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-11",
+    "category": "工作",
+    "japanese": "少し遅れそうです。",
+    "reading": "すこしおくれそうです。",
+    "meaning": "我可能会晚一点到。",
+    "usage": "预计迟到时提前通知。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-12",
+    "category": "工作",
+    "japanese": "お手伝いできることはありますか。",
+    "reading": "おてつだいできることはありますか。",
+    "meaning": "有什么我能帮忙的吗？",
+    "usage": "主动询问是否需要协助。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
   }
 ]
