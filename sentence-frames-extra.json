@@ -721,6 +721,726 @@
         }
       ],
       "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-061",
+      "category": "工作沟通",
+      "level": "N5",
+      "pattern": "〜で働いています",
+      "template": "私は{0}で働いています。",
+      "readingTemplate": "わたしは{0}ではたらいています。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}で<ruby>働<rt>はたら</rt></ruby>いています。",
+      "translationTemplate": "我在{0}工作。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "会社",
+              "reading": "かいしゃ",
+              "zh": "公司",
+              "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>"
+            },
+            {
+              "text": "工場",
+              "reading": "こうじょう",
+              "zh": "工厂",
+              "ruby": "<ruby>工場<rt>こうじょう</rt></ruby>"
+            },
+            {
+              "text": "病院",
+              "reading": "びょういん",
+              "zh": "医院",
+              "ruby": "<ruby>病院<rt>びょういん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-062",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜を担当しています",
+      "template": "私は{0}を担当しています。",
+      "readingTemplate": "わたしは{0}をたんとうしています。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}を<ruby>担当<rt>たんとう</rt></ruby>しています。",
+      "translationTemplate": "我负责{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "ネットワーク管理",
+              "reading": "ねっとわーくかんり",
+              "zh": "网络管理",
+              "ruby": "<ruby>ネットワーク管理<rt>ねっとわーくかんり</rt></ruby>"
+            },
+            {
+              "text": "資料作成",
+              "reading": "しりょうさくせい",
+              "zh": "资料制作",
+              "ruby": "<ruby>資料作成<rt>しりょうさくせい</rt></ruby>"
+            },
+            {
+              "text": "顧客対応",
+              "reading": "こきゃくたいおう",
+              "zh": "客户应对",
+              "ruby": "<ruby>顧客対応<rt>こきゃくたいおう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-063",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜について確認します",
+      "template": "後で{0}について確認します。",
+      "readingTemplate": "あとで{0}についてかくにんします。",
+      "rubyTemplate": "<ruby>後<rt>あと</rt></ruby>で{0}について<ruby>確認<rt>かくにん</rt></ruby>します。",
+      "translationTemplate": "我稍后确认关于{0}的事情。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "予定",
+              "reading": "よてい",
+              "zh": "日程",
+              "ruby": "<ruby>予定<rt>よてい</rt></ruby>"
+            },
+            {
+              "text": "内容",
+              "reading": "ないよう",
+              "zh": "内容",
+              "ruby": "<ruby>内容<rt>ないよう</rt></ruby>"
+            },
+            {
+              "text": "費用",
+              "reading": "ひよう",
+              "zh": "费用",
+              "ruby": "<ruby>費用<rt>ひよう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-064",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜てもよろしいですか",
+      "template": "この資料について{0}てもよろしいですか。",
+      "readingTemplate": "このしりょうについて{0}てもよろしいですか。",
+      "rubyTemplate": "この<ruby>資料<rt>しりょう</rt></ruby>について{0}てもよろしいですか。",
+      "translationTemplate": "我可以就这份资料{0}吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "質問し",
+              "reading": "しつもんし",
+              "zh": "提问",
+              "ruby": "<ruby>質問し<rt>しつもんし</rt></ruby>"
+            },
+            {
+              "text": "相談し",
+              "reading": "そうだんし",
+              "zh": "商量",
+              "ruby": "<ruby>相談し<rt>そうだんし</rt></ruby>"
+            },
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-065",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜ことになりました",
+      "template": "来月から{0}ことになりました。",
+      "readingTemplate": "らいげつから{0}ことになりました。",
+      "rubyTemplate": "<ruby>来月<rt>らいげつ</rt></ruby>から{0}ことになりました。",
+      "translationTemplate": "决定从下个月开始{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "新しい部署で働く",
+              "reading": "あたらしいぶしょではたらく",
+              "zh": "在新部门工作",
+              "ruby": "<ruby>新しい部署で働く<rt>あたらしいぶしょではたらく</rt></ruby>"
+            },
+            {
+              "text": "勤務時間が変わる",
+              "reading": "きんむじかんがかわる",
+              "zh": "工作时间改变",
+              "ruby": "<ruby>勤務時間が変わる<rt>きんむじかんがかわる</rt></ruby>"
+            },
+            {
+              "text": "研修を受ける",
+              "reading": "けんしゅうをうける",
+              "zh": "参加培训",
+              "ruby": "<ruby>研修を受ける<rt>けんしゅうをうける</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-066",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜次第、報告します",
+      "template": "結果が分かり次第、{0}します。",
+      "readingTemplate": "けっかがわかりしだい、{0}します。",
+      "rubyTemplate": "<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり<ruby>次第<rt>しだい</rt></ruby>、{0}します。",
+      "translationTemplate": "一旦知道结果，我就{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "報告",
+              "reading": "ほうこく",
+              "zh": "报告",
+              "ruby": "<ruby>報告<rt>ほうこく</rt></ruby>"
+            },
+            {
+              "text": "連絡",
+              "reading": "れんらく",
+              "zh": "联系",
+              "ruby": "<ruby>連絡<rt>れんらく</rt></ruby>"
+            },
+            {
+              "text": "共有",
+              "reading": "きょうゆう",
+              "zh": "共享",
+              "ruby": "<ruby>共有<rt>きょうゆう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-067",
+      "category": "工作沟通",
+      "level": "N4",
+      "pattern": "〜ておきます",
+      "template": "会議の前に資料を{0}ておきます。",
+      "readingTemplate": "かいぎのまえにしりょうを{0}ておきます。",
+      "rubyTemplate": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>資料<rt>しりょう</rt></ruby>を{0}ておきます。",
+      "translationTemplate": "会议前我先把资料{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "準備し",
+              "reading": "じゅんびし",
+              "zh": "准备",
+              "ruby": "<ruby>準備し<rt>じゅんびし</rt></ruby>"
+            },
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "印刷し",
+              "reading": "いんさつし",
+              "zh": "打印",
+              "ruby": "<ruby>印刷し<rt>いんさつし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-068",
+      "category": "工作沟通",
+      "level": "N3前",
+      "pattern": "〜ように言われました",
+      "template": "上司に{0}ように言われました。",
+      "readingTemplate": "じょうしに{0}ようにいわれました。",
+      "rubyTemplate": "<ruby>上司<rt>じょうし</rt></ruby>に{0}ように<ruby>言<rt>い</rt></ruby>われました。",
+      "translationTemplate": "上司让我{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "早く来る",
+              "reading": "はやくくる",
+              "zh": "早点来",
+              "ruby": "<ruby>早く来る<rt>はやくくる</rt></ruby>"
+            },
+            {
+              "text": "報告する",
+              "reading": "ほうこくする",
+              "zh": "报告",
+              "ruby": "<ruby>報告する<rt>ほうこくする</rt></ruby>"
+            },
+            {
+              "text": "確認する",
+              "reading": "かくにんする",
+              "zh": "确认",
+              "ruby": "<ruby>確認する<rt>かくにんする</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-069",
+      "category": "工作沟通",
+      "level": "N3前",
+      "pattern": "〜ています",
+      "template": "今、資料を{0}ています。",
+      "readingTemplate": "いま、しりょうを{0}ています。",
+      "rubyTemplate": "<ruby>今<rt>いま</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>を{0}ています。",
+      "translationTemplate": "我现在正在{0}资料。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "作成し",
+              "reading": "さくせいし",
+              "zh": "制作",
+              "ruby": "<ruby>作成し<rt>さくせいし</rt></ruby>"
+            },
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "修正し",
+              "reading": "しゅうせいし",
+              "zh": "修改",
+              "ruby": "<ruby>修正し<rt>しゅうせいし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-070",
+      "category": "工作沟通",
+      "level": "N3前",
+      "pattern": "〜ていただけますか",
+      "template": "お手数ですが、{0}ていただけますか。",
+      "readingTemplate": "おてすうですが、{0}ていただけますか。",
+      "rubyTemplate": "お<ruby>手数<rt>てすう</rt></ruby>ですが、{0}ていただけますか。",
+      "translationTemplate": "麻烦您帮忙{0}好吗？",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "確認し",
+              "reading": "かくにんし",
+              "zh": "确认",
+              "ruby": "<ruby>確認し<rt>かくにんし</rt></ruby>"
+            },
+            {
+              "text": "返信し",
+              "reading": "へんしんし",
+              "zh": "回复",
+              "ruby": "<ruby>返信し<rt>へんしんし</rt></ruby>"
+            },
+            {
+              "text": "共有し",
+              "reading": "きょうゆうし",
+              "zh": "共享",
+              "ruby": "<ruby>共有し<rt>きょうゆうし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-071",
+      "category": "IT职场",
+      "level": "N4",
+      "pattern": "〜が動きません",
+      "template": "パソコンが{0}。",
+      "readingTemplate": "ぱそこんが{0}。",
+      "rubyTemplate": "パソコンが{0}。",
+      "translationTemplate": "电脑{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "動きません",
+              "reading": "うごきません",
+              "zh": "无法运行",
+              "ruby": "<ruby>動きません<rt>うごきません</rt></ruby>"
+            },
+            {
+              "text": "起動しません",
+              "reading": "きどうしません",
+              "zh": "无法启动",
+              "ruby": "<ruby>起動しません<rt>きどうしません</rt></ruby>"
+            },
+            {
+              "text": "反応しません",
+              "reading": "はんのうしません",
+              "zh": "没有反应",
+              "ruby": "<ruby>反応しません<rt>はんのうしません</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-072",
+      "category": "IT职场",
+      "level": "N4",
+      "pattern": "〜に接続できません",
+      "template": "インターネットに{0}。",
+      "readingTemplate": "いんたーねっとに{0}。",
+      "rubyTemplate": "インターネットに{0}。",
+      "translationTemplate": "无法{0}互联网。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "接続できません",
+              "reading": "せつぞくできません",
+              "zh": "连接",
+              "ruby": "<ruby>接続できません<rt>せつぞくできません</rt></ruby>"
+            },
+            {
+              "text": "ログインできません",
+              "reading": "ろぐいんできません",
+              "zh": "登录",
+              "ruby": "ログインできません"
+            },
+            {
+              "text": "アクセスできません",
+              "reading": "あくせすできません",
+              "zh": "访问",
+              "ruby": "アクセスできません"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-073",
+      "category": "IT职场",
+      "level": "N4",
+      "pattern": "〜してください",
+      "template": "サーバーを{0}ください。",
+      "readingTemplate": "さーばーを{0}ください。",
+      "rubyTemplate": "サーバーを{0}ください。",
+      "translationTemplate": "请{0}服务器。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "再起動して",
+              "reading": "さいきどうして",
+              "zh": "重新启动",
+              "ruby": "<ruby>再起動して<rt>さいきどうして</rt></ruby>"
+            },
+            {
+              "text": "確認して",
+              "reading": "かくにんして",
+              "zh": "确认",
+              "ruby": "<ruby>確認して<rt>かくにんして</rt></ruby>"
+            },
+            {
+              "text": "停止して",
+              "reading": "ていしして",
+              "zh": "停止",
+              "ruby": "<ruby>停止して<rt>ていしして</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-074",
+      "category": "IT职场",
+      "level": "N4",
+      "pattern": "〜の原因を調べています",
+      "template": "現在、{0}の原因を調べています。",
+      "readingTemplate": "げんざい、{0}のげんいんをしらべています。",
+      "rubyTemplate": "<ruby>現在<rt>げんざい</rt></ruby>、{0}の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+      "translationTemplate": "目前正在调查{0}的原因。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "エラー",
+              "reading": "えらー",
+              "zh": "错误",
+              "ruby": "エラー"
+            },
+            {
+              "text": "通信障害",
+              "reading": "つうしんしょうがい",
+              "zh": "通信故障",
+              "ruby": "<ruby>通信障害<rt>つうしんしょうがい</rt></ruby>"
+            },
+            {
+              "text": "ログイン失敗",
+              "reading": "ろぐいんしっぱい",
+              "zh": "登录失败",
+              "ruby": "<ruby>ログイン失敗<rt>ろぐいんしっぱい</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-075",
+      "category": "IT职场",
+      "level": "N4",
+      "pattern": "〜してください",
+      "template": "このファイルを{0}してください。",
+      "readingTemplate": "このふぁいるを{0}してください。",
+      "rubyTemplate": "このファイルを{0}してください。",
+      "translationTemplate": "请{0}这个文件。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "共有",
+              "reading": "きょうゆう",
+              "zh": "共享",
+              "ruby": "<ruby>共有<rt>きょうゆう</rt></ruby>"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん",
+              "zh": "确认",
+              "ruby": "<ruby>確認<rt>かくにん</rt></ruby>"
+            },
+            {
+              "text": "保存",
+              "reading": "ほぞん",
+              "zh": "保存",
+              "ruby": "<ruby>保存<rt>ほぞん</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-076",
+      "category": "IT职场",
+      "level": "N3前",
+      "pattern": "〜に影響があります",
+      "template": "この障害は{0}に影響があります。",
+      "readingTemplate": "このしょうがいは{0}にえいきょうがあります。",
+      "rubyTemplate": "この<ruby>障害<rt>しょうがい</rt></ruby>は{0}に<ruby>影響<rt>えいきょう</rt></ruby>があります。",
+      "translationTemplate": "这次故障对{0}有影响。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "一部の利用者",
+              "reading": "いちぶのりようしゃ",
+              "zh": "部分用户",
+              "ruby": "<ruby>一部の利用者<rt>いちぶのりようしゃ</rt></ruby>"
+            },
+            {
+              "text": "社内ネットワーク",
+              "reading": "しゃないねっとわーく",
+              "zh": "公司内部网络",
+              "ruby": "<ruby>社内ネットワーク<rt>しゃないねっとわーく</rt></ruby>"
+            },
+            {
+              "text": "オンラインサービス",
+              "reading": "おんらいんさーびす",
+              "zh": "在线服务",
+              "ruby": "オンラインサービス"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-077",
+      "category": "IT职场",
+      "level": "N3前",
+      "pattern": "〜次第、対応します",
+      "template": "原因が分かり次第、{0}します。",
+      "readingTemplate": "げんいんがわかりしだい、{0}します。",
+      "rubyTemplate": "<ruby>原因<rt>げんいん</rt></ruby>が分かり<ruby>次第<rt>しだい</rt></ruby>、{0}します。",
+      "translationTemplate": "一旦查明原因，我就{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "対応",
+              "reading": "たいおう",
+              "zh": "处理",
+              "ruby": "<ruby>対応<rt>たいおう</rt></ruby>"
+            },
+            {
+              "text": "修正",
+              "reading": "しゅうせい",
+              "zh": "修正",
+              "ruby": "<ruby>修正<rt>しゅうせい</rt></ruby>"
+            },
+            {
+              "text": "報告",
+              "reading": "ほうこく",
+              "zh": "报告",
+              "ruby": "<ruby>報告<rt>ほうこく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-078",
+      "category": "IT职场",
+      "level": "N3前",
+      "pattern": "〜可能性があります",
+      "template": "設定に{0}可能性があります。",
+      "readingTemplate": "せっていに{0}かのうせいがあります。",
+      "rubyTemplate": "<ruby>設定<rt>せってい</rt></ruby>に{0}<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+      "translationTemplate": "设置可能存在{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "問題がある",
+              "reading": "もんだいがある",
+              "zh": "问题",
+              "ruby": "<ruby>問題がある<rt>もんだいがある</rt></ruby>"
+            },
+            {
+              "text": "誤りがある",
+              "reading": "あやまりがある",
+              "zh": "错误",
+              "ruby": "<ruby>誤りがある<rt>あやまりがある</rt></ruby>"
+            },
+            {
+              "text": "不足がある",
+              "reading": "ふそくがある",
+              "zh": "不足",
+              "ruby": "<ruby>不足がある<rt>ふそくがある</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-079",
+      "category": "IT职场",
+      "level": "N3前",
+      "pattern": "〜ところ",
+      "template": "ログを確認したところ、{0}。",
+      "readingTemplate": "ろぐをかくにんしたところ、{0}。",
+      "rubyTemplate": "ログを<ruby>確認<rt>かくにん</rt></ruby>したところ、{0}。",
+      "translationTemplate": "检查日志后发现{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "エラーがありました",
+              "reading": "えらーがありました",
+              "zh": "存在错误",
+              "ruby": "エラーがありました"
+            },
+            {
+              "text": "不正なアクセスがありました",
+              "reading": "ふせいなあくせすがありました",
+              "zh": "存在未授权访问",
+              "ruby": "<ruby>不正なアクセスがありました<rt>ふせいなあくせすがありました</rt></ruby>"
+            },
+            {
+              "text": "通信が切れていました",
+              "reading": "つうしんがきれていました",
+              "zh": "通信中断了",
+              "ruby": "<ruby>通信が切れていました<rt>つうしんがきれていました</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-080",
+      "category": "IT职场",
+      "level": "N3前",
+      "pattern": "〜ているところです",
+      "template": "現在、データを{0}ところです。",
+      "readingTemplate": "げんざい、でーたを{0}ところです。",
+      "rubyTemplate": "<ruby>現在<rt>げんざい</rt></ruby>、データを{0}ところです。",
+      "translationTemplate": "目前正在{0}数据。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "確認している",
+              "reading": "かくにんしている",
+              "zh": "确认",
+              "ruby": "<ruby>確認している<rt>かくにんしている</rt></ruby>"
+            },
+            {
+              "text": "復旧している",
+              "reading": "ふっきゅうしている",
+              "zh": "恢复",
+              "ruby": "<ruby>復旧している<rt>ふっきゅうしている</rt></ruby>"
+            },
+            {
+              "text": "バックアップしている",
+              "reading": "ばっくあっぷしている",
+              "zh": "备份",
+              "ruby": "バックアップしている"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
     }
   ]
 }
