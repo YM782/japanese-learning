@@ -151,7 +151,9 @@ function renderPhrases() {
     category.textContent = phrase.category || "日常表达";
     const credit = document.createElement("span");
     credit.className = "phrase-credit";
-    credit.textContent = "真人录音 · " + (phrase.audioLicense || "开放授权");
+    credit.textContent = phrase.audioUrl
+      ? "真人录音 · " + (phrase.audioLicense || "开放授权")
+      : "设备日语语音 · 合成音（非真人录音）";
     top.append(category, credit);
 
     const japanese = document.createElement("h3");
@@ -170,14 +172,18 @@ function renderPhrases() {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "phrase-audio-button";
-    button.textContent = "🔊 听真人发音 MP3";
+    button.textContent = phrase.audioUrl ? "🔊 听真人发音 MP3" : "🔊 播放日语发音（设备语音）";
     button.addEventListener("click", () => playWordAudio(phrase));
 
     card.append(top, japanese, reading, meaning, usage, button);
     container.appendChild(card);
   });
   const count = $("phraseCount");
-  if (count) count.textContent = basePhrases.length + " 条真人录音";
+  if (count) {
+    const humanCount = basePhrases.filter((phrase) => !!phrase.audioUrl).length;
+    const syntheticCount = basePhrases.length - humanCount;
+    count.textContent = humanCount + " 条真人录音 · " + syntheticCount + " 条设备语音";
+  }
 }
 function renderWordList() {
   const container = $("wordList");
