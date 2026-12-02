@@ -296,5 +296,105 @@
     "usage": "请求对方协助或处理时的礼貌表达。",
     "audioUrl": "",
     "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-23",
+    "category": "医院",
+    "japanese": "今日は初診です。",
+    "reading": "きょうはしょしんです。",
+    "meaning": "我今天是第一次来就诊。",
+    "usage": "在诊所挂号时说明自己是初诊。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-24",
+    "category": "医院",
+    "japanese": "いつから症状がありますか。",
+    "reading": "いつからしょうじょうがありますか。",
+    "meaning": "从什么时候开始有这些症状？",
+    "usage": "医生或护士询问症状持续时间。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-25",
+    "category": "银行",
+    "japanese": "口座を開設したいです。",
+    "reading": "こうざをかいせつしたいです。",
+    "meaning": "我想开设一个账户。",
+    "usage": "在银行柜台提出开户需求。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-26",
+    "category": "银行",
+    "japanese": "必要な書類を教えてください。",
+    "reading": "ひつようなしょるいをおしえてください。",
+    "meaning": "请告诉我需要哪些材料。",
+    "usage": "咨询办理手续所需文件。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-27",
+    "category": "工作",
+    "japanese": "現在、確認しております。",
+    "reading": "げんざい、かくにんしております。",
+    "meaning": "目前正在确认。",
+    "usage": "较正式的职场进度汇报。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-28",
+    "category": "工作",
+    "japanese": "確認でき次第、ご連絡します。",
+    "reading": "かくにんできしだい、ごれんらくします。",
+    "meaning": "一旦确认好，我就联系您。",
+    "usage": "工作沟通中承诺后续反馈。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-29",
+    "category": "工作",
+    "japanese": "ご迷惑をおかけして申し訳ありません。",
+    "reading": "ごめいわくをおかけしてもうしわけありません。",
+    "meaning": "给您造成困扰，非常抱歉。",
+    "usage": "正式道歉，适合客户或工作场合。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-30",
+    "category": "工作",
+    "japanese": "こちらで調べてみます。",
+    "reading": "こちらでしらべてみます。",
+    "meaning": "我来这边调查一下。",
+    "usage": "接受任务或处理问题时使用。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-31",
+    "category": "日常交流",
+    "japanese": "急がなくても大丈夫です。",
+    "reading": "いそがなくてもだいじょうぶです。",
+    "meaning": "不用着急，没关系。",
+    "usage": "安慰对方不必赶时间。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
+  },
+  {
+    "id": "phrase-20261202-32",
+    "category": "日常交流",
+    "japanese": "時間があれば、一緒に行きませんか。",
+    "reading": "じかんがあれば、いっしょにいきませんか。",
+    "meaning": "如果有时间，要不要一起去？",
+    "usage": "用条件句自然地邀请对方。",
+    "audioUrl": "",
+    "audioSourceLabel": "设备日语语音（非真人录音）"
   }
 ]
