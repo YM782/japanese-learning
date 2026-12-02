@@ -1524,6 +1524,198 @@
           "explanation": "根据现场实际情况调整程序，使用に即して。"
         }
       ]
+    },
+    {
+      "id": "jp-n5-temoiidesu",
+      "level": "N5",
+      "title": "请求许可：〜てもいいですか",
+      "formation": "动词て形＋もいいですか",
+      "explanation": "询问是否可以做某事。日常生活中用于请求许可，语气自然。",
+      "mistake": "前面必须使用动词て形；回答许可时可说「はい、いいですよ」。",
+      "example": "ここに座ってもいいですか。",
+      "reading": "ここにすわってもいいですか。",
+      "rubyExample": "ここに<ruby>座<rt>すわ</rt></ruby>ってもいいですか。",
+      "translation": "我可以坐在这里吗？",
+      "questions": [
+        {
+          "prompt": "写真を（　）もいいですか。",
+          "options": [
+            "撮って",
+            "撮る",
+            "撮った"
+          ],
+          "answer": 0,
+          "explanation": "请求许可使用动词て形＋もいいですか。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n5-te-kudasai",
+      "level": "N5",
+      "title": "礼貌请求：〜てください",
+      "formation": "动词て形＋ください",
+      "explanation": "请对方做某事。常用于日常请求、说明和指示。",
+      "mistake": "ください前面使用て形，不直接接动词辞书形。",
+      "example": "ここに名前を書いてください。",
+      "reading": "ここになまえをかいてください。",
+      "rubyExample": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+      "translation": "请在这里写上名字。",
+      "questions": [
+        {
+          "prompt": "もう一度説明して（　）。",
+          "options": [
+            "ください",
+            "います",
+            "あります"
+          ],
+          "answer": 0,
+          "explanation": "て形＋ください表示礼貌请求。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n5-teiru",
+      "level": "N5",
+      "title": "正在做／持续状态：〜ています",
+      "formation": "动词て形＋います",
+      "explanation": "表示正在进行的动作，也可表示持续的状态或习惯，具体含义要看动词和语境。",
+      "mistake": "并非所有〜ています都翻译成“正在”；例如「住んでいます」通常表示居住状态。",
+      "example": "今、日本語を勉強しています。",
+      "reading": "いま、にほんごをべんきょうしています。",
+      "rubyExample": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。",
+      "translation": "我现在正在学习日语。",
+      "questions": [
+        {
+          "prompt": "東京に（　）います。",
+          "options": [
+            "住んで",
+            "住む",
+            "住んだ"
+          ],
+          "answer": 0,
+          "explanation": "住んでいます表示居住这一持续状态。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-takotogaaru",
+      "level": "N4",
+      "title": "曾经做过：〜たことがあります",
+      "formation": "动词た形＋ことがあります",
+      "explanation": "表示过去有过某种经历，常用于谈旅行、饮食、工作和生活体验。",
+      "mistake": "强调经历时通常不与具体过去时间（如昨日）直接搭配。",
+      "example": "日本で温泉に入ったことがあります。",
+      "reading": "にほんでおんせんにはいったことがあります。",
+      "rubyExample": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>温泉<rt>おんせん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったことがあります。",
+      "translation": "我曾经在日本泡过温泉。",
+      "questions": [
+        {
+          "prompt": "北海道へ行った（　）があります。",
+          "options": [
+            "こと",
+            "もの",
+            "ため"
+          ],
+          "answer": 0,
+          "explanation": "经历表达使用〜たことがあります。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-nakutemoii",
+      "level": "N4",
+      "title": "不做也可以：〜なくてもいい",
+      "formation": "动词ない形去掉い＋くてもいい",
+      "explanation": "表示没有必要做某事，或允许不做某事。",
+      "mistake": "与「なければなりません」相反；前者表示不必，后者表示必须。",
+      "example": "明日は休みなので、早く起きなくてもいいです。",
+      "reading": "あしたはやすみなので、はやくおきなくてもいいです。",
+      "rubyExample": "<ruby>明日<rt>あした</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みなので、<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きなくてもいいです。",
+      "translation": "明天休息，所以不用早起。",
+      "questions": [
+        {
+          "prompt": "今日は宿題を（　）てもいいです。",
+          "options": [
+            "しなく",
+            "しない",
+            "しな"
+          ],
+          "answer": 0,
+          "explanation": "しない的ない形去い加くてもいい，成为しなくてもいい。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-nakerebanaranai",
+      "level": "N4",
+      "title": "必须做：〜なければなりません",
+      "formation": "动词ない形去掉い＋ければなりません",
+      "explanation": "表示义务或必要性，常用于工作规定、学校要求和生活手续。",
+      "mistake": "口语中也常简化为「〜なければならない」或「〜なくてはいけない」。",
+      "example": "明日までに書類を提出しなければなりません。",
+      "reading": "あしたまでにしょるいをていしゅつしなければなりません。",
+      "rubyExample": "<ruby>明日<rt>あした</rt></ruby>までに<ruby>書類<rt>しょるい</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>しなければなりません。",
+      "translation": "必须在明天之前提交文件。",
+      "questions": [
+        {
+          "prompt": "病院に行か（　）なりません。",
+          "options": [
+            "なければ",
+            "なくても",
+            "ないで"
+          ],
+          "answer": 0,
+          "explanation": "义务表达为行かなければなりません。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-temiru",
+      "level": "N4",
+      "title": "尝试做某事：〜てみる",
+      "formation": "动词て形＋みる",
+      "explanation": "表示尝试做某事，看看结果如何。常用于建议、体验新事物和解决问题。",
+      "mistake": "这里的みる是补助动词，通常写作「みる」，不表示用眼睛看。",
+      "example": "この料理を一度食べてみてください。",
+      "reading": "このりょうりをいちどたべてみてください。",
+      "rubyExample": "この<ruby>料理<rt>りょうり</rt></ruby>を<ruby>一度<rt>いちど</rt></ruby><ruby>食<rt>た</rt></ruby>べてみてください。",
+      "translation": "请尝尝这道菜。",
+      "questions": [
+        {
+          "prompt": "分からなかったら、先生に聞いて（　）。",
+          "options": [
+            "みてください",
+            "あります",
+            "しまいます"
+          ],
+          "answer": 0,
+          "explanation": "聞いてみる表示尝试询问。"
+        }
+      ]
+    },
+    {
+      "id": "jp-n4-youninaru",
+      "level": "N4",
+      "title": "逐渐变得能够／开始：〜ようになる",
+      "formation": "动词辞书形／ない形＋ようになる",
+      "explanation": "表示能力、习惯或状态发生变化，常用于描述学习进步和生活变化。",
+      "mistake": "「ようにする」表示主动努力做到；「ようになる」表示变化后形成的状态。",
+      "example": "毎日練習して、日本語が少し話せるようになりました。",
+      "reading": "まいにちれんしゅうして、にほんごがすこしはなせるようになりました。",
+      "rubyExample": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>して、<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>話<rt>はな</rt></ruby>せるようになりました。",
+      "translation": "通过每天练习，我现在已经能说一点日语了。",
+      "questions": [
+        {
+          "prompt": "最近、早く起きられる（　）。",
+          "options": [
+            "ようになりました",
+            "ことにしました",
+            "ためでした"
+          ],
+          "answer": 0,
+          "explanation": "能力或习惯发生变化，使用〜ようになる。"
+        }
+      ]
     }
   ]
 }
