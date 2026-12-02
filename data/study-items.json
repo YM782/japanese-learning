@@ -2609,11 +2609,11 @@
         {
           "id": "threshold",
           "word": "閾値",
-          "reading": "いきち",
+          "reading": "しきいち",
           "meaning": "阈值",
           "level": "N2",
           "example": "アラートの閾値を調整しました。",
-          "exampleReading": "あらーとのいきちをちょうせいしました。",
+          "exampleReading": "あらーとのしきいちをちょうせいしました。",
           "exampleMeaning": "我们调整了警报阈值。"
         },
         {
