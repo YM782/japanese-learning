@@ -2269,6 +2269,184 @@
         "answerIndex": 2,
         "explanation": "「起動しなくなりました」说明电脑以前能启动，现在启动不了了。"
       }
+    },
+    {
+      "id": "jp-clinic-visit-20261202",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "在诊所挂号并说明症状",
+      "level": "N5–N4",
+      "goal": "学会在日本诊所说明初诊、预约、症状和保险证。",
+      "tip": "「初めてです」表示第一次来；「〜からです」可说明症状从何时开始。",
+      "lines": [
+        {
+          "role": "受付",
+          "japanese": "こんにちは。今日はどうされましたか。",
+          "reading": "こんにちは。きょうはどうされましたか。",
+          "meaning": "您好。今天哪里不舒服？",
+          "rubyHtml": "こんにちは。<ruby>今日<rt>きょう</rt></ruby>はどうされましたか。"
+        },
+        {
+          "role": "患者",
+          "japanese": "初めてです。頭が痛いです。",
+          "reading": "はじめてです。あたまがいたいです。",
+          "meaning": "我是第一次来。我头疼。",
+          "rubyHtml": "<ruby>初<rt>はじ</rt></ruby>めてです。<ruby>頭<rt>あたま</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いです。"
+        },
+        {
+          "role": "受付",
+          "japanese": "保険証をお持ちですか。",
+          "reading": "ほけんしょうをおもちですか。",
+          "meaning": "您带保险证了吗？",
+          "rubyHtml": "<ruby>保険証<rt>ほけんしょう</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ちですか。"
+        },
+        {
+          "role": "患者",
+          "japanese": "はい、こちらです。昨日から痛いです。",
+          "reading": "はい、こちらです。きのうからいたいです。",
+          "meaning": "带了，在这里。从昨天开始就疼了。",
+          "rubyHtml": "はい、こちらです。<ruby>昨日<rt>きのう</rt></ruby>から<ruby>痛<rt>いた</rt></ruby>いです。"
+        },
+        {
+          "role": "受付",
+          "japanese": "分かりました。こちらの問診票に記入してください。",
+          "reading": "わかりました。こちらのもんしんひょうにきにゅうしてください。",
+          "meaning": "明白了。请填写这份问诊表。",
+          "rubyHtml": "分かりました。こちらの<ruby>問診票<rt>もんしんひょう</rt></ruby>に<ruby>記入<rt>きにゅう</rt></ruby>してください。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "患者的头痛从什么时候开始？",
+        "options": [
+          "今天早上",
+          "昨天",
+          "上周"
+        ],
+        "answerIndex": 1,
+        "explanation": "「昨日から」表示从昨天开始。"
+      }
+    },
+    {
+      "id": "jp-bank-account-20261202",
+      "category": "social",
+      "categoryLabel": "社会生活",
+      "title": "在银行咨询开设账户",
+      "level": "N4",
+      "goal": "学会询问开户所需材料、填写申请表和确认手续。",
+      "tip": "「〜たいんですが」是礼貌地引出请求或咨询的常见表达；「何が必要ですか」询问需要什么。",
+      "lines": [
+        {
+          "role": "客人",
+          "japanese": "銀行口座を開設したいんですが。",
+          "reading": "ぎんこうこうざをかいせつしたいんですが。",
+          "meaning": "我想开设一个银行账户。",
+          "rubyHtml": "<ruby>銀行口座<rt>ぎんこうこうざ</rt></ruby>を<ruby>開設<rt>かいせつ</rt></ruby>したいんですが。"
+        },
+        {
+          "role": "职员",
+          "japanese": "かしこまりました。在留カードをお持ちですか。",
+          "reading": "かしこまりました。ざいりゅうかーどをおもちですか。",
+          "meaning": "好的。您带在留卡了吗？",
+          "rubyHtml": "かしこまりました。<ruby>在留<rt>ざいりゅう</rt></ruby>カードをお<ruby>持<rt>も</rt></ruby>ちですか。"
+        },
+        {
+          "role": "客人",
+          "japanese": "はい。ほかに何が必要ですか。",
+          "reading": "はい。ほかになにがひつようですか。",
+          "meaning": "带了。还需要什么材料？",
+          "rubyHtml": "はい。ほかに<ruby>何<rt>なに</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>ですか。"
+        },
+        {
+          "role": "职员",
+          "japanese": "住所を確認できる書類もお願いします。",
+          "reading": "じゅうしょをかくにんできるしょるいもおねがいします。",
+          "meaning": "还请提供能够确认住址的文件。",
+          "rubyHtml": "<ruby>住所<rt>じゅうしょ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>できる<ruby>書類<rt>しょるい</rt></ruby>もお<ruby>願<rt>ねが</rt></ruby>いします。"
+        },
+        {
+          "role": "客人",
+          "japanese": "分かりました。申込書を書きます。",
+          "reading": "わかりました。もうしこみしょをかきます。",
+          "meaning": "明白了。我来填写申请表。",
+          "rubyHtml": "分かりました。<ruby>申込書<rt>もうしこみしょ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 1,
+        "question": "银行职员首先询问客人带了什么？",
+        "options": [
+          "护照",
+          "在留卡",
+          "驾照"
+        ],
+        "answerIndex": 1,
+        "explanation": "「在留カード」是在留卡。"
+      }
+    },
+    {
+      "id": "jp-work-meeting-report-20261202",
+      "category": "it",
+      "categoryLabel": "IT职场",
+      "title": "在工作会议上汇报故障处理进度",
+      "level": "N4–N3",
+      "goal": "学会报告问题、说明调查进度、汇报临时处理和后续安排。",
+      "tip": "「現在〜ています」报告正在进行的工作；「〜次第、連絡します」表示一完成就联系。",
+      "lines": [
+        {
+          "role": "经理",
+          "japanese": "ネットワークの問題はどうなりましたか。",
+          "reading": "ねっとわーくのもんだいはどうなりましたか。",
+          "meaning": "网络问题处理得怎么样了？",
+          "rubyHtml": "ネットワークの<ruby>問題<rt>もんだい</rt></ruby>はどうなりましたか。"
+        },
+        {
+          "role": "工程师",
+          "japanese": "現在、原因を調査しています。",
+          "reading": "げんざい、げんいんをちょうさしています。",
+          "meaning": "目前正在调查原因。",
+          "rubyHtml": "<ruby>現在<rt>げんざい</rt></ruby>、<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。"
+        },
+        {
+          "role": "经理",
+          "japanese": "サービスへの影響はありますか。",
+          "reading": "さーびすへのえいきょうはありますか。",
+          "meaning": "对服务有影响吗？",
+          "rubyHtml": "サービスへの<ruby>影響<rt>えいきょう</rt></ruby>はありますか。"
+        },
+        {
+          "role": "工程师",
+          "japanese": "一部の利用者に影響があります。現在、別の回線に切り替えています。",
+          "reading": "いちぶのりようしゃにえいきょうがあります。げんざい、べつのかいせんにきりかえています。",
+          "meaning": "部分用户受到影响。目前正在切换到另一条线路。",
+          "rubyHtml": "<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>利用者<rt>りようしゃ</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>があります。<ruby>現在<rt>げんざい</rt></ruby>、<ruby>別<rt>べつ</rt></ruby>の<ruby>回線<rt>かいせん</rt></ruby>に<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えています。"
+        },
+        {
+          "role": "经理",
+          "japanese": "復旧したら、すぐに報告してください。",
+          "reading": "ふっきゅうしたら、すぐにほうこくしてください。",
+          "meaning": "恢复之后，请立即报告。",
+          "rubyHtml": "<ruby>復旧<rt>ふっきゅう</rt></ruby>したら、すぐに<ruby>報告<rt>ほうこく</rt></ruby>してください。"
+        },
+        {
+          "role": "工程师",
+          "japanese": "はい。原因が分かり次第、詳しく説明します。",
+          "reading": "はい。げんいんがわかりしだい、くわしくせつめいします。",
+          "meaning": "好的。一旦查明原因，我会详细说明。",
+          "rubyHtml": "はい。<ruby>原因<rt>げんいん</rt></ruby>が分かり<ruby>次第<rt>しだい</rt></ruby>、<ruby>詳<rt>くわ</rt></ruby>しく<ruby>説明<rt>せつめい</rt></ruby>します。"
+        }
+      ],
+      "quiz": {
+        "lineIndex": 3,
+        "question": "目前工程师正在采取什么措施？",
+        "options": [
+          "关闭所有服务器",
+          "切换到另一条线路",
+          "重新安装操作系统"
+        ],
+        "answerIndex": 1,
+        "explanation": "「別の回線に切り替えています」表示正在切换到另一条线路。"
+      }
     }
   ]
 }
