@@ -2223,6 +2223,166 @@
         }
       ],
       "note": "表示动作刚刚完成，强调时间非常近。"
+    },
+    {
+      "id": "jp-n3-frame-070",
+      "category": "表达推测",
+      "level": "N3",
+      "pattern": "〜ようです",
+      "template": "どうやら、{0} ようです。",
+      "readingTemplate": "どうやら、{0} ようです。",
+      "rubyTemplate": "どうやら、{0} ようです。",
+      "translationTemplate": "看来好像{0}。",
+      "slots": [
+        {
+          "name": "情况",
+          "options": [
+            {
+              "text": "電車が遅れている",
+              "zh": "电车晚点了"
+            },
+            {
+              "text": "店はもう閉まっている",
+              "zh": "店已经关门了"
+            },
+            {
+              "text": "彼はまだ来ていない",
+              "zh": "他还没来"
+            }
+          ]
+        }
+      ],
+      "note": "根据眼前情况或线索作出推测。"
+    },
+    {
+      "id": "jp-n3-frame-071",
+      "category": "表达传闻",
+      "level": "N3",
+      "pattern": "〜らしいです",
+      "template": "田中さんの話では、{0} らしいです。",
+      "readingTemplate": "たなかさんのはなしでは、{0} らしいです。",
+      "rubyTemplate": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>話<rt>はなし</rt></ruby>では、{0} らしいです。",
+      "translationTemplate": "据田中先生说，听说{0}。",
+      "slots": [
+        {
+          "name": "传闻",
+          "options": [
+            {
+              "text": "来月から営業時間が変わる",
+              "zh": "下个月开始营业时间会改变"
+            },
+            {
+              "text": "新しい店が駅前にできる",
+              "zh": "车站前会开一家新店"
+            }
+          ]
+        }
+      ],
+      "note": "转述从他人那里听到的信息，注意信息来源。"
+    },
+    {
+      "id": "jp-n3-frame-072",
+      "category": "表达目的",
+      "level": "N3",
+      "pattern": "〜ために",
+      "template": "日本で働くために、{0}。",
+      "readingTemplate": "にほんではたらくために、{0}。",
+      "rubyTemplate": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くために、{0}。",
+      "translationTemplate": "为了在日本工作，{0}。",
+      "slots": [
+        {
+          "name": "行动",
+          "options": [
+            {
+              "text": "専門知識を身につけています",
+              "zh": "正在掌握专业知识"
+            },
+            {
+              "text": "日本語を勉強しています",
+              "zh": "正在学习日语"
+            }
+          ]
+        }
+      ],
+      "note": "辞书形＋ために表示明确目的。"
+    },
+    {
+      "id": "jp-n3-frame-073",
+      "category": "表达目标状态",
+      "level": "N3",
+      "pattern": "〜ように",
+      "template": "忘れないように、{0}。",
+      "readingTemplate": "わすれないように、{0}。",
+      "rubyTemplate": "<ruby>忘<rt>わす</rt></ruby>れないように、{0}。",
+      "translationTemplate": "为了不忘记，{0}。",
+      "slots": [
+        {
+          "name": "行动",
+          "options": [
+            {
+              "text": "メモしておきます",
+              "zh": "先记下来"
+            },
+            {
+              "text": "スマートフォンに登録します",
+              "zh": "登记到手机里"
+            }
+          ]
+        }
+      ],
+      "note": "表示为了实现某种状态或避免某种结果。"
+    },
+    {
+      "id": "jp-n3-frame-074",
+      "category": "表达反预期",
+      "level": "N3",
+      "pattern": "〜のに",
+      "template": "一生懸命勉強したのに、{0}。",
+      "readingTemplate": "いっしょうけんめいべんきょうしたのに、{0}。",
+      "rubyTemplate": "<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>したのに、{0}。",
+      "translationTemplate": "明明努力学习了，却{0}。",
+      "slots": [
+        {
+          "name": "意外结果",
+          "options": [
+            {
+              "text": "試験に合格できませんでした",
+              "zh": "还是没能通过考试"
+            },
+            {
+              "text": "内容を忘れてしまいました",
+              "zh": "却把内容忘了"
+            }
+          ]
+        }
+      ],
+      "note": "表达与预期相反的结果，常带遗憾或惊讶。"
+    },
+    {
+      "id": "jp-n3-frame-075",
+      "category": "说明刚刚经历",
+      "level": "N3",
+      "pattern": "〜たばかりです",
+      "template": "日本に来たばかりなので、{0}。",
+      "readingTemplate": "にほんにきたばかりなので、{0}。",
+      "rubyTemplate": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たばかりなので、{0}。",
+      "translationTemplate": "因为刚来日本，{0}。",
+      "slots": [
+        {
+          "name": "后续情况",
+          "options": [
+            {
+              "text": "まだ分からないことが多いです",
+              "zh": "还有很多不懂的事情"
+            },
+            {
+              "text": "生活に慣れていません",
+              "zh": "还没适应生活"
+            }
+          ]
+        }
+      ],
+      "note": "たばかり强调说话人主观上觉得事情刚发生不久。"
     }
   ]
 }
