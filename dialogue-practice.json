@@ -465,7 +465,7 @@
         {
           "speaker": "A",
           "text": "銀行口座を開設したいんですが。",
-          "rubyHtml": "銀<ruby>行<rt>い</rt></ruby><ruby>口座<rt>こうざ</rt></ruby>を<ruby>開設<rt>かいせつ</rt></ruby>したいんですが。",
+          "rubyHtml": "<ruby>銀<rt>ぎん</rt></ruby><ruby>行<rt>い</rt></ruby><ruby>口座<rt>こうざ</rt></ruby>を<ruby>開設<rt>かいせつ</rt></ruby>したいんですが。",
           "reading": "ぎんこうこうざをかいせつしたいんですが。",
           "zh": "我想开设一个银行账户。"
         },
