@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "language": "ja-JP",
+  "title": "100个高频日语生活与职场交流句型框架",
+  "description": "原创学习材料；日语原文提供振假名、中文提示、可替换词块、设备语音朗读和本地掌握记录。等级为学习阶段参考，并非官方完整JLPT清单。",
+  "frames": [
+    {
+      "id": "jp-001",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜は〜です",
+      "template": "私は{0}です。",
+      "readingTemplate": "わたしは{0}です。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}です。",
+      "translationTemplate": "我是{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "会社員",
+              "reading": "かいしゃいん",
+              "zh": "公司职员",
+              "ruby": "<ruby>会社員<rt>かいしゃいん</rt></ruby>"
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい",
+              "zh": "学生",
+              "ruby": "<ruby>学生<rt>がくせい</rt></ruby>"
+            },
+            {
+              "text": "エンジニア",
+              "reading": "えんじにあ",
+              "zh": "工程师",
+              "ruby": "エンジニア"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-002",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜が好きです",
+      "template": "私は{0}が好きです。",
+      "readingTemplate": "わたしは{0}がすきです。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}が<ruby>好<rt>す</rt></ruby>きです。",
+      "translationTemplate": "我喜欢{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "日本料理",
+              "reading": "にほんりょうり",
+              "zh": "日本料理",
+              "ruby": "<ruby>日本料理<rt>にほんりょうり</rt></ruby>"
+            },
+            {
+              "text": "映画",
+              "reading": "えいが",
+              "zh": "电影",
+              "ruby": "<ruby>映画<rt>えいが</rt></ruby>"
+            },
+            {
+              "text": "旅行",
+              "reading": "りょこう",
+              "zh": "旅行",
+              "ruby": "<ruby>旅行<rt>りょこう</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-003",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜が分かります",
+      "template": "{0}が少し分かります。",
+      "readingTemplate": "{0}がすこしわかります。",
+      "rubyTemplate": "{0}が<ruby>少<rt>すこ</rt></ruby>し<ruby>分<rt>わ</rt></ruby>かります。",
+      "translationTemplate": "我懂一点{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "日本語",
+              "reading": "にほんご",
+              "zh": "日语",
+              "ruby": "<ruby>日本語<rt>にほんご</rt></ruby>"
+            },
+            {
+              "text": "英語",
+              "reading": "えいご",
+              "zh": "英语",
+              "ruby": "<ruby>英語<rt>えいご</rt></ruby>"
+            },
+            {
+              "text": "この説明",
+              "reading": "このせつめい",
+              "zh": "这个说明",
+              "ruby": "<ruby>この説明<rt>このせつめい</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-004",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜があります",
+      "template": "今日は{0}があります。",
+      "readingTemplate": "きょうは{0}があります。",
+      "rubyTemplate": "<ruby>今日<rt>きょう</rt></ruby>は{0}があります。",
+      "translationTemplate": "今天有{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "会議",
+              "reading": "かいぎ",
+              "zh": "会议",
+              "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい",
+              "zh": "安排",
+              "ruby": "<ruby>予定<rt>よてい</rt></ruby>"
+            },
+            {
+              "text": "休み",
+              "reading": "やすみ",
+              "zh": "休息",
+              "ruby": "<ruby>休み<rt>やすみ</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-005",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜に住んでいます",
+      "template": "私は{0}に住んでいます。",
+      "readingTemplate": "わたしは{0}にすんでいます。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}に<ruby>住<rt>す</rt></ruby>んでいます。",
+      "translationTemplate": "我住在{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "東京",
+              "reading": "とうきょう",
+              "zh": "东京",
+              "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>"
+            },
+            {
+              "text": "大阪",
+              "reading": "おおさか",
+              "zh": "大阪",
+              "ruby": "<ruby>大阪<rt>おおさか</rt></ruby>"
+            },
+            {
+              "text": "駅の近く",
+              "reading": "えきのちかく",
+              "zh": "车站附近",
+              "ruby": "<ruby>駅の近く<rt>えきのちかく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-006",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜と思います",
+      "template": "{0}と思います。",
+      "readingTemplate": "{0}とおもいます。",
+      "rubyTemplate": "{0}と<ruby>思<rt>おも</rt></ruby>います。",
+      "translationTemplate": "我认为{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "いい",
+              "reading": "いい",
+              "zh": "不错",
+              "ruby": "いい"
+            },
+            {
+              "text": "便利だ",
+              "reading": "べんりだ",
+              "zh": "很方便",
+              "ruby": "<ruby>便利だ<rt>べんりだ</rt></ruby>"
+            },
+            {
+              "text": "難しい",
+              "reading": "むずかしい",
+              "zh": "很难",
+              "ruby": "<ruby>難しい<rt>むずかしい</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-007",
+      "category": "日常交流",
+      "level": "N5",
+      "pattern": "〜も好きです",
+      "template": "{0}も好きです。",
+      "readingTemplate": "{0}もすきです。",
+      "rubyTemplate": "{0}も<ruby>好<rt>す</rt></ruby>きです。",
+      "translationTemplate": "我也喜欢{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "コーヒー",
+              "reading": "こーひー",
+              "zh": "咖啡",
+              "ruby": "コーヒー"
+            },
+            {
+              "text": "音楽",
+              "reading": "おんがく",
+              "zh": "音乐",
+              "ruby": "<ruby>音楽<rt>おんがく</rt></ruby>"
+            },
+            {
+              "text": "スポーツ",
+              "reading": "すぽーつ",
+              "zh": "运动",
+              "ruby": "スポーツ"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-008",
+      "category": "日常交流",
+      "level": "N4",
+      "pattern": "〜に興味があります",
+      "template": "私は{0}に興味があります。",
+      "readingTemplate": "わたしは{0}にきょうみがあります。",
+      "rubyTemplate": "<ruby>私<rt>わたし</rt></ruby>は{0}に<ruby>興味<rt>きょうみ</rt></ruby>があります。",
+      "translationTemplate": "我对{0}感兴趣。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "日本の文化",
+              "reading": "にほんのぶんか",
+              "zh": "日本文化",
+              "ruby": "<ruby>日本の文化<rt>にほんのぶんか</rt></ruby>"
+            },
+            {
+              "text": "コンピューター",
+              "reading": "こんぴゅーたー",
+              "zh": "计算机",
+              "ruby": "コンピューター"
+            },
+            {
+              "text": "歴史",
+              "reading": "れきし",
+              "zh": "历史",
+              "ruby": "<ruby>歴史<rt>れきし</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-009",
+      "category": "日常交流",
+      "level": "N4",
+      "pattern": "〜ようにしています",
+      "template": "毎日、{0}ようにしています。",
+      "readingTemplate": "まいにち、{0}ようにしています。",
+      "rubyTemplate": "<ruby>毎日<rt>まいにち</rt></ruby>、{0}ようにしています。",
+      "translationTemplate": "我尽量每天{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "日本語を勉強する",
+              "reading": "にほんごをべんきょうする",
+              "zh": "学习日语",
+              "ruby": "<ruby>日本語を勉強する<rt>にほんごをべんきょうする</rt></ruby>"
+            },
+            {
+              "text": "早く寝る",
+              "reading": "はやくねる",
+              "zh": "早点睡觉",
+              "ruby": "<ruby>早く寝る<rt>はやくねる</rt></ruby>"
+            },
+            {
+              "text": "歩く",
+              "reading": "あるく",
+              "zh": "走路",
+              "ruby": "<ruby>歩く<rt>あるく</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    },
+    {
+      "id": "jp-010",
+      "category": "日常交流",
+      "level": "N4",
+      "pattern": "〜ことがあります",
+      "template": "時々、{0}ことがあります。",
+      "readingTemplate": "ときどき、{0}ことがあります。",
+      "rubyTemplate": "<ruby>時々<rt>ときどき</rt></ruby>、{0}ことがあります。",
+      "translationTemplate": "有时会{0}。",
+      "slots": [
+        {
+          "name": "替换部分",
+          "options": [
+            {
+              "text": "外で昼ご飯を食べる",
+              "reading": "そとでひるごはんをたべる",
+              "zh": "在外面吃午饭",
+              "ruby": "<ruby>外で昼ご飯を食べる<rt>そとでひるごはんをたべる</rt></ruby>"
+            },
+            {
+              "text": "電車を使う",
+              "reading": "でんしゃをつかう",
+              "zh": "乘电车",
+              "ruby": "<ruby>電車を使う<rt>でんしゃをつかう</rt></ruby>"
+            },
+            {
+              "text": "家で仕事をする",
+              "reading": "いえでしごとをする",
+              "zh": "在家工作",
+              "ruby": "<ruby>家で仕事をする<rt>いえでしごとをする</rt></ruby>"
+            }
+          ]
+        }
+      ],
+      "note": "先看中文提示，自己组织日语，再选择词块组合句子。"
+    }
+  ]
+}
