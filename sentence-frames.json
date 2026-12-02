@@ -1767,6 +1767,102 @@
         }
       ],
       "note": "强调两个因素相互作用，共同产生结果。"
+    },
+    {
+      "id": "jp-n1-frame-110",
+      "category": "提出审慎判断",
+      "level": "N1",
+      "pattern": "〜とは言い切れない",
+      "template": "この結果だけで、制度が十分に機能しているとは言い切れない。",
+      "readingTemplate": "このけっかだけで、せいどがじゅうぶんにきのうしているとはいいきれない。",
+      "rubyTemplate": "この<ruby>結果<rt>けっか</rt></ruby>だけで、<ruby>制度<rt>せいど</rt></ruby>が<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>機能<rt>きのう</rt></ruby>しているとは<ruby>言<rt>い</rt></ruby>い<ruby>切<rt>き</rt></ruby>れない。",
+      "translationTemplate": "仅凭这一结果，还不能断言制度已经充分发挥作用。",
+      "slots": [],
+      "note": "表示不能作出绝对判断，适合评论、报告和讨论。"
+    },
+    {
+      "id": "jp-n1-frame-111",
+      "category": "强调核心问题",
+      "level": "N1",
+      "pattern": "問題なのは〜という点だ",
+      "template": "問題なのは、説明が不十分なまま計画が進められたという点だ。",
+      "readingTemplate": "もんだいなのは、せつめいがふじゅうぶんなままけいかくがすすめられたというてんだ。",
+      "rubyTemplate": "<ruby>問題<rt>もんだい</rt></ruby>なのは、<ruby>説明<rt>せつめい</rt></ruby>が<ruby>不十分<rt>ふじゅうぶん</rt></ruby>なまま<ruby>計画<rt>けいかく</rt></ruby>が<ruby>進<rt>すす</rt></ruby>められたという<ruby>点<rt>てん</rt></ruby>だ。",
+      "translationTemplate": "问题在于，计划是在说明不充分的情况下推进的。",
+      "slots": [],
+      "note": "将复杂争议的焦点明确指出，语气直接，适合评论和会议。"
+    },
+    {
+      "id": "jp-n1-frame-112",
+      "category": "让步与转折",
+      "level": "N1",
+      "pattern": "〜とはいえ",
+      "template": "便利になったとはいえ、すべての人が恩恵を受けているわけではない。",
+      "readingTemplate": "べんりになったとはいえ、すべてのひとがおんけいをうけているわけではない。",
+      "rubyTemplate": "<ruby>便利<rt>べんり</rt></ruby>になったとはいえ、すべての<ruby>人<rt>ひと</rt></ruby>が<ruby>恩恵<rt>おんけい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けているわけではない。",
+      "translationTemplate": "虽说变得方便了，但并非所有人都从中受益。",
+      "slots": [],
+      "note": "承认前项事实，同时对其适用范围或结论作出限定。"
+    },
+    {
+      "id": "jp-n1-frame-113",
+      "category": "依据与判断",
+      "level": "N1",
+      "pattern": "〜に照らして",
+      "template": "法律の原則に照らして、今回の対応が適切だったか検証する必要がある。",
+      "readingTemplate": "ほうりつのげんそくにてらして、こんかいのたいおうがてきせつだったかけんしょうするひつようがある。",
+      "rubyTemplate": "<ruby>法律<rt>ほうりつ</rt></ruby>の<ruby>原則<rt>げんそく</rt></ruby>に<ruby>照<rt>て</rt></ruby>らして、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>が<ruby>適切<rt>てきせつ</rt></ruby>だったか<ruby>検証<rt>けんしょう</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>がある。",
+      "translationTemplate": "有必要依据法律原则，检验这次应对是否恰当。",
+      "slots": [],
+      "note": "表示以规则、标准或事实为依据进行判断。"
+    },
+    {
+      "id": "jp-n1-frame-114",
+      "category": "指出不可忽视",
+      "level": "N1",
+      "pattern": "〜を抜きにしては",
+      "template": "現場の声を抜きにしては、実効性のある改革は実現できない。",
+      "readingTemplate": "げんばのこえをぬきにしては、じっこうせいのあるかいかくはじつげんできない。",
+      "rubyTemplate": "<ruby>現場<rt>げんば</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>きにしては、<ruby>実効性<rt>じっこうせい</rt></ruby>のある<ruby>改革<rt>かいかく</rt></ruby>は<ruby>実現<rt>じつげん</rt></ruby>できない。",
+      "translationTemplate": "如果不考虑一线人员的意见，就无法实现真正有效的改革。",
+      "slots": [],
+      "note": "强调某要素不可缺少，常用于正式讨论。"
+    },
+    {
+      "id": "jp-n1-frame-115",
+      "category": "提出条件",
+      "level": "N1",
+      "pattern": "〜ないことには",
+      "template": "原因を特定しないことには、適切な対策を立てようがない。",
+      "readingTemplate": "げんいんをとくていしないことには、てきせつなたいさくをたてようがない。",
+      "rubyTemplate": "<ruby>原因<rt>げんいん</rt></ruby>を<ruby>特定<rt>とくてい</rt></ruby>しないことには、<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>対策<rt>たいさく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てようがない。",
+      "translationTemplate": "如果不查明原因，就根本无法制定恰当的对策。",
+      "slots": [],
+      "note": "强调前项是后项成立的必要条件。"
+    },
+    {
+      "id": "jp-n1-frame-116",
+      "category": "表达立场",
+      "level": "N1",
+      "pattern": "〜にほかならない",
+      "template": "信頼は、日々の誠実な対応の積み重ねにほかならない。",
+      "readingTemplate": "しんらいは、ひびのせいじつなたいおうのつみかさねにほかならない。",
+      "rubyTemplate": "<ruby>信頼<rt>しんらい</rt></ruby>は、<ruby>日々<rt>ひび</rt></ruby>の<ruby>誠実<rt>せいじつ</rt></ruby>な<ruby>対応<rt>たいおう</rt></ruby>の<ruby>積<rt>つ</rt></ruby>み<ruby>重<rt>かさ</rt></ruby>ねにほかならない。",
+      "translationTemplate": "信任无非是日复一日诚恳应对的积累。",
+      "slots": [],
+      "note": "用于强调本质或给出有力定义。"
+    },
+    {
+      "id": "jp-n1-frame-117",
+      "category": "比较与评价",
+      "level": "N1",
+      "pattern": "〜にもまして",
+      "template": "今年は去年にもまして、情報管理の重要性が高まっている。",
+      "readingTemplate": "ことしはきょねんにもまして、じょうほうかんりのじゅうようせいがたかまっている。",
+      "rubyTemplate": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>にもまして、<ruby>情報管理<rt>じょうほうかんり</rt></ruby>の<ruby>重要性<rt>じゅうようせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。",
+      "translationTemplate": "今年信息管理的重要性比去年更加凸显。",
+      "slots": [],
+      "note": "表示程度超过以往，常见于正式叙述。"
     }
   ]
 }
