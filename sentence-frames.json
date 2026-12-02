@@ -873,19 +873,31 @@
       "category": "询问信息",
       "level": "N4",
       "pattern": "〜はいつまでですか",
-      "template": "申込みはいつまでですか。",
-      "readingTemplate": "もうしこみはいつまでですか。",
-      "rubyTemplate": "<ruby>申込<rt>もうしこ</rt></ruby>みはいつまでですか。",
-      "translationTemplate": "报名截止到什么时候？",
+      "template": "申込みは{0}までですか。",
+      "readingTemplate": "もうしこみは{0}までですか。",
+      "rubyTemplate": "<ruby>申込<rt>もうしこ</rt></ruby>みは{0}までですか。",
+      "translationTemplate": "报名截止到{0}吗？",
       "slots": [
         {
-          "name": "替换部分",
+          "name": "截止时间",
           "options": [
             {
-              "text": "",
-              "reading": "",
-              "zh": "",
-              "ruby": ""
+              "text": "金曜日",
+              "reading": "きんようび",
+              "zh": "星期五",
+              "ruby": "<ruby>金曜日<rt>きんようび</rt></ruby>"
+            },
+            {
+              "text": "今週末",
+              "reading": "こんしゅうまつ",
+              "zh": "本周末",
+              "ruby": "<ruby>今週末<rt>こんしゅうまつ</rt></ruby>"
+            },
+            {
+              "text": "来月",
+              "reading": "らいげつ",
+              "zh": "下个月",
+              "ruby": "<ruby>来月<rt>らいげつ</rt></ruby>"
             }
           ]
         }
@@ -897,19 +909,31 @@
       "category": "询问信息",
       "level": "N4",
       "pattern": "〜はどういう意味ですか",
-      "template": "この言葉はどういう意味ですか。",
-      "readingTemplate": "このことばはどういういみですか。",
-      "rubyTemplate": "この<ruby>言葉<rt>ことば</rt></ruby>はどういう<ruby>意味<rt>いみ</rt></ruby>ですか。",
-      "translationTemplate": "这个词是什么意思？",
+      "template": "この言葉は{0}という意味ですか。",
+      "readingTemplate": "このことばは{0}といういみですか。",
+      "rubyTemplate": "この<ruby>言葉<rt>ことば</rt></ruby>は{0}という<ruby>意味<rt>いみ</rt></ruby>ですか。",
+      "translationTemplate": "这个词是{0}的意思吗？",
       "slots": [
         {
-          "name": "替换部分",
+          "name": "词语含义",
           "options": [
             {
-              "text": "",
-              "reading": "",
-              "zh": "",
-              "ruby": ""
+              "text": "自由",
+              "reading": "じゆう",
+              "zh": "自由",
+              "ruby": "<ruby>自由<rt>じゆう</rt></ruby>"
+            },
+            {
+              "text": "安全",
+              "reading": "あんぜん",
+              "zh": "安全",
+              "ruby": "<ruby>安全<rt>あんぜん</rt></ruby>"
+            },
+            {
+              "text": "変更",
+              "reading": "へんこう",
+              "zh": "变更",
+              "ruby": "<ruby>変更<rt>へんこう</rt></ruby>"
             }
           ]
         }
@@ -1389,19 +1413,31 @@
       "category": "购物与餐饮",
       "level": "N3前",
       "pattern": "〜か確認したいです",
-      "template": "在庫があるか確認したいです。",
-      "readingTemplate": "ざいこがあるかかくにんしたいです。",
-      "rubyTemplate": "<ruby>在庫<rt>ざいこ</rt></ruby>があるか<ruby>確認<rt>かくにん</rt></ruby>したいです。",
-      "translationTemplate": "我想确认是否有库存。",
+      "template": "この商品について、{0}を確認したいです。",
+      "readingTemplate": "このしょうひんについて、{0}をかくにんしたいです。",
+      "rubyTemplate": "この<ruby>商品<rt>しょうひん</rt></ruby>について、{0}を<ruby>確認<rt>かくにん</rt></ruby>したいです。",
+      "translationTemplate": "关于这个商品，我想确认{0}。",
       "slots": [
         {
-          "name": "替换部分",
+          "name": "确认项目",
           "options": [
             {
-              "text": "",
-              "reading": "",
-              "zh": "",
-              "ruby": ""
+              "text": "在庫",
+              "reading": "ざいこ",
+              "zh": "库存",
+              "ruby": "<ruby>在庫<rt>ざいこ</rt></ruby>"
+            },
+            {
+              "text": "価格",
+              "reading": "かかく",
+              "zh": "价格",
+              "ruby": "<ruby>価格<rt>かかく</rt></ruby>"
+            },
+            {
+              "text": "配送日",
+              "reading": "はいそうび",
+              "zh": "配送日期",
+              "ruby": "<ruby>配送日<rt>はいそうび</rt></ruby>"
             }
           ]
         }
